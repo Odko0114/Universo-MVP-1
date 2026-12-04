@@ -4,11 +4,13 @@
 // Motion grammar from video-shotcraft cards: blur-slide (words), marker-underline-title,
 // scan-bracket-sweep (checking the source), score-slam (verdict), DigitRoll, PageCam-style push.
 import React from 'react';
-import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from 'remotion';
 import { EASE, Grain, bezier, mix, ramp } from './fixtures/Polish';
 import { springAt } from './fixtures/Look';
 import { DigitRoll } from './lib/DigitRoll';
 import { SPEC } from './spec';
+import LAYOUT from './layout.json';
+const PAGE_H = LAYOUT.pageH;
 
 export const NAVY = '#0B1F3A';
 const NAVY2 = '#06142a';
@@ -234,36 +236,68 @@ const Headline: React.FC<{ text: string; start?: number; color?: string; size?: 
   <Words text={text} start={start} each={3} dur={18} dy={36} blur={10} style={{ position: 'absolute', left: 60, right: 60, top, font: `500 ${size}px ${SERIF}`, letterSpacing: '-0.02em', color, lineHeight: 1.05 }} />
 );
 
-// ───────────────────────── scenes
-const S_Claim: React.FC<{ d: number }> = ({ d }) => {
-  const f = useCurrentFrame(); const push = 1 + 0.03 * ramp(f, 0, d, EASE.smooth);
-  const big: React.CSSProperties = { font: `500 150px ${SERIF}`, letterSpacing: '-0.035em', color: INK, lineHeight: 1 };
+// ───────────────────────── v3: real footage + kinetic type
+const Footage: React.FC<{ src: string; d: number; blur?: number; dim?: number; from?: number; flip?: boolean }> = ({ src, d, blur = 0, dim = 0.25, from = 0, flip }) => {
+  const f = useCurrentFrame(); const z = mix(1.12, 1.0, ramp(f, 0, d + 20, EASE.out));
   return (
-    <AbsoluteFill style={{ transform: `scale(${push})` }}>
-      <SeriesTag />
-      <div style={{ position: 'absolute', top: 470, left: 0, right: 0, font: `500 40px ${SANS}`, color: SOFT, textAlign: 'center', opacity: ramp(f, 0, 10, EASE.out) }}>You've seen this online:</div>
-      <Words text="Study in Europe" start={2} each={3} style={{ ...big, position: 'absolute', left: 40, right: 40, top: 560 }} />
-      <Words text="for free" start={10} each={3} style={{ ...big, position: 'absolute', left: 40, right: 40, top: 720 }} />
-      <Words text="& get paid?" start={18} each={3} style={{ ...big, position: 'absolute', left: 40, right: 40, top: 880, fontStyle: 'italic', color: GOLD }} />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1130, display: 'flex', justifyContent: 'center' }}>
-        <div style={{ position: 'relative', font: `800 92px ${SANS}`, color: INK, letterSpacing: '-0.02em', opacity: ramp(f, 40, 14, EASE.out), transform: `translateY(${mix(30, 0, ramp(f, 40, 18, EASE.out))}px)` }}>
-          Is it real?
-          <div style={{ position: 'absolute', left: 0, right: 0, bottom: -18, height: 0 }}><Marker width={480} at={58} /></div>
-        </div>
-      </div>
+    <AbsoluteFill style={{ overflow: 'hidden', background: NAVY2 }}>
+      <OffthreadVideo src={staticFile(src)} muted startFrom={from} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z + (blur ? 0.06 : 0)})${flip ? ' rotate(180deg)' : ''}`, filter: `${blur ? `blur(${blur}px) ` : ''}saturate(0.92) contrast(1.06) brightness(${blur ? 0.8 : 0.95})` }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(6,16,34,${0.62 + dim * 0.2}) 0%, rgba(6,16,34,${0.12 + dim}) 32%, rgba(6,16,34,${0.18 + dim}) 62%, rgba(6,16,34,0.82) 100%)` }} />
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 85% 65% at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.5) 100%)' }} />
+      <Grain opacity={0.06} />
     </AbsoluteFill>
   );
 };
 
-import LAYOUT from './layout.json';
-const PAGE_H = LAYOUT.pageH;
-const DEADLINE = { x: 196, y: 452, w: 154, h: 70 };
-const S_Verdict: React.FC<{ d: number }> = ({ d }) => {
-  const f = useCurrentFrame(); const enter = ramp(f, 0, 14, EASE.snappy);
-  const [sx, sy] = slamShake(f, 30 + 15);
+// editorial highlighter: gold block wipes in behind a word
+const Hi: React.FC<{ at: number; children: React.ReactNode; color?: string; ink?: string }> = ({ at, children, color = GOLD, ink = NAVY }) => {
+  const f = useCurrentFrame(); const p = ramp(f, at, 9, EASE.snappy); const t = ramp(f, at + 3, 6, EASE.out);
+  return (
+    <span style={{ position: 'relative', display: 'inline-block', padding: '0 0.12em' }}>
+      <span style={{ position: 'absolute', left: 0, right: 0, top: '8%', bottom: '2%', background: color, transformOrigin: '0 50%', transform: `scaleX(${p}) skewX(-6deg)`, borderRadius: 6 }} />
+      <span style={{ position: 'relative', color: t > 0.5 ? ink : INK }}>{children}</span>
+    </span>
+  );
+};
+
+const Pop: React.FC<{ at: number; children: React.ReactNode; style?: React.CSSProperties; from?: number }> = ({ at, children, style, from = 1.35 }) => {
+  const f = useCurrentFrame(); const p = ramp(f, at, 12, EASE.snappy);
+  if (f < at) return null;
+  return <div style={{ ...style, transform: `scale(${mix(from, 1, p)})`, opacity: clamp01(p * 2.5), filter: p > 0.99 ? undefined : `blur(${(1 - p) * 14}px)` }}>{children}</div>;
+};
+
+const shadow = '0 6px 30px rgba(0,0,0,0.55)';
+const CAPS: React.CSSProperties = { font: `900 118px ${SANS}`, letterSpacing: '-0.035em', lineHeight: 0.95, color: INK, textShadow: shadow, textTransform: 'uppercase' };
+const SER: React.CSSProperties = { font: `500 italic 128px ${SERIF}`, letterSpacing: '-0.03em', lineHeight: 1, color: GOLD, textShadow: shadow };
+const Center: React.FC<{ top: number; children: React.ReactNode }> = ({ top, children }) => (
+  <div style={{ position: 'absolute', left: 50, right: 50, top, textAlign: 'center' }}>{children}</div>
+);
+
+const S_Claim: React.FC<{ d: number }> = ({ d }) => {
+  const f = useCurrentFrame();
+  // crash-zoom hook: text is already on screen at frame 0, camera slams in, one shake on landing
+  const z = ramp(f, 0, 8, EASE.snappy); const [sx, sy] = slamShake(f, 7);
+  const zoom = mix(1.28, 1, z);
   return (
     <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy}px)` }}>
-      <Words text="Checking the official source…" start={0} each={2} dur={14} dy={20} blur={8} style={{ position: 'absolute', left: 60, right: 60, top: 300, font: `600 40px ${SANS}`, color: SOFT, letterSpacing: '0.01em' }} />
+      <Footage src="b_34783228.mp4" d={d} dim={0.1} />
+      <div style={{ position: 'absolute', inset: 0, transform: `scale(${zoom})`, filter: z > 0.99 ? undefined : `blur(${(1 - z) * 8}px)` }}>
+        <Center top={470}><div style={{ ...CAPS, fontSize: 150, lineHeight: 0.92 }}>HUNGARY<br />PAYS YOU</div></Center>
+      </div>
+      <Center top={790}><Words text="to study there?" start={8} each={3} dur={12} dy={40} blur={12} style={{ ...SER, fontSize: 120 }} /></Center>
+      <Center top={1010}><Pop at={24} style={{ font: `900 92px ${SANS}`, letterSpacing: '-0.02em', color: INK, textShadow: shadow }}><Hi at={28}>Is it real?</Hi></Pop></Center>
+      <Center top={1150}><Words text="We checked the official source ↓" start={36} each={2} dur={12} dy={14} blur={6} style={{ font: `700 42px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+      <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: f < 3 ? [0.5, 0.25, 0.08][f] : 0 }} />
+    </AbsoluteFill>
+  );
+};
+
+const S_Verdict: React.FC<{ d: number }> = ({ d }) => {
+  const f = useCurrentFrame(); const enter = ramp(f, 0, 14, EASE.snappy); const [sx, sy] = slamShake(f, 30 + 15);
+  return (
+    <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy}px)` }}>
+      <Footage src="b_34649783.mp4" d={d} blur={14} dim={0.25} />
+      <Words text="Checking the official source…" start={0} each={2} dur={14} dy={20} blur={8} style={{ position: 'absolute', left: 60, right: 60, top: 300, font: `700 44px ${SANS}`, color: INK, textShadow: shadow }} />
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: 422, z: 1 }} enter={enter} />
       <Scan start={4} passes={2} dur={36} />
       <Slam at={30} word={SPEC.verdict} sub={SPEC.verdictSub} cy={900} />
@@ -275,70 +309,67 @@ const S_Title: React.FC<{ d: number }> = ({ d }) => {
   const f = useCurrentFrame(); const p = ramp(f, 0, d - 4, EASE.smooth);
   return (
     <AbsoluteFill>
-      <Headline text="It's called" size={64} top={300} color={SOFT} />
+      <Footage src="b_7969484.mp4" d={d} blur={14} dim={0.25} />
+      <Center top={290}><Words text="It's called" start={0} each={3} dur={14} dy={24} blur={8} style={{ font: `500 italic 72px ${SERIF}`, color: INK, textShadow: shadow }} /></Center>
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: mix(422, 170, p), z: mix(1, 1.7, p), x: mix(195, 120, p) }}
         boxes={[{ r: { ...LAYOUT.title, w: 196 }, p: ramp(f, 16, 12, EASE.snappy), pad: 6 }, { r: LAYOUT.verified, p: ramp(f, 26, 12, EASE.snappy), pad: 4 }]} />
     </AbsoluteFill>
   );
 };
 
-const BigNumber: React.FC<{ d: number; children: React.ReactNode; label: string; small: string }> = ({ d, children, label, small }) => {
-  const f = useCurrentFrame(); const push = 1 + 0.04 * ramp(f, 0, d, EASE.smooth);
-  const zin = ramp(f, 0, 12, EASE.snappy);
-  return (
-    <AbsoluteFill style={{ transform: `scale(${push})` }}>
-      <SeriesTag />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 520, display: 'flex', justifyContent: 'center', transform: `scale(${mix(1.4, 1, zin)})`, filter: zin > 0.99 ? undefined : `blur(${(1 - zin) * 16}px)`, opacity: zin }}>
-        {children}
-      </div>
-      <Words text={label} start={6} each={3} dur={18} dy={30} blur={10} style={{ position: 'absolute', left: 60, right: 60, top: 920, font: `600 84px ${SANS}`, color: INK, letterSpacing: '-0.02em' }} />
-      <Words text={small} start={12} each={1} dur={16} dy={18} blur={6} style={{ position: 'absolute', left: 90, right: 90, top: 1050, font: `500 44px ${SANS}`, color: SOFT, lineHeight: 1.25 }} />
-    </AbsoluteFill>
-  );
-};
-const numStyle: React.CSSProperties = { font: `500 330px ${SERIF}`, letterSpacing: '-0.05em', color: GOLD, lineHeight: 1 };
-
 const S_Zero: React.FC<{ d: number }> = ({ d }) => (
-  <BigNumber d={d} label="tuition" small="Bachelor's · Master's · PhD"><div style={numStyle}>€0</div></BigNumber>
+  <AbsoluteFill>
+    <Footage src="b_7969484.mp4" d={d} dim={0.2} />
+    <Center top={470}><Pop at={0} style={{ font: `500 420px ${SERIF}`, letterSpacing: '-0.06em', color: GOLD, lineHeight: 1, textShadow: shadow }}>€0</Pop></Center>
+    <Center top={930}><Pop at={8} from={1.15} style={{ ...CAPS, fontSize: 104 }}><Hi at={12}>tuition</Hi></Pop></Center>
+    <Center top={1080}><Words text="Bachelor's · Master's · PhD" start={16} each={2} dur={14} dy={16} blur={6} style={{ font: `600 46px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+  </AbsoluteFill>
 );
+
 const S_Stipend: React.FC<{ d: number }> = ({ d }) => (
-  <BigNumber d={d} label="every month" small="HUF 43,700 · modest, not enough to live on alone">
-    <div style={{ ...numStyle, display: 'flex', alignItems: 'baseline' }}>
-      <span>~€</span><DigitRoll value="110" delay={4} fontSize={330} color={GOLD} />
-    </div>
-  </BigNumber>
+  <AbsoluteFill>
+    <Footage src="b_7710775.mp4" d={d} dim={0.28} />
+    <Center top={430}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 84 }}>+ they pay you</Pop></Center>
+    <Center top={560}>
+      <Pop at={6} from={1.1} style={{ display: 'flex', justifyContent: 'center', alignItems: 'baseline', font: `500 300px ${SERIF}`, letterSpacing: '-0.05em', color: GOLD, lineHeight: 1, textShadow: shadow }}>
+        <span>~€</span><DigitRoll value="110" delay={10} fontSize={300} color={GOLD} />
+      </Pop>
+    </Center>
+    <Center top={930}><Pop at={22} from={1.15} style={{ ...CAPS, fontSize: 96 }}><Hi at={26}>a month</Hi></Pop></Center>
+    <Center top={1080}><Words text="HUF 43,700 · modest, not enough to live on alone" start={34} each={1} dur={12} dy={14} blur={6} style={{ font: `600 42px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
+  </AbsoluteFill>
 );
 
 const S_Dorm: React.FC<{ d: number }> = ({ d }) => {
-  const f = useCurrentFrame();
-  // scroll-brake: fast travel down the real page, exponential brake onto Accommodation
-  const p = ramp(f, 0, 26, bezier(0.2, 0.7, 0.1, 1));
+  const f = useCurrentFrame(); const p = ramp(f, 0, 26, bezier(0.2, 0.7, 0.1, 1));
   const r = { x: LAYOUT.accom.x, y: LAYOUT.accom.y, w: LAYOUT.accom.w, h: LAYOUT.health.y + LAYOUT.health.h - LAYOUT.accom.y };
   return (
     <AbsoluteFill>
-      <Headline text="Free dorm or rent help" />
+      <Footage src="b_7683445.mp4" d={d} blur={14} dim={0.25} />
+      <Center top={268}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 92 }}><Hi at={6}>Free dorm</Hi></Pop></Center>
+      <Center top={366}><Words text="or ~€100/month for rent + insurance" start={8} each={1} dur={12} dy={14} blur={6} style={{ font: `600 40px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: mix(422, r.y + r.h / 2, p), z: mix(1, 1.15, p) }} boxes={[{ r, p: ramp(f, 24, 12, EASE.snappy), pad: 10, dim: true }]} />
     </AbsoluteFill>
   );
 };
 
 const S_Catch: React.FC<{ d: number }> = ({ d }) => {
-  const f = useCurrentFrame(); const push = 1 + 0.025 * ramp(f, 0, d, EASE.smooth);
+  const f = useCurrentFrame();
   return (
-    <AbsoluteFill style={{ transform: `scale(${push})` }}>
-      <SeriesTag />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 430, display: 'flex', justifyContent: 'center' }}>
+    <AbsoluteFill>
+      <Footage src="b_7969427.mp4" d={d} dim={0.4} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 380, display: 'flex', justifyContent: 'center' }}>
         <div style={{ position: 'relative' }}>
-          <Words text="The catch" start={0} each={4} style={{ font: `500 italic 170px ${SERIF}`, color: INK, letterSpacing: '-0.035em', lineHeight: 1 }} />
-          <div style={{ position: 'absolute', left: 0, right: 0, bottom: -10 }}><Marker width={700} at={16} color={CORAL} seed={31} /></div>
+          <Words text="The catch" start={0} each={4} style={{ font: `500 italic 180px ${SERIF}`, color: INK, letterSpacing: '-0.035em', lineHeight: 1, textShadow: shadow }} />
+          <div style={{ position: 'absolute', left: 0, right: 0, bottom: -10 }}><Marker width={740} at={14} color={CORAL} seed={31} /></div>
         </div>
       </div>
       {SPEC.catch.map((it, i) => {
-        const at = 28 + i * Math.round((d - 40) / 3); const p = ramp(f, at, 16, EASE.out);
+        const at = 24 + i * 18; const p = ramp(f, at, 14, EASE.snappy);
         return (
-          <div key={i} style={{ position: 'absolute', left: 100, right: 80, top: 760 + i * 190, display: 'flex', alignItems: 'center', gap: 34, opacity: p, transform: `translateX(${mix(-40, 0, p)}px)`, filter: p > 0.99 ? undefined : `blur(${(1 - p) * 10}px)` }}>
-            <div style={{ width: 84, height: 84, borderRadius: 42, flex: 'none', border: `5px solid ${CORAL}`, color: CORAL, display: 'flex', alignItems: 'center', justifyContent: 'center', font: `800 44px ${SANS}` }}>{i + 1}</div>
-            <div style={{ font: `650 60px ${SANS}`, color: INK, letterSpacing: '-0.015em', lineHeight: 1.1 }}>{it}</div>
+          <div key={i} style={{ position: 'absolute', left: 80, right: 80, top: 720 + i * 200, display: 'flex', alignItems: 'center', gap: 30, padding: '26px 34px', borderRadius: 28, background: 'rgba(8,22,44,0.72)', border: '1.5px solid rgba(255,255,255,0.14)', backdropFilter: 'blur(10px)', opacity: p, transform: `translateY(${mix(40, 0, p)}px) scale(${mix(0.94, 1, p)})` }}>
+            <div style={{ width: 80, height: 80, borderRadius: 40, flex: 'none', background: CORAL, color: NAVY, display: 'flex', alignItems: 'center', justifyContent: 'center', font: `900 44px ${SANS}` }}>{i + 1}</div>
+            <div style={{ font: `750 54px ${SANS}`, color: INK, letterSpacing: '-0.015em', lineHeight: 1.1 }}>{it}</div>
           </div>
         );
       })}
@@ -348,66 +379,93 @@ const S_Catch: React.FC<{ d: number }> = ({ d }) => {
 
 const S_Dates: React.FC<{ d: number }> = ({ d }) => {
   const f = useCurrentFrame(); const half = Math.round(d * 0.48);
-  const p = ramp(f, 0, 20, EASE.swift);
-  const swap = ramp(f, half, 14, EASE.snappy);
+  const A = f < half; const loc = A ? f : f - half;
   return (
     <AbsoluteFill>
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 290, height: 120, overflow: 'hidden' }}>
-        <div style={{ transform: `translateY(${-swap * 120}px)` }}>
-          <div style={{ height: 120, display: 'flex', justifyContent: 'center', alignItems: 'center', font: `500 76px ${SERIF}`, color: INK }}>Last round closed <span style={{ color: GOLD, marginLeft: 18 }}>15 Jan</span></div>
-          <div style={{ height: 120, display: 'flex', justifyContent: 'center', alignItems: 'center', font: `500 76px ${SERIF}`, color: INK }}>2027/28: <span style={{ color: GOLD, marginLeft: 18, fontStyle: 'italic' }}>opening soon</span></div>
-        </div>
-      </div>
-      <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: mix(422, DEADLINE.y + DEADLINE.h / 2, p), z: mix(1, 1.9, p), x: mix(195, DEADLINE.x + DEADLINE.w / 2 - 20, p) }}
-        boxes={[{ r: DEADLINE, p: ramp(f, 16, 10, EASE.snappy), pad: 6, dim: true }]} />
+      <Footage src="b_9057678.mp4" d={d} dim={0.35} flip />
+      {A ? (
+        <>
+          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>Last round closed</Pop></Center>
+          <Center top={590}><Pop at={4} style={{ ...CAPS, fontSize: 190 }}>15 JAN</Pop></Center>
+        </>
+      ) : (
+        <>
+          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>The 2027/28 round</Pop></Center>
+          <Center top={600}><Pop at={4} style={SER}><span style={{ fontSize: 150 }}>opens soon</span></Pop></Center>
+          <Center top={830}><Words text="date not announced yet" start={14} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
+        </>
+      )}
+      <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: f >= half && f < half + 3 ? [0.35, 0.18, 0.06][f - half] : 0 }} />
+      {loc < 0 ? null : null}
     </AbsoluteFill>
   );
 };
 
-const S_Cta: React.FC<{ d: number }> = ({ d }) => {
-  const f = useCurrentFrame(); const enter = ramp(f, 0, 14, EASE.snappy);
-  const pill = ramp(f, 40, 16, EASE.overshoot); const lock = ramp(f, 70, 18, EASE.out);
+const Url: React.FC<{ at: number; size?: number }> = ({ at, size = 78 }) => {
+  const f = useCurrentFrame(); const p = ramp(f, at, 16, EASE.overshoot);
+  const sheen = ramp(f, at + 18, 20, EASE.swift);
   return (
-    <AbsoluteFill>
-      <Headline text="Send this to a friend" size={84} top={262} />
-      <Words text="who wants to study abroad" start={8} each={2} dur={16} dy={20} blur={8} style={{ position: 'absolute', left: 60, right: 60, top: 362, font: `500 italic 50px ${SERIF}`, color: GOLD }} />
-      <div style={{ opacity: 1 - lock * 0.0 }}>
-        <Phone src="home.png" pageH={844} cam={{ y: mix(422, 300, ramp(f, 0, d, EASE.smooth)), z: mix(1, 1.12, ramp(f, 0, d, EASE.smooth)) }} enter={enter} />
+    <div style={{ display: 'flex', justifyContent: 'center' }}>
+      <div style={{ position: 'relative', overflow: 'hidden', transform: `scale(${mix(0.6, 1, p)})`, opacity: clamp01(p * 2), padding: '24px 54px', borderRadius: 60, background: GOLD, color: NAVY, font: `850 ${size}px ${SANS}`, letterSpacing: '-0.02em', boxShadow: `0 24px 60px -16px ${a(GOLD, 0.6)}` }}>
+        universo-edu.com
+        <div style={{ position: 'absolute', top: 0, bottom: 0, width: 120, left: `${mix(-20, 120, sheen)}%`, background: 'linear-gradient(100deg, rgba(255,255,255,0), rgba(255,255,255,0.55), rgba(255,255,255,0))', transform: 'skewX(-18deg)' }} />
       </div>
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1180, display: 'flex', justifyContent: 'center' }}>
-        <div style={{ transform: `scale(${mix(0.6, 1, pill)})`, opacity: clamp01(pill * 2), padding: '26px 56px', borderRadius: 60, background: GOLD, color: NAVY, font: `800 74px ${SANS}`, letterSpacing: '-0.02em', boxShadow: `0 24px 60px -16px ${a(GOLD, 0.6)}`, display: 'flex', alignItems: 'center', gap: 20 }}>
-          <Mark size={70} color={NAVY} />universo-edu.com
-        </div>
+    </div>
+  );
+};
+
+const S_Cta: React.FC<{ d: number }> = ({ d }) => (
+  <AbsoluteFill>
+    <Footage src="b_34783228.mp4" d={d} dim={0.35} from={120} />
+    <Center top={420}><Words text="Before you apply:" start={0} each={2} dur={12} dy={20} blur={8} style={{ font: `700 52px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
+    <Center top={510}><Words text="FULL CHECKLIST" start={4} each={3} dur={14} dy={50} blur={14} style={{ ...CAPS, fontSize: 112, flexWrap: 'nowrap', whiteSpace: 'nowrap' }} /></Center>
+    <Center top={650}><Words text="documents · deadlines · costs" start={12} each={2} dur={14} dy={24} blur={8} style={{ ...SER, fontSize: 74 }} /></Center>
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 830 }}><Url at={22} /></div>
+    <Center top={1010}><Words text="free · link in bio" start={34} each={2} dur={12} dy={14} blur={6} style={{ font: `700 44px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+  </AbsoluteFill>
+);
+
+const S_End: React.FC<{ d: number }> = ({ d }) => {
+  const f = useCurrentFrame(); const m = ramp(f, 0, 16, EASE.overshoot); const w = ramp(f, 8, 16, EASE.out);
+  return (
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse 80% 55% at 50% 45%, #163259 0%, ${NAVY} 55%, ${NAVY2} 100%)` }}>
+      <Grain opacity={0.05} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 600, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 30 }}>
+        <div style={{ transform: `scale(${mix(0.4, 1, m)})`, opacity: clamp01(m * 2) }}><Mark size={170} color={INK} /></div>
+        <div style={{ font: `500 italic 160px ${SERIF}`, color: INK, letterSpacing: '-0.03em', opacity: w, transform: `translateX(${mix(-30, 0, w)}px)`, filter: w > 0.99 ? undefined : `blur(${(1 - w) * 10}px)` }}>Universo</div>
       </div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 860 }}><Url at={14} size={68} /></div>
+      <Center top={1040}><Words text="Send this to a friend who's applying" start={26} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: SOFT }} /></Center>
     </AbsoluteFill>
   );
 };
 
-const SCENES: Record<string, React.FC<{ d: number }>> = { claim: S_Claim, verdict: S_Verdict, title: S_Title, zero: S_Zero, stipend: S_Stipend, dorm: S_Dorm, catch: S_Catch, dates: S_Dates, cta: S_Cta };
+const SCENES: { S: React.FC<{ d: number }>; d: number }[] = [
+  { S: S_Claim, d: 72 }, { S: S_Verdict, d: 84 }, { S: S_Title, d: 60 }, { S: S_Zero, d: 54 }, { S: S_Stipend, d: 84 },
+  { S: S_Dorm, d: 78 }, { S: S_Catch, d: 102 }, { S: S_Dates, d: 96 }, { S: S_Cta, d: 78 }, { S: S_End, d: 72 },
+];
+export const TOTAL = SCENES.reduce((a, s) => a + s.d, 0);
+export const STARTS = SCENES.map((_, i) => SCENES.slice(0, i).reduce((a, s) => a + s.d, 0));
 
-export const sceneFrames = (fps: number) => SPEC.scenes.map((s, i) => Math.round((s.voice + 0.35) * fps) + (i === SPEC.scenes.length - 1 ? 36 : 0));
+// punch-in on every cut: scene enters 6% large with a little motion blur
+const CutIn: React.FC<{ children: React.ReactNode; first?: boolean }> = ({ children, first }) => {
+  const f = useCurrentFrame(); const p = first ? 1 : ramp(f, 0, 7, EASE.snappy);
+  return <AbsoluteFill style={{ transform: `scale(${mix(1.07, 1, p)})`, filter: p > 0.99 ? undefined : `blur(${(1 - p) * 6}px)` }}>{children}</AbsoluteFill>;
+};
 
 export const Reel: React.FC = () => {
-  const { fps } = useVideoConfig(); const f = useCurrentFrame();
-  const durs = sceneFrames(fps); const total = durs.reduce((x, y) => x + y, 0);
-  let from = 0;
+  const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: NAVY, fontFamily: SANS }}>
       <FontFaces />
-      <Bg t={f} />
-      {SPEC.scenes.map((s, i) => {
-        const d = durs[i]; const S = SCENES[s.kind]; const at = from; from += d;
-        return (
-          <Sequence key={i} from={at} durationInFrames={d}>
-            <S d={d} />
-            <Captions say={s.say} dur={Math.round(s.voice * fps)} />
-            <Audio src={staticFile(`v${i}.wav`)} />
-          </Sequence>
-        );
-      })}
-      <Footer />
-      <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${(f / total) * 100}%`, background: GOLD }} />
-      <Audio src={staticFile('sfx.wav')} volume={0.55} />
+      {SCENES.map(({ S, d }, i) => (
+        <Sequence key={i} from={STARTS[i]} durationInFrames={d}>
+          <CutIn first={i === 0}><S d={d} /></CutIn>
+        </Sequence>
+      ))}
+      {f >= STARTS[1] && f < STARTS[SCENES.length - 1] && <Footer />}
+      <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${(f / TOTAL) * 100}%`, background: GOLD }} />
+      <Audio src={staticFile('sfx.wav')} volume={0.6} />
     </AbsoluteFill>
   );
 };

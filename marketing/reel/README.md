@@ -1,19 +1,30 @@
-# Universo reel template v2 (Remotion motion graphics). Use this one.
+# Universo reel template v3 (APPROVED by Odko, 4 Dec 2026). Use exactly this.
 
-Replaces the flat Python template in `../reels` (kept only for its voice script).
+Example: "IS IT REAL? — Stipendium Hungaricum" (26 s, 1080×1920, no voiceover).
 
-**Look:** the product's own design (navy #0B1F3A, gold #e9b949, teal "verified", Newsreader + Public Sans) and REAL captures of universo-edu.com inside a phone.
-**Motion:** adapted from video-shotcraft cards (Apache-2.0, see SHOTCRAFT-LICENSE): blur-slide words, marker underline, scan-bracket-sweep ("checking the source"), score-slam verdict, DigitRoll numbers, PageCam-style push and scroll-brake into the real page with gold highlight boxes.
+## Structure (keep it; change topic, footage, facts, page)
+| # | Scene | Frames | What happens |
+|---|---|---|---|
+| 0 | Hook | 72 | Big CAPS claim ON SCREEN AT FRAME 0, white flash + crash zoom + bass hit + shake; gold serif follow-up; "Is it real?" highlighter; "We checked the official source ↓" |
+| 1 | Verdict | 84 | Real Universo page in phone over blurred footage, gold scan brackets, REAL / FAKE / HALF TRUE stamp slam |
+| 2 | Name | 60 | Camera pushes into the page title + verified pill (gold boxes from layout.json) |
+| 3-4 | Numbers | 54 + 84 | Full-bleed footage, giant serif number (DigitRoll), CAPS label with highlighter, small honest qualifier |
+| 5 | Proof | 78 | Scroll-brake down the real page, highlight the section that proves it |
+| 6 | The catch | 102 | Coral marker underline + 3 glass cards |
+| 7 | Dates | 96 | Calendar footage, deadline → next round (say "not announced" if it isn't) |
+| 8 | CTA | 78 | "Before you apply: FULL CHECKLIST" + shining universo-edu.com pill + "free · link in bio" |
+| 9 | End | 72 | Universo logo + universo-edu.com + "Send this to a friend who's applying" |
 
-## Make a new video
-1. Facts: verify every number and date on the official source the same day.
-2. Voice: write 9 lines (claim, verdict, title, number, number, page detail, catch, dates, cta). Render each with `../reels` (kokoro `af_heart`, speed 1.2) into `public/v0..v8.wav`; put the durations in `src/spec.ts`.
-3. Page: run the Universo server locally (`PORT=4555 node server.js`), point `capture.mjs` at the page that backs the claim. It hides the fixed bottom nav and writes `public/*.png` + `src/layout.json`. `cap2.mjs` captures the home page without the cookie banner.
-4. Edit `src/spec.ts` (series, source, checked, verdict REAL / FAKE / HALF TRUE, catch items) and scene copy in `src/Reel.tsx` if the topic needs different labels.
-5. Check stills: `npx remotion still src/index.ts Reel out/qa/f.png --frame=N --browser-executable=<chrome-headless-shell>`
-6. Render: `npx remotion render src/index.ts Reel out/reel.mp4 --browser-executable=...`, then `ffmpeg -i out/reel.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5 -c:a aac final.mp4`.
-
-SFX are synthesised (Freesound is blocked from the cloud box); regenerate `public/sfx.wav` if scene timings change.
+## Per video
+1. Facts from the official source the same day. Put `source` + `checked` in src/spec.ts.
+2. Footage: free Pexels clips (vertical preferred). Download: `curl -sL $(curl -s -o /dev/null -w "%{redirect_url}" https://www.pexels.com/download/video/<ID>/)` then
+   `ffmpeg -i raw.mp4 -t 9 -an -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30" -c:v libx264 -crf 20 public/b_<ID>.mp4`.
+   Check a frame of every clip: wrong currency/country/year = reject. Add credits to public/CREDITS.txt.
+3. Page: run the Universo server locally and capture the page that backs the claim (capture.mjs → public/sh-full.png + src/layout.json; cap2.mjs → home).
+4. Edit scene copy in src/Reel.tsx + src/spec.ts. Check stills at the busiest frames.
+5. Render in two halves (the box runs out of memory otherwise):
+   `npx remotion render src/index.ts Reel out/a.mp4 --frames=0-389 --concurrency=1 --offthreadvideo-cache-size-in-bytes=400000000 --muted --browser-executable=<chrome-headless-shell>` and `--frames=390-779`,
+   concat, then mux public/sfx.wav (regenerate SFX if timings change) with `loudnorm=I=-16:TP=-1.5`.
 
 ## Rules
-No clickbait, fake urgency or exaggeration. Source + date on screen. Key content between y≈230 and y≈1500 (platform buttons cover the rest). Captions always on. Ends with "Send this to a friend" + universo-edu.com. Remotion is free for teams of up to 3 people.
+Hook must be honest (true + the catch is shown). No fake urgency. Source + date on screen after the hook. Key content between y≈230 and y≈1500. Always end with logo + universo-edu.com. Add a trending sound when posting.
