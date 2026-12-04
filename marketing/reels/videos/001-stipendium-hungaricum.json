@@ -1,0 +1,88 @@
+{
+  "id": "001-stipendium-hungaricum",
+  "series": "IS IT REAL?",
+  "claim": "Study in Europe for free — and get paid for it",
+  "source": "stipendiumhungaricum.hu",
+  "checked": "4 Dec 2026",
+  "link_path": "/scholarship/stipendium-hungaricum",
+  "voice": "af_heart",
+  "scenes": [
+    {
+      "type": "claim",
+      "say": "Can you really study in Europe for free, and get paid for it?"
+    },
+    {
+      "type": "verdict",
+      "verdict": "REAL",
+      "sub": "but there's a catch",
+      "say": "In Hungary, yes. It's real. But there's a catch."
+    },
+    {
+      "type": "title",
+      "kicker": "It's called",
+      "title": [
+        "Stipendium",
+        "Hungaricum"
+      ],
+      "sub": "Hungary's government scholarship",
+      "say": "It's called Stipendium Hungaricum."
+    },
+    {
+      "type": "number",
+      "prefix": "€",
+      "value": 0,
+      "suffix": "",
+      "label": "tuition",
+      "small": "Bachelor's, Master's and PhD",
+      "say": "Tuition is free."
+    },
+    {
+      "type": "number",
+      "prefix": "~€",
+      "value": 110,
+      "suffix": "/mo",
+      "label": "monthly stipend",
+      "small": "HUF 43,700 · modest, not enough to live on alone",
+      "say": "About a hundred and ten euros a month. Small, but real."
+    },
+    {
+      "type": "number",
+      "prefix": "",
+      "value": null,
+      "big": "Free dorm",
+      "label": "or ~€100/month for rent",
+      "small": "plus health insurance · flights not covered",
+      "say": "Plus a free dorm place or help with rent, and health insurance."
+    },
+    {
+      "type": "list",
+      "kicker": "The catch",
+      "items": [
+        "Your country must be a partner",
+        "It must nominate you",
+        "Places are limited"
+      ],
+      "say": "The catch: your country has to be a partner, and nominate you. Places are limited."
+    },
+    {
+      "type": "dates",
+      "rows": [
+        [
+          "Last year's deadline",
+          "15 January"
+        ],
+        [
+          "2027/28 round",
+          "opening soon"
+        ]
+      ],
+      "say": "Last year's deadline was January fifteenth. The new round opens soon."
+    },
+    {
+      "type": "cta",
+      "top": "Full checklist + partner countries",
+      "say": "Send this to a friend who wants to study abroad. Full checklist on universo edu dot com."
+    }
+  ],
+  "speed": 1.2
+}
