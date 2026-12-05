@@ -400,22 +400,22 @@
         "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
         "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-05",
       "status": "verified"
     },
     "degree_levels": ["Master's"],
     "fields": "Study Scholarships are offered for Master's in all academic disciplines (plus specialised streams). DAAD funds many other programmes too — search the DAAD scholarship database for your level, field and country.",
     "funding": {
       "tuition": { "level": "none", "text": "Not paid directly — but most German public universities charge little or no tuition; check your programme." },
-      "stipend": { "level": "partial", "text": "Monthly allowance of €934 for Master's students." },
+      "stipend": { "level": "partial", "text": "€992 a month for Master's students, plus a study allowance of €460 a year; a rent subsidy is possible in some cases." },
       "insurance": { "level": "full", "text": "Contributions towards health, accident and personal liability insurance." },
-      "travel": { "level": "full", "text": "A travel allowance, plus an annual study allowance, is included." }
+      "travel": { "level": "full", "text": "A travel allowance is available on application." }
     },
-    "duration": "For the standard length of the Master's programme (typically up to 24 months), subject to progress.",
+    "duration": "10 to 24 months, depending on the length of your Master's programme.",
     "eligibility": {
       "countries_note": "Open to graduates from many countries worldwide. Specific eligibility and deadlines vary by your country and the programme — always check the DAAD database for your case.",
       "academic": "A completed first degree (Bachelor's) with strong results, before the funding starts.",
-      "age": "No general age limit stated (some programmes limit years since graduation).",
+      "age": "No age limit, but as a rule your most recent degree should not be more than 6 years old at the application deadline.",
       "language": "English or German, depending on the programme.",
       "notes": "You apply through the DAAD portal for the specific programme; deadlines differ by country (often in autumn)."
     },
@@ -436,7 +436,7 @@
       ],
       "portal": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
       "deadline": "",
-      "deadline_note": "Deadlines vary by country and programme (frequently in autumn for the following year). Check the DAAD database for your country.",
+      "deadline_note": "Deadlines vary by country. DAAD updates them each year in April–June; applications open on 1 June and close on your country's deadline. When we checked on 5 Dec 2026, the DAAD database showed this programme as not open for applications (the current round funds studies from October 2027). Check the DAAD database for your country.",
       "cycle": "annual"
     },
     "important": [
