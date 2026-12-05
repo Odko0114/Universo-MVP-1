@@ -3164,7 +3164,7 @@
       <div class="sch-glance">
         ${glance.map(([k, v]) => `<div class="sch-glance__item"><span class="sch-glance__k">${k}</span><span class="sch-glance__v">${v}</span></div>`).join("")}
         <div class="sch-glance__item"><span class="sch-glance__k">Degree levels</span><span class="sch-glance__v">${(s.degree_levels || []).map(esc).join(" · ")}</span></div>
-        <div class="sch-glance__item sch-glance__item--flag"><span>${icon("alert", 14)} Nomination by your home country is required</span></div>
+        ${s.nomination ? `<div class="sch-glance__item sch-glance__item--flag"><span>${icon("alert", 14)} ${esc(s.nomination)}</span></div>` : ""}
       </div>
 
       ${eligibilityIndicator(s)}

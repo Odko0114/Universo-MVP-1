@@ -72,3 +72,19 @@ test("scholarshipsOutbound: known home country gets its scheme; unknown gets an 
   assert.equal(mn[0].scope, "home-generic", "no fabricated program name/URL");
   assert.equal(mn[0].website, "");
 });
+
+// A "nomination required" warning used to be hard-coded on EVERY curated
+// scholarship page, telling students DAAD / Erasmus Mundus / Chevening need a
+// home-country nomination (they don't). It must come from the record itself.
+test("nomination warning is data-driven, never hard-coded", () => {
+  const fs = require("fs");
+  const path = require("path");
+  const app = fs.readFileSync(path.join(__dirname, "..", "public", "js", "app.js"), "utf8");
+  assert.ok(!/Nomination by your home country is required/.test(app));
+  const curated = require("../data/scholarships-curated.json");
+  const byKey = Object.fromEntries(curated.map((s) => [s.key, s]));
+  for (const k of ["stipendium-hungaricum", "eiffel-excellence-scholarship"])
+    assert.ok(byKey[k].nomination, `${k} should carry its nomination rule`);
+  for (const k of ["erasmus-mundus-joint-master-degrees", "daad-scholarships", "chevening-scholarships"])
+    assert.equal(byKey[k].nomination, undefined, `${k} must not claim a nomination`);
+});

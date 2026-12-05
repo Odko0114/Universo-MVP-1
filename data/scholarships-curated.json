@@ -2,6 +2,7 @@
   {
     "id": "stipendium-hungaricum",
     "key": "stipendium-hungaricum",
+    "nomination": "You must be nominated by your country's sending partner — you can't apply only to Hungary.",
     "name": "Stipendium Hungaricum",
     "provider": "Tempus Public Foundation (Hungarian Government)",
     "country": "Hungary",
@@ -78,6 +79,7 @@
   {
     "id": "eiffel-excellence-scholarship",
     "key": "eiffel-excellence-scholarship",
+    "nomination": "A French university must nominate you — students can't apply to Eiffel themselves.",
     "name": "Eiffel Excellence Scholarship",
     "provider": "French Ministry for Europe and Foreign Affairs (via Campus France)",
     "country": "France",
@@ -213,17 +215,20 @@
     "verification": {
       "sources": [
         "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters-scholarships",
-        "https://erasmus-plus.ec.europa.eu/erasmus-mundus-catalogue"
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action",
+        "https://erasmus-plus.ec.europa.eu/erasmus-mundus-catalogue",
+        "https://www.hec.gov.pk/english/news/news/Pages/Erasmus-Mundus-Scholarships.aspx"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-05",
       "status": "verified"
     },
     "degree_levels": ["Master's"],
     "fields": "Hundreds of joint master's programmes across all disciplines, each delivered by a consortium of universities (mostly European). Browse the official Erasmus Mundus Catalogue.",
     "funding": {
-      "tuition": { "level": "full", "text": "The full scholarship covers the programme's participation costs (tuition). Exact terms are set by each joint master." },
-      "stipend": { "level": "partial", "text": "A monthly living allowance (the amount is set by the programme)." },
-      "travel": { "level": "full", "text": "Travel, visa and installation costs are covered." }
+      "tuition": { "level": "full", "text": "Scholarship holders cannot be charged tuition fees or other mandatory participation costs (EU Erasmus+ Programme Guide)." },
+      "stipend": { "level": "full", "text": "€1,400 per month for the whole programme — the EU rate set in the Erasmus+ Programme Guide (12, 18 or 24 months)." },
+      "insurance": { "level": "full", "text": "The consortium provides insurance coverage for enrolled students (funded through the programme, not from your allowance)." },
+      "travel": { "level": "full", "text": "The scholarship covers travel, visa and installation costs as well as subsistence." }
     },
     "duration": "1–2 academic years (60, 90 or 120 ECTS).",
     "eligibility": {
@@ -231,7 +236,7 @@
       "academic": "The limited full scholarships go to the best-ranked applicants worldwide — it is highly competitive.",
       "age": "No age limit stated.",
       "language": "As required by the programme (usually English).",
-      "notes": "There is no central application — you apply directly to each joint master consortium you're interested in."
+      "notes": "There is no central application — you apply directly to each joint master consortium you're interested in. You can't get a second EMJM scholarship if you've had one before, and the scholarship is only for full-time students."
     },
     "requirements": [
       "A completed bachelor's degree (or final-year student graduating before the programme starts)",
@@ -254,9 +259,10 @@
     "important": [
       "Scholarships are limited and highly competitive — awarded to the best-ranked applicants worldwide.",
       "There's no central application — apply to each joint master separately, each with its own deadline.",
-      "You typically study in two or more countries as part of the consortium."
+      "You typically study in two or more countries as part of the consortium.",
+      "Each programme may give no more than 10% of its scholarships to students of one nationality — so you compete hardest with applicants from your own country."
     ],
-    "competition": "Highly competitive — the full scholarships go to top-ranked applicants worldwide. No fixed acceptance rate is published.",
+    "competition": "Highly competitive — the full scholarships go to top-ranked applicants worldwide. For the 2024 intake, 2,603 students from 137 countries were selected (figure reported by Pakistan's Higher Education Commission, whose students won the most). No official acceptance rate is published.",
     "country_pathway": "Europe",
     "university_ids": [],
     "universities_note": "Delivered by consortia of (mostly European) universities — browse the official Erasmus Mundus Catalogue for the joint programmes and their partner universities."
@@ -1107,6 +1113,7 @@
   {
     "id": "chinese-government-scholarship-csc",
     "key": "chinese-government-scholarship-csc",
+    "nomination": "You apply through the Chinese embassy in your country or a Chinese university, which nominates you to CSC.",
     "name": "Chinese Government Scholarship (CSC)",
     "provider": "China Scholarship Council (CSC), Government of China",
     "country": "China",
