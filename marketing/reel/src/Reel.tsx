@@ -280,11 +280,11 @@ const S_Claim: React.FC<{ d: number }> = ({ d }) => {
   const zoom = mix(1.28, 1, z);
   return (
     <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy}px)` }}>
-      <Footage src="b_34783228.mp4" d={d} dim={0.1} />
+      <Footage src="b_30740060.mp4" d={d} dim={0.18} />
       <div style={{ position: 'absolute', inset: 0, transform: `scale(${zoom})`, filter: z > 0.99 ? undefined : `blur(${(1 - z) * 8}px)` }}>
-        <Center top={470}><div style={{ ...CAPS, fontSize: 150, lineHeight: 0.92 }}>HUNGARY<br />PAYS YOU</div></Center>
+        <Center top={450}><div style={{ ...CAPS, fontSize: 122, lineHeight: 0.92, whiteSpace: 'nowrap' }}>FREE MASTER'S<br />IN EUROPE</div></Center>
       </div>
-      <Center top={790}><Words text="to study there?" start={8} each={3} dur={12} dy={40} blur={12} style={{ ...SER, fontSize: 120 }} /></Center>
+      <Center top={790}><Words text="+ €1,400 a month?" start={8} each={3} dur={12} dy={40} blur={12} style={{ ...SER, fontSize: 116 }} /></Center>
       <Center top={1010}><Pop at={24} style={{ font: `900 92px ${SANS}`, letterSpacing: '-0.02em', color: INK, textShadow: shadow }}><Hi at={28}>Is it real?</Hi></Pop></Center>
       <Center top={1150}><Words text="We checked the official source ↓" start={36} each={2} dur={12} dy={14} blur={6} style={{ font: `700 42px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
       <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: f < 3 ? [0.5, 0.25, 0.08][f] : 0 }} />
@@ -296,7 +296,7 @@ const S_Verdict: React.FC<{ d: number }> = ({ d }) => {
   const f = useCurrentFrame(); const enter = ramp(f, 0, 14, EASE.snappy); const [sx, sy] = slamShake(f, 30 + 15);
   return (
     <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy}px)` }}>
-      <Footage src="b_34649783.mp4" d={d} blur={14} dim={0.25} />
+      <Footage src="b_30156205.mp4" d={d} blur={14} dim={0.25} />
       <Words text="Checking the official source…" start={0} each={2} dur={14} dy={20} blur={8} style={{ position: 'absolute', left: 60, right: 60, top: 300, font: `700 44px ${SANS}`, color: INK, textShadow: shadow }} />
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: 422, z: 1 }} enter={enter} />
       <Scan start={4} passes={2} dur={36} />
@@ -311,43 +311,43 @@ const S_Title: React.FC<{ d: number }> = ({ d }) => {
     <AbsoluteFill>
       <Footage src="b_7969484.mp4" d={d} blur={14} dim={0.25} />
       <Center top={290}><Words text="It's called" start={0} each={3} dur={14} dy={24} blur={8} style={{ font: `500 italic 72px ${SERIF}`, color: INK, textShadow: shadow }} /></Center>
-      <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: mix(422, 170, p), z: mix(1, 1.7, p), x: mix(195, 120, p) }}
-        boxes={[{ r: { ...LAYOUT.title, w: 196 }, p: ramp(f, 16, 12, EASE.snappy), pad: 6 }, { r: LAYOUT.verified, p: ramp(f, 26, 12, EASE.snappy), pad: 4 }]} />
+      <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: mix(422, 190, p), z: mix(1, 1.08, p), x: 195 }}
+        boxes={[{ r: { ...LAYOUT.title, w: 270 }, p: ramp(f, 16, 12, EASE.snappy), pad: 6 }, { r: LAYOUT.verified, p: ramp(f, 26, 12, EASE.snappy), pad: 4 }]} />
     </AbsoluteFill>
   );
 };
 
 const S_Zero: React.FC<{ d: number }> = ({ d }) => (
   <AbsoluteFill>
-    <Footage src="b_7969484.mp4" d={d} dim={0.2} />
+    <Footage src="b_8060931.mp4" d={d} dim={0.3} />
     <Center top={470}><Pop at={0} style={{ font: `500 420px ${SERIF}`, letterSpacing: '-0.06em', color: GOLD, lineHeight: 1, textShadow: shadow }}>€0</Pop></Center>
     <Center top={930}><Pop at={8} from={1.15} style={{ ...CAPS, fontSize: 104 }}><Hi at={12}>tuition</Hi></Pop></Center>
-    <Center top={1080}><Words text="Bachelor's · Master's · PhD" start={16} each={2} dur={14} dy={16} blur={6} style={{ font: `600 46px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+    <Center top={1080}><Words text="for the whole master's · 1–2 years" start={16} each={2} dur={14} dy={16} blur={6} style={{ font: `600 46px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
   </AbsoluteFill>
 );
 
 const S_Stipend: React.FC<{ d: number }> = ({ d }) => (
   <AbsoluteFill>
-    <Footage src="b_7710775.mp4" d={d} dim={0.28} />
-    <Center top={430}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 84 }}>+ they pay you</Pop></Center>
+    <Footage src="b_31402662.mp4" d={d} dim={0.3} />
+    <Center top={430}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 84 }}>+ the EU pays you</Pop></Center>
     <Center top={560}>
-      <Pop at={6} from={1.1} style={{ display: 'flex', justifyContent: 'center', alignItems: 'baseline', font: `500 300px ${SERIF}`, letterSpacing: '-0.05em', color: GOLD, lineHeight: 1, textShadow: shadow }}>
-        <span>~€</span><DigitRoll value="110" delay={10} fontSize={300} color={GOLD} />
+      <Pop at={6} from={1.1} style={{ display: 'flex', justifyContent: 'center', alignItems: 'baseline', font: `500 250px ${SERIF}`, letterSpacing: '-0.05em', color: GOLD, lineHeight: 1, textShadow: shadow }}>
+        <span>€1,</span><DigitRoll value="400" delay={10} fontSize={250} color={GOLD} />
       </Pop>
     </Center>
     <Center top={930}><Pop at={22} from={1.15} style={{ ...CAPS, fontSize: 96 }}><Hi at={26}>a month</Hi></Pop></Center>
-    <Center top={1080}><Words text="HUF 43,700 · modest, not enough to live on alone" start={34} each={1} dur={12} dy={14} blur={6} style={{ font: `600 42px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
+    <Center top={1080}><Words text="every month of the programme · fixed EU rate" start={34} each={1} dur={12} dy={14} blur={6} style={{ font: `600 42px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
   </AbsoluteFill>
 );
 
 const S_Dorm: React.FC<{ d: number }> = ({ d }) => {
   const f = useCurrentFrame(); const p = ramp(f, 0, 26, bezier(0.2, 0.7, 0.1, 1));
-  const r = { x: LAYOUT.accom.x, y: LAYOUT.accom.y, w: LAYOUT.accom.w, h: LAYOUT.health.y + LAYOUT.health.h - LAYOUT.accom.y };
+  const r = { x: LAYOUT.accom.x, y: LAYOUT.accom.y, w: LAYOUT.accom.w, h: LAYOUT.travel.y + LAYOUT.travel.h - LAYOUT.accom.y };
   return (
     <AbsoluteFill>
       <Footage src="b_7683445.mp4" d={d} blur={14} dim={0.25} />
-      <Center top={268}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 92 }}><Hi at={6}>Free dorm</Hi></Pop></Center>
-      <Center top={366}><Words text="or ~€100/month for rent + insurance" start={8} each={1} dur={12} dy={14} blur={6} style={{ font: `600 40px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+      <Center top={268}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 92 }}><Hi at={6}>+ Travel & visa</Hi></Pop></Center>
+      <Center top={366}><Words text="installation costs + insurance covered" start={8} each={1} dur={12} dy={14} blur={6} style={{ font: `600 40px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: mix(422, r.y + r.h / 2, p), z: mix(1, 1.15, p) }} boxes={[{ r, p: ramp(f, 24, 12, EASE.snappy), pad: 10, dim: true }]} />
     </AbsoluteFill>
   );
@@ -385,14 +385,16 @@ const S_Dates: React.FC<{ d: number }> = ({ d }) => {
       <Footage src="b_9057678.mp4" d={d} dim={0.35} flip />
       {A ? (
         <>
-          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>Last round closed</Pop></Center>
-          <Center top={590}><Pop at={4} style={{ ...CAPS, fontSize: 190 }}>15 JAN</Pop></Center>
+          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>Winners in 2024</Pop></Center>
+          <Center top={590}><Pop at={4} style={{ ...CAPS, fontSize: 190 }}>2,603</Pop></Center>
+          <Center top={800}><Words text="from 137 countries · Pakistan had the most" start={12} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+          <Center top={880}><Words text="figure: Higher Education Commission Pakistan, Jul 2024" start={20} each={1} dur={12} dy={10} blur={4} style={{ font: `500 30px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
         </>
       ) : (
         <>
-          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>The 2027/28 round</Pop></Center>
-          <Center top={600}><Pop at={4} style={SER}><span style={{ fontSize: 150 }}>opens soon</span></Pop></Center>
-          <Center top={830}><Words text="date not announced yet" start={14} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
+          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>Deadline?</Pop></Center>
+          <Center top={600}><Pop at={4} style={SER}><span style={{ fontSize: 132 }}>each programme</span></Pop></Center>
+          <Center top={830}><Words text="sets its own — check before you apply" start={14} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
         </>
       )}
       <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: f >= half && f < half + 3 ? [0.35, 0.18, 0.06][f - half] : 0 }} />
@@ -416,7 +418,7 @@ const Url: React.FC<{ at: number; size?: number }> = ({ at, size = 78 }) => {
 
 const S_Cta: React.FC<{ d: number }> = ({ d }) => (
   <AbsoluteFill>
-    <Footage src="b_34783228.mp4" d={d} dim={0.35} from={120} />
+    <Footage src="b_30156205.mp4" d={d} dim={0.4} from={120} />
     <Center top={420}><Words text="Before you apply:" start={0} each={2} dur={12} dy={20} blur={8} style={{ font: `700 52px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
     <Center top={510}><Words text="FULL CHECKLIST" start={4} each={3} dur={14} dy={50} blur={14} style={{ ...CAPS, fontSize: 112, flexWrap: 'nowrap', whiteSpace: 'nowrap' }} /></Center>
     <Center top={650}><Words text="documents · deadlines · costs" start={12} each={2} dur={14} dy={24} blur={8} style={{ ...SER, fontSize: 74 }} /></Center>

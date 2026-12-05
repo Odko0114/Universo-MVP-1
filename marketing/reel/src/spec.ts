@@ -1,13 +1,13 @@
 export const SPEC = {
   "series": "IS IT REAL?",
-  "source": "stipendiumhungaricum.hu",
-  "checked": "4 Dec 2026",
+  "source": "Erasmus+ Programme Guide (EU)",
+  "checked": "5 Dec 2026",
   "verdict": "REAL",
-  "verdictSub": "with a catch",
+  "verdictSub": "but it's tough",
   "catch": [
-    "Your country must be a partner",
-    "It has to nominate you",
-    "Places are limited"
+    "Only the top-ranked win",
+    "Max 10% per nationality",
+    "Apply to each programme"
   ],
   "markPaths": [
     "M21.5 38.8 L28.6 42.7 L29.7 44.9 L65 70 L70.1 72.2 L80.6 80.6 L83.8 86.3 L85.3 86.8 L85.3 127.3 L86.1 127.8 L85.3 129.5 L85.7 146.7 L84.9 148 L86.1 148.9 L88.5 158.6 L94.7 164.8 L94.3 167 L92.4 165.2 L93.5 164.8 L92.8 163.9 L88.5 163.4 L80.6 158.6 L77.5 155.1 L29.4 120.3 L21.9 111 L19.2 101.3 L20 99.1 L19.2 88.5 L20.4 81.9 L19.6 67 L18.8 67.8 L20.4 60.8 L19.6 47.1 L20.4 39.6 Z",

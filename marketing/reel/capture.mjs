@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1243/chrome-linux64/chrome' });
 const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3 });
-await p.goto('http://localhost:4555/scholarship/stipendium-hungaricum', { waitUntil: 'networkidle' });
+await p.goto('http://localhost:4555/scholarship/erasmus-mundus-joint-master-degrees', { waitUntil: 'networkidle' });
 await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(800);
 await p.addStyleTag({ content: 'nav.tabbar, .tabbar, [class*="tab-bar"], [class*="bottom-nav"]{display:none!important}' });
 // hide any fixed/sticky element at the bottom of the viewport
@@ -14,8 +14,8 @@ const rects = await p.evaluate(() => {
   out.title = r(document.querySelector('h1'));
   out.verified = r(find(/^Verified/));
   out.deadline = r(find(/^Deadline/i)?.parentElement || find(/^Deadline/i));
-  out.accom = r(find(/^Accommodation/));
-  out.health = r(find(/^Health insurance/));
+  out.accom = r(find(/^Living allowance|^Stipend|^Monthly/i)); out.travel = r(find(/^Travel/));
+  out.health = r(find(/^Insurance|^Health insurance/i));
   out.pageH = document.documentElement.scrollHeight;
   return out; });
 fs.writeFileSync('src/layout.json', JSON.stringify(rects, null, 1)); console.log(rects);
