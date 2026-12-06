@@ -1,0 +1,73 @@
+{
+  "_readme": "Sourced answers shown at the top of /study-in/<country>. Every fact carries the official URL it came from and the date it was checked. No source = it doesn't go in. Re-check each entry at least every 6 months; amounts change.",
+  "Germany": {
+    "checked": "2026-12-06",
+    "title": "Is it free to study in Germany? Tuition, costs and universities",
+    "description": "Mostly: no tuition at most public universities. But Baden-Württemberg charges non-EU students €1,500 a semester, TUM €2,000–6,000, and a visa needs €11,904. Checked Dec 2026.",
+    "question": "Is it free to study in Germany for international students?",
+    "verdict": "Half true",
+    "answer": "Mostly, but not everywhere and never at zero cost. Most public universities in Germany charge no tuition fee, also for students from outside the EU. The big exceptions: every university in Baden-Württemberg charges non-EU students €1,500 per semester, and the Technical University of Munich (TUM) charges non-EU students €2,000–6,000 per semester. Every student also pays a semester fee, and for a student visa you must show €11,904 for one year of living costs.",
+    "facts": [
+      {
+        "label": "Public universities",
+        "value": "No general tuition fee",
+        "note": "Germany abolished general tuition fees in 2014. Private universities do charge, and some states and universities make exceptions (below).",
+        "source": "https://www.make-it-in-germany.com/en/advice-support/glossary/glossary-studiengebuehren",
+        "source_name": "Make it in Germany (Federal Government)"
+      },
+      {
+        "label": "Baden-Württemberg (Heidelberg, Freiburg, Stuttgart, Mannheim…)",
+        "value": "€1,500 per semester",
+        "note": "For students from outside the EU/EEA, at all universities in the state since winter 2017/18. Doctoral and exchange students are exempt.",
+        "source": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students",
+        "source_name": "Baden-Württemberg Ministry of Science"
+      },
+      {
+        "label": "Technical University of Munich (TUM)",
+        "value": "€2,000–6,000 per semester",
+        "note": "Non-EU/EEA students who started from winter 2024/25: bachelor's usually €2,000 or €3,000, master's €4,000 or €6,000. New students from winter 2027/28 pay €2,300–3,400 (bachelor's) or €4,600–6,800 (master's).",
+        "source": "https://www.tum.de/en/studies/fees/tuition",
+        "source_name": "TUM"
+      },
+      {
+        "label": "Semester fee (everyone)",
+        "value": "e.g. €190 or €321 per semester",
+        "note": "Pays for student services and often a public-transport ticket. Examples: €190 at the University of Freiburg; €321 at TU Dortmund (summer 2026). It differs by university.",
+        "source": "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/",
+        "source_name": "University of Freiburg",
+        "source2": "https://www.tu-dortmund.de/storages/tu_website/Dezernat_4/Dez._4.2/Vordrucke/Im_Studium/SoSe26Merkblatt.englisch.pdf",
+        "source2_name": "TU Dortmund"
+      },
+      {
+        "label": "Money for the student visa",
+        "value": "€11,904 for one year",
+        "note": "€992 per month, usually shown with a blocked account. Confirm the current amount with the German embassy in your country before you apply.",
+        "source": "https://nigeria.diplo.de/ng-en/2776104-2776104",
+        "source_name": "German Embassy Abuja"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which universities in Germany charge tuition to international students?",
+        "a": "All universities in Baden-Württemberg charge students from outside the EU/EEA €1,500 per semester, and the Technical University of Munich charges non-EU students €2,000–6,000 per semester. Private universities charge fees too. Other public universities can have their own rules for some programmes, so always open the official fee page of the programme you want.",
+        "sources": [
+          "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students",
+          "https://www.tum.de/en/studies/fees/tuition"
+        ]
+      },
+      {
+        "q": "How much money do I need in a blocked account for Germany?",
+        "a": "German missions currently ask students for €992 per month, which is €11,904 for one year. The amount is set by the German government and can change, so check the website of the German embassy in your country before you transfer money.",
+        "sources": ["https://nigeria.diplo.de/ng-en/2776104-2776104"]
+      },
+      {
+        "q": "What is the semester fee in Germany?",
+        "a": "A fee every student pays each semester, even where there is no tuition. It covers student services and often a public-transport ticket. It differs by university: €190 at the University of Freiburg, €321 at TU Dortmund in summer 2026.",
+        "sources": [
+          "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/",
+          "https://www.tu-dortmund.de/storages/tu_website/Dezernat_4/Dez._4.2/Vordrucke/Im_Studium/SoSe26Merkblatt.englisch.pdf"
+        ]
+      }
+    ]
+  }
+}

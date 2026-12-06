@@ -195,3 +195,48 @@ test("slug and clip", () => {
   assert.equal(slug("València"), "valencia");
   assert.ok(clip("word ".repeat(80)).length <= 155);
 });
+
+test("country guide: Germany answers 'is it free' first, every fact sourced, FAQPage matches the page", async () => {
+  const guides = require("../data/country-guides.json");
+  for (const [country, g] of Object.entries(guides)) {
+    if (country.startsWith("_")) continue;
+    assert.match(g.checked, /^\d{4}-\d{2}-\d{2}$/, country + " checked date");
+    for (const f of g.facts)
+      assert.match(
+        f.source,
+        /^https:\/\//,
+        `${country}: ${f.label} has a source`,
+      );
+    for (const f of g.faq)
+      assert.ok(
+        f.sources.length && f.sources.every((u) => /^https:\/\//.test(u)),
+        f.q,
+      );
+  }
+  const r = await get("/study-in/germany");
+  assert.equal(r.status, 200);
+  assert.match(r.text, /<title>Is it free to study in Germany\?/);
+  const answer = r.text.indexOf('id="is-it-free"');
+  assert.ok(
+    answer > 0 && answer < r.text.indexOf("<h2>Universities in"),
+    "answer before the list",
+  );
+  assert.match(r.text, /Last checked against the official sources/);
+  assert.match(
+    r.text,
+    /href="https:\/\/www\.tum\.de\/en\/studies\/fees\/tuition"/,
+  );
+  const ld = [
+    ...r.text.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g),
+  ]
+    .map((m) => JSON.parse(m[1]))
+    .find((d) => d["@type"] === "FAQPage");
+  assert.ok(ld, "FAQPage markup");
+  assert.equal(ld.mainEntity[0].name, guides.Germany.question);
+  for (const q of ld.mainEntity)
+    assert.ok(!/</.test(q.acceptedAnswer.text), "plain text");
+  // A country without a guide keeps its generic page and gets no FAQ markup.
+  const fr = await get("/study-in/france");
+  assert.ok(!/id="is-it-free"/.test(fr.text));
+  assert.ok(!/"FAQPage"/.test(fr.text));
+});

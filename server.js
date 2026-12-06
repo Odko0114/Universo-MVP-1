@@ -3143,6 +3143,7 @@ const readPage = (file) =>
 const seoPages = createSeoPages({
   universities: UNIVERSITIES,
   scholarships: curatedScholarships.allCurated(),
+  guides: require("./data/country-guides.json"),
 });
 const SHELL = readPage("index.html").replace(
   "<!--SITE_FOOTER-->",

@@ -50,13 +50,16 @@ const universities = [
     fields_of_study: [F.ENG, F.CS, F.SCI, F.BIZ, F.MED],
     degree_levels: ["Bachelor", "Master", "PhD"],
     language_of_instruction: ["English", "German"],
+    // Checked 2026-12-06 on tum.de/en/studies/fees/tuition. Year = 2 semesters.
     tuition_range: {
-      min: 0,
-      max: 6000,
+      min: 4000,
+      max: 13600,
       currency: EUR,
       period: "year",
-      note: "No tuition for most public programs; semester fee ~€150. Select English Master programs charge fees.",
+      note: "Non-EU/EEA students who start from winter 2024/25 pay tuition: bachelor's usually €2,000 or €3,000 per semester, master's usually €4,000 or €6,000 per semester (exact figure on each programme page). New students from winter 2027/28: €2,300/€3,400 (bachelor's) and €4,600/€6,800 (master's). EU/EEA citizens pay no tuition. A semester fee is charged on top.",
     },
+    sources: { tuition: "https://www.tum.de/en/studies/fees/tuition" },
+    last_verified_at: "2026-12-06",
     estimated_living_cost: {
       min: 1100,
       max: 1600,
@@ -88,12 +91,17 @@ const universities = [
     degree_levels: ["Bachelor", "Master", "PhD"],
     language_of_instruction: ["English", "German"],
     tuition_range: {
-      min: 1500,
+      min: 3000,
       max: 3000,
       currency: EUR,
       period: "year",
-      note: "€1,500/semester for non-EU students; lower fees for EU/EEA.",
+      note: "Non-EU/EEA students pay €1,500 per semester (Baden-Württemberg state law). EU/EEA citizens pay no tuition. Everyone pays the €190 semester fee.",
     },
+    sources: {
+      tuition:
+        "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/",
+    },
+    last_verified_at: "2026-12-06",
     estimated_living_cost: {
       min: 950,
       max: 1400,
@@ -125,12 +133,17 @@ const universities = [
     degree_levels: ["Bachelor", "Master", "PhD"],
     language_of_instruction: ["English", "German"],
     tuition_range: {
-      min: 0,
+      min: 3000,
       max: 3000,
       currency: EUR,
       period: "year",
-      note: "No tuition for most public programs; semester fee applies. Some MBA/Master programs charge.",
+      note: "Non-EU/EEA students pay €1,500 per semester on top of the semester fee (Baden-Württemberg state law). EU/EEA citizens are exempt.",
     },
+    sources: {
+      tuition:
+        "https://www.uni-mannheim.de/en/academics/coming-to-mannheim/international-students/prior-to-your-arrival/tuition-fees-for-international-students/",
+    },
+    last_verified_at: "2026-12-06",
     estimated_living_cost: {
       min: 950,
       max: 1400,
@@ -162,12 +175,17 @@ const universities = [
     degree_levels: ["Bachelor", "Master", "PhD"],
     language_of_instruction: ["English", "German"],
     tuition_range: {
-      min: 0,
+      min: 3000,
       max: 3000,
       currency: EUR,
       period: "year",
-      note: "No general tuition; semester fee ~€200. Non-EU fees may apply in Baden-Württemberg.",
+      note: "Non-EU/EEA students pay €1,500 per semester for bachelor's and consecutive master's programmes (Baden-Württemberg state law). EU/EEA citizens and doctoral students are exempt. Other semester fees apply on top.",
     },
+    sources: {
+      tuition:
+        "https://uni-konstanz.de/fr/study/study-essentials/finances/tuition-fees/fees-for-international-students-and-for-second-degree-studies",
+    },
+    last_verified_at: "2026-12-06",
     estimated_living_cost: {
       min: 950,
       max: 1400,
@@ -200,11 +218,16 @@ const universities = [
     language_of_instruction: ["English", "German"],
     tuition_range: {
       min: 0,
-      max: 1000,
+      max: 0,
       currency: EUR,
       period: "year",
-      note: "No tuition; semester social contribution ~€330 (includes transit ticket).",
+      note: "No tuition fee. Every student pays a semester contribution: €321 in summer 2026, most of it the public-transport ticket.",
     },
+    sources: {
+      tuition:
+        "https://www.tu-dortmund.de/storages/tu_website/Dezernat_4/Dez._4.2/Vordrucke/Im_Studium/SoSe26Merkblatt.englisch.pdf",
+    },
+    last_verified_at: "2026-12-06",
     estimated_living_cost: {
       min: 900,
       max: 1300,
