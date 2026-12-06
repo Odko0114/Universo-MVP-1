@@ -1,13 +1,21 @@
 export const SPEC = {
   "series": "IS IT REAL?",
-  "source": "Erasmus+ Programme Guide (EU)",
-  "checked": "5 Dec 2026",
-  "verdict": "REAL",
-  "verdictSub": "but it's tough",
+  "source": "official German sources",
+  "sourceUrls": [
+    "https://www.make-it-in-germany.com/en/advice-support/glossary/glossary-studiengebuehren",
+    "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students",
+    "https://www.tum.de/en/studies/fees/tuition",
+    "https://nigeria.diplo.de/ng-en/2776104-2776104",
+    "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/"
+  ],
+  "page": "https://universo-edu.com/study-in/germany",
+  "checked": "6 Dec 2026",
+  "verdict": "HALF TRUE",
+  "verdictSub": "mostly free, not everywhere",
   "catch": [
-    "Only the top-ranked win",
-    "Max 10% per nationality",
-    "Apply to each programme"
+    "Everyone pays a semester fee",
+    "Visa: €11,904 in the bank",
+    "Private universities charge"
   ],
   "markPaths": [
     "M21.5 38.8 L28.6 42.7 L29.7 44.9 L65 70 L70.1 72.2 L80.6 80.6 L83.8 86.3 L85.3 86.8 L85.3 127.3 L86.1 127.8 L85.3 129.5 L85.7 146.7 L84.9 148 L86.1 148.9 L88.5 158.6 L94.7 164.8 L94.3 167 L92.4 165.2 L93.5 164.8 L92.8 163.9 L88.5 163.4 L80.6 158.6 L77.5 155.1 L29.4 120.3 L21.9 111 L19.2 101.3 L20 99.1 L19.2 88.5 L20.4 81.9 L19.6 67 L18.8 67.8 L20.4 60.8 L19.6 47.1 L20.4 39.6 Z",
@@ -16,48 +24,43 @@ export const SPEC = {
   "scenes": [
     {
       "kind": "claim",
-      "voice": 3.01,
-      "say": "Can you really study in Europe for free, and get paid for it?"
+      "say": "Free university in Germany for international students? Is it real?"
     },
     {
       "kind": "verdict",
-      "voice": 2.47,
-      "say": "In Hungary, yes. It's real. But there's a catch."
+      "say": "Half true: mostly free, not everywhere."
     },
     {
       "kind": "title",
-      "voice": 1.81,
-      "say": "It's called Stipendium Hungaricum."
+      "say": "We checked it on the official pages."
     },
     {
       "kind": "zero",
-      "voice": 1.09,
-      "say": "Tuition is free."
+      "say": "Most public universities: zero tuition, also for non-EU students."
     },
     {
-      "kind": "stipend",
-      "voice": 2.97,
-      "say": "About a hundred and ten euros a month. Small, but real."
+      "kind": "bw",
+      "say": "But in Baden-Württemberg, non-EU students pay €1,500 a semester."
     },
     {
-      "kind": "dorm",
-      "voice": 3.09,
-      "say": "Plus a free dorm place or help with rent, and health insurance."
+      "kind": "tum",
+      "say": "And TUM in Munich charges €2,000–6,000 a semester."
     },
     {
       "kind": "catch",
-      "voice": 4.01,
-      "say": "The catch: your country has to be a partner, and nominate you. Places are limited."
+      "say": "Everyone pays a semester fee, the visa needs €11,904, private universities charge."
     },
     {
       "kind": "dates",
-      "voice": 3.67,
-      "say": "Last year's deadline was January fifteenth. The new round opens soon."
+      "say": "Visa money: €992 a month. TUM fees rise for new students from winter 2027/28."
     },
     {
       "kind": "cta",
-      "voice": 5.08,
-      "say": "Send this to a friend who wants to study abroad. Full checklist on universo edu dot com."
+      "say": "Full checklist free on universo-edu.com."
+    },
+    {
+      "kind": "end",
+      "say": "Send this to a friend who's applying."
     }
   ]
 } as const;
