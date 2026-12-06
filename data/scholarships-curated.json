@@ -153,8 +153,8 @@
     "scope": "curated",
     "tagline": "A €5,000 first-year contribution for non-EEA students at participating Dutch universities.",
     "verification": {
-      "sources": ["https://www.studyinnl.org/finances/holland-scholarship"],
-      "date": "2026-09-01",
+      "sources": ["https://www.studyinnl.org/finances/nl-scholarship"],
+      "date": "2026-12-06",
       "status": "verified"
     },
     "degree_levels": ["Bachelor's", "Master's"],
@@ -187,9 +187,9 @@
         "Apply for admission and for the scholarship as the institution directs.",
         "The institution selects the recipients."
       ],
-      "portal": "https://www.studyinnl.org/finances/holland-scholarship",
+      "portal": "https://www.studyinnl.org/finances/nl-scholarship",
       "deadline": "",
-      "deadline_note": "No single deadline — each institution sets its own (applications for 2026/27 opened 1 November 2025). Common deadlines are 1 February or 1 May; confirm on your institution's page.",
+      "deadline_note": "No single deadline — each institution sets its own. Applications for 2027-2028 are open now (checked 6 December 2026); find your institution's deadline on its own page.",
       "cycle": "annual"
     },
     "important": [
@@ -460,8 +460,12 @@
     "scope": "curated",
     "tagline": "A full scholarship for Master's study in Sweden — but only for citizens of 34 specific countries, with work and leadership experience.",
     "verification": {
-      "sources": ["https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/"],
-      "date": "2026-09-01",
+      "sources": [
+        "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+        "https://www.kau.se/en/si-scholarship-global-professionals",
+        "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/key-dates-for-masters-studies/"
+      ],
+      "date": "2026-12-06",
       "status": "verified"
     },
     "degree_levels": ["Master's"],
@@ -474,7 +478,7 @@
     },
     "duration": "The full length of the eligible master's programme.",
     "eligibility": {
-      "countries_note": "RESTRICTED to citizens of 34 specific countries (across Africa, Asia, Latin America and Eastern Europe) — e.g. Bangladesh, Brazil, Egypt, Indonesia, Kenya, Ukraine, Vietnam. It is NOT open to all international students. Check SI's official eligible-country list for the current year.",
+      "countries_note": "RESTRICTED to citizens of specific countries — it is NOT open to all international students. For 2027 the list includes Armenia, Azerbaijan, Bangladesh, Belarus, Bolivia, Brazil, Colombia, Ecuador, Egypt, Ethiopia, Georgia, Guatemala, Indonesia, Iraq, Jordan, Kenya, Liberia, Malaysia, Mexico, Moldova, Morocco, Nigeria, Peru, the Philippines, Rwanda, Senegal, South Africa, Tanzania, Thailand, Uganda, Ukraine, Uzbekistan, Vietnam and Zambia. India, Pakistan and Iran are not on it. Check SI's official list before you apply.",
       "academic": "Meet the admission requirements of an eligible master's programme.",
       "age": "No general age limit stated.",
       "language": "As required by the programme (usually English).",
@@ -490,13 +494,14 @@
     "application": {
       "route": "Two steps: first apply and be admitted to an eligible master's programme via University Admissions; then apply separately to SI for the scholarship.",
       "steps": [
-        "Apply to eligible master's programmes via University Admissions by mid-January.",
-        "Once eligible, submit the SI scholarship application in the SI portal (late February).",
+        "Apply to eligible master's programmes via University Admissions (universityadmissions.se) between 16 October 2026 and 15 January 2027.",
+        "Send your supporting documents by 1 February 2027.",
+        "Submit the SI scholarship application in the SI portal, open 9–25 February 2027.",
         "SI selects scholarship holders; admission results follow."
       ],
       "portal": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
-      "deadline": "2026-01-15",
-      "deadline_note": "University Admissions deadline ~15 January 2026; the SI scholarship window is ~9–25 February 2026. Confirm the current year's dates on si.se.",
+      "deadline": "2027-01-15",
+      "deadline_note": "Step 1 closes 15 January 2027 (University Admissions, master's starting autumn 2027). The SI scholarship portal is open 9–25 February 2027 — only for people who applied to an eligible programme by 15 January.",
       "cycle": "annual"
     },
     "important": [
