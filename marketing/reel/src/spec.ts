@@ -1,21 +1,18 @@
 export const SPEC = {
   "series": "IS IT REAL?",
-  "source": "official German sources",
+  "source": "Swedish Institute (si.se)",
   "sourceUrls": [
-    "https://www.make-it-in-germany.com/en/advice-support/glossary/glossary-studiengebuehren",
-    "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students",
-    "https://www.tum.de/en/studies/fees/tuition",
-    "https://nigeria.diplo.de/ng-en/2776104-2776104",
-    "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/"
+    "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+    "https://www.kau.se/en/si-scholarship-global-professionals"
   ],
-  "page": "https://universo-edu.com/study-in/germany",
-  "checked": "6 Dec 2026",
-  "verdict": "HALF TRUE",
-  "verdictSub": "mostly free, not everywhere",
+  "page": "https://universo-edu.com/scholarship/swedish-institute-scholarships",
+  "checked": "7 Dec 2026",
+  "verdict": "REAL",
+  "verdictSub": "but only 34 countries",
   "catch": [
-    "Everyone pays a semester fee",
-    "Visa: €11,904 in the bank",
-    "Private universities charge"
+    "Only 34 countries can apply",
+    "Work + leadership experience",
+    "Get into a master's first"
   ],
   "markPaths": [
     "M21.5 38.8 L28.6 42.7 L29.7 44.9 L65 70 L70.1 72.2 L80.6 80.6 L83.8 86.3 L85.3 86.8 L85.3 127.3 L86.1 127.8 L85.3 129.5 L85.7 146.7 L84.9 148 L86.1 148.9 L88.5 158.6 L94.7 164.8 L94.3 167 L92.4 165.2 L93.5 164.8 L92.8 163.9 L88.5 163.4 L80.6 158.6 L77.5 155.1 L29.4 120.3 L21.9 111 L19.2 101.3 L20 99.1 L19.2 88.5 L20.4 81.9 L19.6 67 L18.8 67.8 L20.4 60.8 L19.6 47.1 L20.4 39.6 Z",
@@ -24,35 +21,35 @@ export const SPEC = {
   "scenes": [
     {
       "kind": "claim",
-      "say": "Free university in Germany for international students? Is it real?"
+      "say": "Sweden pays your tuition plus SEK 12,000 a month? Is it real?"
     },
     {
       "kind": "verdict",
-      "say": "Half true: mostly free, not everywhere."
+      "say": "Real, but only for citizens of 34 countries."
     },
     {
       "kind": "title",
-      "say": "We checked it on the official pages."
+      "say": "We checked it on the official page."
     },
     {
-      "kind": "zero",
-      "say": "Most public universities: zero tuition, also for non-EU students."
+      "kind": "tuition",
+      "say": "Full tuition paid by the Swedish Institute, for a master's."
     },
     {
-      "kind": "bw",
-      "say": "But in Baden-Württemberg, non-EU students pay €1,500 a semester."
+      "kind": "stipend",
+      "say": "Plus SEK 12,000 a month to live on and a travel grant. No insurance."
     },
     {
-      "kind": "tum",
-      "say": "And TUM in Munich charges €2,000–6,000 a semester."
+      "kind": "countries",
+      "say": "Only 34 countries: Bangladesh, Nigeria, Egypt, Indonesia and more. Not India or Pakistan."
     },
     {
       "kind": "catch",
-      "say": "Everyone pays a semester fee, the visa needs €11,904, private universities charge."
+      "say": "You need work and leadership experience, and you must get into a master's first."
     },
     {
       "kind": "dates",
-      "say": "Visa money: €992 a month. TUM fees rise for new students from winter 2027/28."
+      "say": "Apply to the master's by 15 January 2027. Scholarship form 8 to 24 February."
     },
     {
       "kind": "cta",

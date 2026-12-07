@@ -280,13 +280,13 @@ const S_Claim: React.FC<{ d: number }> = ({ d }) => {
   const zoom = mix(1.28, 1, z);
   return (
     <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy}px)` }}>
-      <Footage src="b_29955338.mp4" d={d} dim={0.2} />
+      <Footage src="b_32717694.mp4" d={d} dim={0.2} />
       <div style={{ position: 'absolute', inset: 0, transform: `scale(${zoom})`, filter: z > 0.99 ? undefined : `blur(${(1 - z) * 8}px)` }}>
-        <Center top={430}><div style={{ ...CAPS, fontSize: 112, lineHeight: 0.94, whiteSpace: 'nowrap' }}>FREE UNIVERSITY<br />IN GERMANY</div></Center>
+        <Center top={430}><div style={{ ...CAPS, fontSize: 112, lineHeight: 0.94, whiteSpace: 'nowrap' }}>SWEDEN PAYS<br />YOUR TUITION</div></Center>
       </div>
-      <Center top={690}><Words text="for international students?" start={8} each={3} dur={12} dy={40} blur={12} style={{ ...SER, fontSize: 84 }} /></Center>
+      <Center top={690}><Words text="+ SEK 12,000 a month?" start={8} each={3} dur={12} dy={40} blur={12} style={{ ...SER, fontSize: 84 }} /></Center>
       <Center top={1010}><Pop at={24} style={{ font: `900 92px ${SANS}`, letterSpacing: '-0.02em', color: INK, textShadow: shadow }}><Hi at={28}>Is it real?</Hi></Pop></Center>
-      <Center top={1150}><Words text="We checked the official sources ↓" start={36} each={2} dur={12} dy={14} blur={6} style={{ font: `700 42px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+      <Center top={1150}><Words text="We checked the official source ↓" start={36} each={2} dur={12} dy={14} blur={6} style={{ font: `700 42px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
       <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: f < 3 ? [0.5, 0.25, 0.08][f] : 0 }} />
     </AbsoluteFill>
   );
@@ -296,11 +296,11 @@ const S_Verdict: React.FC<{ d: number }> = ({ d }) => {
   const f = useCurrentFrame(); const enter = ramp(f, 0, 14, EASE.snappy); const [sx, sy] = slamShake(f, 30 + 15);
   return (
     <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy}px)` }}>
-      <Footage src="b_29955338.mp4" d={d} blur={14} dim={0.25} from={90} />
-      <Words text="Checking the official sources…" start={0} each={2} dur={14} dy={20} blur={8} style={{ position: 'absolute', left: 60, right: 60, top: 300, font: `700 44px ${SANS}`, color: INK, textShadow: shadow }} />
+      <Footage src="b_34508982.mp4" d={d} blur={14} dim={0.25} from={90} />
+      <Words text="Checking the official source…" start={0} each={2} dur={14} dy={20} blur={8} style={{ position: 'absolute', left: 60, right: 60, top: 300, font: `700 44px ${SANS}`, color: INK, textShadow: shadow }} />
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: 640, z: 1 }} enter={enter} />
       <Scan start={4} passes={2} dur={36} />
-      <Slam at={30} word={SPEC.verdict} sub={SPEC.verdictSub} cy={900} size={150} />
+      <Slam at={30} word={SPEC.verdict} sub={SPEC.verdictSub} cy={900} size={190} />
     </AbsoluteFill>
   );
 };
@@ -320,35 +320,35 @@ const S_Title: React.FC<{ d: number }> = ({ d }) => {
 
 const S_Zero: React.FC<{ d: number }> = ({ d }) => (
   <AbsoluteFill>
-    <Footage src="b_8060931.mp4" d={d} dim={0.3} />
-    <Center top={470}><Pop at={0} style={{ font: `500 420px ${SERIF}`, letterSpacing: '-0.06em', color: GOLD, lineHeight: 1, textShadow: shadow }}>€0</Pop></Center>
-    <Center top={930}><Pop at={8} from={1.15} style={{ ...CAPS, fontSize: 104 }}><Hi at={12}>tuition</Hi></Pop></Center>
-    <Center top={1080}><Words text="at most public universities · also for non-EU students" start={16} each={2} dur={14} dy={16} blur={6} style={{ font: `600 46px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
+    <Footage src="b_36762078.mp4" d={d} dim={0.3} />
+    <Center top={500}><Pop at={0} style={{ font: `500 330px ${SERIF}`, letterSpacing: '-0.05em', color: GOLD, lineHeight: 1, textShadow: shadow }}>100%</Pop></Center>
+    <Center top={880}><Pop at={8} from={1.15} style={{ ...CAPS, fontSize: 104 }}><Hi at={12}>tuition paid</Hi></Pop></Center>
+    <Center top={1030}><Words text="SI pays your Swedish university directly · master's only" start={16} each={2} dur={14} dy={16} blur={6} style={{ font: `600 46px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
   </AbsoluteFill>
 );
 
 const S_BW: React.FC<{ d: number }> = ({ d }) => (
   <AbsoluteFill>
-    <Footage src="b_31402662.mp4" d={d} dim={0.3} />
-    <Center top={360}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 76, lineHeight: 1.02 }}>BUT IN<br />BADEN-WÜRTTEMBERG</Pop></Center>
-    <Center top={560}>
-      <Pop at={6} from={1.1} style={{ display: 'flex', justifyContent: 'center', alignItems: 'baseline', font: `500 250px ${SERIF}`, letterSpacing: '-0.05em', color: GOLD, lineHeight: 1, textShadow: shadow }}>
-        <span>€1,</span><DigitRoll value="500" delay={10} fontSize={250} color={GOLD} />
+    <Footage src="b_32821713.mp4" d={d} dim={0.3} />
+    <Center top={380}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 92, lineHeight: 1.02 }}>PLUS</Pop></Center>
+    <Center top={540}>
+      <Pop at={6} from={1.1} style={{ display: 'flex', justifyContent: 'center', alignItems: 'baseline', font: `500 200px ${SERIF}`, letterSpacing: '-0.05em', color: GOLD, lineHeight: 1, textShadow: shadow, whiteSpace: 'nowrap' }}>
+        <span>SEK 12,</span><DigitRoll value="000" delay={10} fontSize={200} color={GOLD} />
       </Pop>
     </Center>
-    <Center top={930}><Pop at={22} from={1.15} style={{ ...CAPS, fontSize: 96 }}><Hi at={26}>per semester</Hi></Pop></Center>
-    <Center top={1080}><Words text="non-EU students · Heidelberg, Freiburg, Stuttgart, Mannheim…" start={34} each={1} dur={12} dy={14} blur={6} style={{ font: `600 42px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
+    <Center top={850}><Pop at={22} from={1.15} style={{ ...CAPS, fontSize: 96 }}><Hi at={26}>every month</Hi></Pop></Center>
+    <Center top={1000}><Words text="to live on · plus a one-time travel grant · no insurance included" start={34} each={1} dur={12} dy={14} blur={6} style={{ font: `600 42px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
   </AbsoluteFill>
 );
 
 const S_TUM: React.FC<{ d: number }> = ({ d }) => {
   const f = useCurrentFrame(); const p = ramp(f, 0, 26, bezier(0.2, 0.7, 0.1, 1));
-  const r = LAYOUT.tum;
+  const r = LAYOUT.nationality;
   return (
     <AbsoluteFill>
       <Footage src="b_7683445.mp4" d={d} blur={14} dim={0.25} />
-      <Center top={268}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 92 }}><Hi at={6}>+ TUM Munich</Hi></Pop></Center>
-      <Center top={366}><Words text="€2,000–6,000 per semester · non-EU" start={8} each={1} dur={12} dy={14} blur={6} style={{ font: `600 40px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
+      <Center top={268}><Pop at={0} from={1.2} style={{ ...CAPS, fontSize: 84 }}><Hi at={6}>ONLY 34 COUNTRIES</Hi></Pop></Center>
+      <Center top={366}><Words text="e.g. Nigeria, Egypt · not India or Pakistan" start={8} each={1} dur={12} dy={14} blur={6} style={{ font: `600 38px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: mix(640, r.y + r.h / 2, p), z: mix(1, 1.15, p) }} boxes={[{ r, p: ramp(f, 24, 12, EASE.snappy), pad: 10, dim: true }]} />
     </AbsoluteFill>
   );
@@ -383,19 +383,19 @@ const S_Dates: React.FC<{ d: number }> = ({ d }) => {
   const A = f < half;
   return (
     <AbsoluteFill>
-      <Footage src="b_9057678.mp4" d={d} dim={0.35} blur={12} flip />
+      <Footage src="b_9057678.mp4" d={d} dim={0.45} blur={24} flip />
       {A ? (
         <>
-          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>Money to show for the visa</Pop></Center>
-          <Center top={590}><Pop at={4} style={{ ...CAPS, fontSize: 190 }}>€11,904</Pop></Center>
-          <Center top={800}><Words text="for one year · €992 a month · blocked account" start={12} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
-          <Center top={930}><Words text="German Embassy Abuja, checked 6 Dec 2026" start={20} each={1} dur={12} dy={10} blur={4} style={{ font: `500 30px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
+          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>Step 1 · apply to a master's by</Pop></Center>
+          <Center top={590}><Pop at={4} style={{ ...CAPS, fontSize: 150, whiteSpace: 'nowrap' }}>15 JAN 2027</Pop></Center>
+          <Center top={780}><Words text="universityadmissions.se · studies start autumn 2027" start={12} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: INK, textShadow: shadow, lineHeight: 1.25 }} /></Center>
+          <Center top={930}><Words text="Swedish Institute, si.se, checked 7 Dec 2026" start={20} each={1} dur={12} dy={10} blur={4} style={{ font: `500 30px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
         </>
       ) : (
         <>
-          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>TUM fees go up from</Pop></Center>
-          <Center top={600}><Pop at={4} style={SER}><span style={{ fontSize: 140 }}>winter 2027/28</span></Pop></Center>
-          <Center top={800}><Words text="new non-EU master's students: €4,600–6,800 a semester" start={14} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: SOFT, textShadow: shadow, lineHeight: 1.25 }} /></Center>
+          <Center top={500}><Pop at={0} from={1.1} style={{ font: `700 56px ${SANS}`, color: INK, textShadow: shadow }}>Step 2 · scholarship form</Pop></Center>
+          <Center top={600}><Pop at={4} style={SER}><span style={{ fontSize: 140 }}>8–24 Feb 2027</span></Pop></Center>
+          <Center top={800}><Words text="on SI's portal · open two weeks · results 22 April" start={14} each={2} dur={12} dy={14} blur={6} style={{ font: `600 44px ${SANS}`, color: SOFT, textShadow: shadow, lineHeight: 1.25 }} /></Center>
         </>
       )}
       <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: f >= half && f < half + 3 ? [0.35, 0.18, 0.06][f - half] : 0 }} />
@@ -421,7 +421,7 @@ const S_Cta: React.FC<{ d: number }> = ({ d }) => (
     <Footage src="b_30156205.mp4" d={d} dim={0.4} from={120} />
     <Center top={420}><Words text="Before you apply:" start={0} each={2} dur={12} dy={20} blur={8} style={{ font: `700 52px ${SANS}`, color: SOFT, textShadow: shadow }} /></Center>
     <Center top={510}><Words text="FULL CHECKLIST" start={4} each={3} dur={14} dy={50} blur={14} style={{ ...CAPS, fontSize: 112, flexWrap: 'nowrap', whiteSpace: 'nowrap' }} /></Center>
-    <Center top={650}><Words text="documents · deadlines · costs" start={12} each={2} dur={14} dy={24} blur={8} style={{ ...SER, fontSize: 74 }} /></Center>
+    <Center top={650}><Words text="countries · steps · deadlines" start={12} each={2} dur={14} dy={24} blur={8} style={{ ...SER, fontSize: 74 }} /></Center>
     <div style={{ position: 'absolute', left: 0, right: 0, top: 830 }}><Url at={22} /></div>
     <Center top={1010}><Words text="free · link in bio" start={34} each={2} dur={12} dy={14} blur={6} style={{ font: `700 44px ${SANS}`, color: INK, textShadow: shadow }} /></Center>
   </AbsoluteFill>
