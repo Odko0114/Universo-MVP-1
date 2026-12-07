@@ -1,17 +1,19 @@
 export const SPEC = {
   "series": "IS IT REAL?",
-  "source": "DAAD scholarship database",
+  "source": "etudiant.gouv.fr",
   "sourceUrls": [
-    "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200"
+    "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
+    "https://www.etudiant.gouv.fr/fr/faq-cvec-2402",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
   ],
-  "page": "https://universo-edu.com/scholarship/daad-scholarships",
+  "page": "https://universo-edu.com/study-in/france",
   "checked": "7 Dec 2026",
-  "verdict": "REAL",
-  "verdictSub": "but it's very competitive",
+  "verdict": "HALF TRUE",
+  "verdictSub": "not for most non-EU students",
   "catch": [
-    "Very competitive",
-    "Degree max 6 years old",
-    "Deadline depends on your country"
+    "€178 is the EU price",
+    "Waivers: max 30% of students",
+    "Visa: €891.8 a month"
   ],
   "markPaths": [
     "M21.5 38.8 L28.6 42.7 L29.7 44.9 L65 70 L70.1 72.2 L80.6 80.6 L83.8 86.3 L85.3 86.8 L85.3 127.3 L86.1 127.8 L85.3 129.5 L85.7 146.7 L84.9 148 L86.1 148.9 L88.5 158.6 L94.7 164.8 L94.3 167 L92.4 165.2 L93.5 164.8 L92.8 163.9 L88.5 163.4 L80.6 158.6 L77.5 155.1 L29.4 120.3 L21.9 111 L19.2 101.3 L20 99.1 L19.2 88.5 L20.4 81.9 L19.6 67 L18.8 67.8 L20.4 60.8 L19.6 47.1 L20.4 39.6 Z",
@@ -20,35 +22,35 @@ export const SPEC = {
   "scenes": [
     {
       "kind": "claim",
-      "say": "Germany pays you 992 euros a month to do a master's? Is it real?"
+      "say": "University in France for 178 euros a year? Is it real?"
     },
     {
       "kind": "verdict",
-      "say": "Real, but it's very competitive."
+      "say": "Half true: not for most students from outside the EU."
     },
     {
       "kind": "title",
-      "say": "We checked it on the DAAD database."
+      "say": "We checked the French government's fee page."
     },
     {
       "kind": "big",
-      "say": "992 euros every month, for 10 to 24 months."
+      "say": "Most non-EU students pay 2,902 euros a year for a bachelor's."
     },
     {
       "kind": "roll",
-      "say": "Plus 460 euros a year for study costs, and insurance."
+      "say": "And 3,950 euros a year for a master's."
     },
     {
       "kind": "zoom",
-      "say": "DAAD doesn't pay tuition, but most public universities in Germany charge none."
+      "say": "PhD students pay the normal 398 euros, whatever their nationality."
     },
     {
       "kind": "catch",
-      "say": "Very competitive, your degree must be at most 6 years old, and deadlines depend on your country."
+      "say": "178 is the EU price, waivers go to at most 30 percent, and the visa needs 891.80 euros a month."
     },
     {
       "kind": "dates",
-      "say": "This round's funding starts 1 October 2027. New deadlines come out each April to June."
+      "say": "Everyone pays the 105 euro CVEC. These are the 2026/27 fees."
     },
     {
       "kind": "cta",
@@ -64,55 +66,55 @@ export const SPEC = {
 // Per-video words + footage. Everything a new reel changes lives here (and in SPEC above).
 export const V = {
   "claim": {
-    "clip": "b_29955338.mp4",
-    "l1": "GERMANY PAYS",
-    "l2": "YOU €992/MONTH",
-    "follow": "to do a master's?"
+    "clip": "b_29509593.mp4",
+    "l1": "UNIVERSITY IN",
+    "l2": "FRANCE: €178?",
+    "follow": "a year, for everyone?"
   },
-  "slamSize": 190,
-  "verdictClip": "b_29955338.mp4",
-  "verdictFrom": 90,
+  "slamSize": 140,
+  "verdictClip": "b_35640368.mp4",
+  "verdictFrom": 0,
   "titleClip": "b_7969484.mp4",
   "big": {
-    "clip": "b_31402662.mp4",
-    "value": "€992",
-    "size": 330,
-    "label": "every month",
-    "sub": "DAAD Study Scholarship · master's in Germany · 10–24 months"
-  },
-  "roll": {
-    "clip": "b_8060931.mp4",
-    "top": "PLUS",
-    "prefix": "€",
-    "digits": "460",
-    "suffix": "",
+    "clip": "b_32382194.mp4",
+    "value": "€2,902",
     "size": 250,
     "label": "a year",
-    "sub": "study allowance · + health insurance · travel allowance on request"
+    "sub": "bachelor's (licence) · most non-EU students · 2026/27"
+  },
+  "roll": {
+    "clip": "b_31402662.mp4",
+    "top": "MASTER'S",
+    "prefix": "€3,",
+    "digits": "950",
+    "suffix": "",
+    "size": 230,
+    "label": "a year",
+    "sub": "most non-EU students · EU students pay €255"
   },
   "zoom": {
     "clip": "b_7683445.mp4",
-    "rect": "tuition",
-    "head": "TUITION? NOT PAID",
-    "sub": "DAAD won't pay it · most public unis charge none"
+    "rect": "fact3",
+    "head": "PhD: €398",
+    "sub": "same price whatever your nationality"
   },
   "catchClip": "b_7969427.mp4",
   "dates": {
     "a": {
-      "label": "This round's funding starts",
-      "big": "1 OCT 2027",
+      "label": "Everyone also pays",
+      "big": "€105 CVEC",
       "size": 150,
-      "sub": "deadlines differ by country · check yours",
-      "src": "DAAD scholarship database, checked 7 Dec 2026"
+      "sub": "student contribution · every year · scholarship holders exempt",
+      "src": "etudiant.gouv.fr, checked 7 Dec 2026"
     },
     "b": {
-      "label": "Next deadlines published",
-      "big": "April–June",
-      "size": 150,
-      "sub": "every year · usually the same dates as the year before"
+      "label": "Money for the visa",
+      "big": "€891.8/month",
+      "size": 124,
+      "sub": "minimum resources · service-public.fr, verified 1 Dec 2026"
     }
   },
-  "ctaClip": "b_30740060.mp4",
-  "ctaFrom": 60,
-  "ctaLine": "documents · deadlines · costs"
+  "ctaClip": "b_29509593.mp4",
+  "ctaFrom": 120,
+  "ctaLine": "fees · visa money · universities"
 };
