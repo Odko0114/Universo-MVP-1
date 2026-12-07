@@ -21,7 +21,7 @@ Example: "IS IT REAL? — Stipendium Hungaricum" (26 s, 1080×1920, no voiceover
    `ffmpeg -i raw.mp4 -t 9 -an -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30" -c:v libx264 -crf 20 public/b_<ID>.mp4`.
    Check a frame of every clip: wrong currency/country/year = reject. Add credits to public/CREDITS.txt.
 3. Page: run the Universo server locally and capture the page that backs the claim (capture.mjs → public/sh-full.png + src/layout.json; cap2.mjs → home).
-4. Edit scene copy in src/Reel.tsx + src/spec.ts. Check stills at the busiest frames.
+4. Edit the copy and footage for the new video in src/spec.ts only: `SPEC` (source, verdict, catch cards, captions) and `V` (every on-screen line, big numbers, clip per scene, which layout rect the zoom scene pushes into). src/Reel.tsx is the fixed template — touch it only to change the design. Check stills at the busiest frames (`npx remotion still src/index.ts Reel out/s.png --frame=N --scale=0.3 --browser-executable=<chrome-headless-shell>`).
 5. Render in two halves (the box runs out of memory otherwise):
    `npx remotion render src/index.ts Reel out/a.mp4 --frames=0-389 --concurrency=1 --offthreadvideo-cache-size-in-bytes=400000000 --muted --browser-executable=<chrome-headless-shell>` and `--frames=390-779`,
    concat, then mux public/sfx.wav (regenerate SFX if timings change) with `loudnorm=I=-16:TP=-1.5`.

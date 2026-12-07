@@ -61,3 +61,20 @@ export const SPEC = {
     }
   ]
 } as const;
+
+// Per-video words + footage. Everything a new reel changes lives here (and in SPEC above).
+export const V = {
+  claim: { clip: 'b_32717694.mp4', l1: 'SWEDEN PAYS', l2: 'YOUR TUITION', follow: '+ SEK 12,000 a month?' },
+  verdictClip: 'b_34508982.mp4', verdictFrom: 90,
+  titleClip: 'b_7969484.mp4',
+  big: { clip: 'b_36762078.mp4', value: '100%', size: 330, label: 'tuition paid', sub: "SI pays your Swedish university directly · master's only" },
+  roll: { clip: 'b_32821713.mp4', top: 'PLUS', prefix: 'SEK 12,', digits: '000', suffix: '', size: 200, label: 'every month', sub: 'to live on · plus a one-time travel grant · no insurance included' },
+  zoom: { clip: 'b_7683445.mp4', rect: 'nationality', head: 'ONLY 34 COUNTRIES', sub: 'e.g. Nigeria, Egypt · not India or Pakistan' },
+  catchClip: 'b_7969427.mp4',
+  dates: {
+    a: { label: "Step 1 · apply to a master's by", big: '15 JAN 2027', size: 150, sub: 'universityadmissions.se · studies start autumn 2027', src: 'Swedish Institute, si.se, checked 7 Dec 2026' },
+    b: { label: 'Step 2 · scholarship form', big: '8–24 Feb 2027', size: 140, sub: "on SI's portal · open two weeks · results 22 April" },
+  },
+  ctaClip: 'b_30156205.mp4', ctaFrom: 120,
+  ctaLine: 'countries · steps · deadlines',
+};
