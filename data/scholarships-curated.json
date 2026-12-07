@@ -469,20 +469,20 @@
       "status": "verified"
     },
     "degree_levels": ["Master's"],
-    "fields": "Eligible master's programmes at Swedish universities (as listed by SI each year).",
+    "fields": "Only English-taught master's programmes in Governance, Public Health, Entrepreneurship and Innovation, or STEM that are on SI's 2027/28 list of eligible programmes.",
     "funding": {
       "tuition": { "level": "full", "text": "Full tuition fees, paid by SI directly to the university each semester." },
       "stipend": { "level": "partial", "text": "Living allowance of SEK 12,000 per month for the study period." },
       "travel": { "level": "partial", "text": "A one-time travel grant of SEK 15,000 (SEK 10,000 for scholars from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine)." },
-      "insurance": { "level": "full", "text": "Insurance against illness and accident is included." }
+      "insurance": { "level": "none", "text": "Not included — SI says to check what insurance your Swedish university provides for international students." }
     },
     "duration": "The full length of the eligible master's programme.",
     "eligibility": {
       "countries_note": "RESTRICTED to citizens of specific countries — it is NOT open to all international students. For 2027 the list includes Armenia, Azerbaijan, Bangladesh, Belarus, Bolivia, Brazil, Colombia, Ecuador, Egypt, Ethiopia, Georgia, Guatemala, Indonesia, Iraq, Jordan, Kenya, Liberia, Malaysia, Mexico, Moldova, Morocco, Nigeria, Peru, the Philippines, Rwanda, Senegal, South Africa, Tanzania, Thailand, Uganda, Ukraine, Uzbekistan, Vietnam and Zambia. India, Pakistan and Iran are not on it. Check SI's official list before you apply.",
       "academic": "Meet the admission requirements of an eligible master's programme.",
       "age": "No general age limit stated.",
-      "language": "As required by the programme (usually English).",
-      "notes": "You must also show relevant work experience (usually 3,000+ hours) and demonstrated leadership experience."
+      "language": "Eligible programmes are English-taught; meet that programme's English requirement.",
+      "notes": "Work experience: at least 3,000 hours before February 2027 (from at most three employers) for most eligible countries; applicants from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine need proof of work experience but no minimum hours. You also need demonstrated leadership experience. Public-sector employees in Georgia and Belarus are not eligible. You can't apply if you already hold a Swedish degree or had an SI study scholarship before."
     },
     "requirements": [
       "Admission application via University Admissions (universityadmissions.se)",
@@ -496,21 +496,22 @@
       "steps": [
         "Apply to eligible master's programmes via University Admissions (universityadmissions.se) between 16 October 2026 and 15 January 2027.",
         "Send your supporting documents by 1 February 2027.",
-        "Submit the SI scholarship application in the SI portal, open 9–25 February 2027.",
-        "SI selects scholarship holders; admission results follow."
+        "Submit the SI scholarship application in the SI portal, open 8–24 February 2027 (closes 14:59 CET on 24 February).",
+        "University Admissions results come on 1 April 2027; SI announces scholarship holders on 22 April 2027."
       ],
       "portal": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
       "deadline": "2027-01-15",
-      "deadline_note": "Step 1 closes 15 January 2027 (University Admissions, master's starting autumn 2027). The SI scholarship portal is open 9–25 February 2027 — only for people who applied to an eligible programme by 15 January.",
+      "deadline_note": "Step 1 closes 15 January 2027 (University Admissions, master's starting autumn 2027). The SI scholarship portal is open 8–24 February 2027 — only for people who applied to an eligible programme by 15 January.",
       "cycle": "annual"
     },
     "important": [
       "Only citizens of 34 specific countries can apply — check the official list first.",
       "You need documented work AND leadership experience.",
       "You must apply and be admitted through University Admissions before the SI application.",
-      "Highly competitive — a limited number of awards each year."
+      "Highly competitive — a limited number of awards each year.",
+      "Insurance is not included, and there is no extra money for family members."
     ],
-    "competition": "Highly competitive — a few hundred awards worldwide each year. No official acceptance rate is published.",
+    "competition": "Highly competitive. SI publishes application and selection numbers by country on its scholarship page.",
     "country_pathway": "Sweden",
     "university_ids": [],
     "universities_note": "Tenable at Swedish universities offering eligible master's programmes — explore Swedish universities and check SI's list of eligible programmes."
