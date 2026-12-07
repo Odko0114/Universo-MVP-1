@@ -235,8 +235,14 @@ test("country guide: Germany answers 'is it free' first, every fact sourced, FAQ
   assert.equal(ld.mainEntity[0].name, guides.Germany.question);
   for (const q of ld.mainEntity)
     assert.ok(!/</.test(q.acceptedAnswer.text), "plain text");
-  // A country without a guide keeps its generic page and gets no FAQ markup.
+  // France has a guide too: the non-EU fee, not just the headline €178.
   const fr = await get("/study-in/france");
-  assert.ok(!/id="is-it-free"/.test(fr.text));
-  assert.ok(!/"FAQPage"/.test(fr.text));
+  assert.match(fr.text, /id="is-it-free"/);
+  assert.match(fr.text, /€2,902/);
+  assert.match(fr.text, /"FAQPage"/);
+  // A country without a guide keeps its generic page and gets no FAQ markup.
+  const it = await get("/study-in/italy");
+  assert.equal(it.status, 200);
+  assert.ok(!/id="is-it-free"/.test(it.text));
+  assert.ok(!/"FAQPage"/.test(it.text));
 });

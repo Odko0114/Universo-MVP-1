@@ -58,7 +58,9 @@
       {
         "q": "How much money do I need in a blocked account for Germany?",
         "a": "German missions currently ask students for €992 per month, which is €11,904 for one year. The amount is set by the German government and can change, so check the website of the German embassy in your country before you transfer money.",
-        "sources": ["https://nigeria.diplo.de/ng-en/2776104-2776104"]
+        "sources": [
+          "https://nigeria.diplo.de/ng-en/2776104-2776104"
+        ]
       },
       {
         "q": "What is the semester fee in Germany?",
@@ -66,6 +68,88 @@
         "sources": [
           "https://uni-freiburg.de/en/studies/during-your-studies/semester-fees-and-tuition/",
           "https://www.tu-dortmund.de/storages/tu_website/Dezernat_4/Dez._4.2/Vordrucke/Im_Studium/SoSe26Merkblatt.englisch.pdf"
+        ]
+      }
+    ]
+  },
+  "France": {
+    "checked": "2026-12-07",
+    "title": "Is it free to study in France? Tuition for international students",
+    "description": "Not for most non-EU students: €2,902 a year for a bachelor's and €3,950 for a master's at public universities. €178 is the EU rate. Checked Dec 2026.",
+    "question": "Is it free to study in France for international students?",
+    "verdict": "Half true",
+    "answer": "Cheap, but not free — and for most students from outside the EU it is not €178. At public universities in 2026/27, French and EU students pay €178 a year for a bachelor's (licence) and €255 for a master's. Most students from outside the EU/EEA pay the higher 'differentiated' fees instead: €2,902 a year for a bachelor's and €3,950 for a master's. PhD students pay the normal €398 whatever their nationality. Universities can waive the higher fees for some students, but from 2026/27 for at most 30% of them. Everyone also pays the €105 CVEC student contribution, and for a student visa you must show at least €891.8 a month.",
+    "facts": [
+      {
+        "label": "Bachelor's (licence) — normal rate",
+        "value": "€178 a year",
+        "note": "For French, EU/EEA and Swiss students, long-term residents, refugees and some others (2026/27). Not for most non-EU students — see below.",
+        "source": "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
+        "source_name": "Étudiant.gouv (French Ministry of Higher Education)"
+      },
+      {
+        "label": "Bachelor's — most non-EU students",
+        "value": "€2,902 a year",
+        "note": "The 'differentiated' fee for international students from outside the EU/EEA/Switzerland, in place since 2019 (2026/27 amount).",
+        "source": "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
+        "source_name": "Étudiant.gouv"
+      },
+      {
+        "label": "Master's — most non-EU students",
+        "value": "€3,950 a year",
+        "note": "The normal master's rate is €255; most non-EU students pay €3,950 (2026/27).",
+        "source": "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
+        "source_name": "Étudiant.gouv"
+      },
+      {
+        "label": "PhD (doctorate)",
+        "value": "€398 a year",
+        "note": "Doctoral students pay the normal rate whatever their nationality (2026/27).",
+        "source": "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
+        "source_name": "Étudiant.gouv"
+      },
+      {
+        "label": "Fee waivers",
+        "value": "At most 30% of students",
+        "note": "Universities can exempt some non-EU students from the higher fees, but from 2026/27 these waivers are capped at 30% of the students who pay differentiated fees.",
+        "source": "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
+        "source_name": "Étudiant.gouv"
+      },
+      {
+        "label": "CVEC student contribution (everyone)",
+        "value": "€105 a year",
+        "note": "Paid by students in initial training at a French higher-education institution each year (2026/27); scholarship holders and refugees are exempt.",
+        "source": "https://www.etudiant.gouv.fr/fr/faq-cvec-2402",
+        "source_name": "Étudiant.gouv — CVEC FAQ"
+      },
+      {
+        "label": "Money for the student visa",
+        "value": "€891.8 a month",
+        "note": "The minimum resources you must justify for a long-stay student visa / residence permit (page verified 1 December 2026). Check with Campus France in your country.",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en",
+        "source_name": "Service-Public.fr (French government)"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much is tuition in France for non-EU students?",
+        "a": "At public universities in 2026/27, most students from outside the EU/EEA/Switzerland pay €2,902 a year for a bachelor's (licence) and €3,950 a year for a master's. PhD students pay €398. Some non-EU students pay the normal rates (€178 / €255) — for example long-term residents, refugees, and some students exempted by their university (at most 30% from 2026/27).",
+        "sources": [
+          "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"
+        ]
+      },
+      {
+        "q": "Who pays only €178 a year in France?",
+        "a": "French students, students from the EU, EEA and Switzerland, holders of a resident card, students whose tax household has been in France for over two years, refugees and beneficiaries of subsidiary protection, and doctoral students (who pay the €398 doctorate rate). Most other international students pay the higher differentiated fees.",
+        "sources": [
+          "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"
+        ]
+      },
+      {
+        "q": "How much money do I need for a French student visa?",
+        "a": "The French government asks students to justify resources of at least €891.8 per month for a long-stay student visa or residence permit. The rule does not apply if you passed the entrance exam of a higher-education institution that has an agreement with the State. Confirm with Campus France in your country.",
+        "sources": [
+          "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
         ]
       }
     ]

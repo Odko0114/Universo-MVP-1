@@ -154,7 +154,7 @@
     "tagline": "A €5,000 first-year contribution for non-EEA students at participating Dutch universities.",
     "verification": {
       "sources": ["https://www.studyinnl.org/finances/nl-scholarship"],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "status": "verified"
     },
     "degree_levels": ["Bachelor's", "Master's"],
@@ -189,7 +189,7 @@
       ],
       "portal": "https://www.studyinnl.org/finances/nl-scholarship",
       "deadline": "",
-      "deadline_note": "No single deadline — each institution sets its own. Applications for 2027-2028 are open now (checked 6 December 2026); find your institution's deadline on its own page.",
+      "deadline_note": "No single deadline — each institution sets its own. Applications for 2027-2028 are open now (checked 7 December 2026); find your institution's deadline on its own page.",
       "cycle": "annual"
     },
     "important": [
@@ -201,7 +201,7 @@
     "competition": "Competitive; each institution awards a limited number. No central acceptance rate is published.",
     "country_pathway": "Netherlands",
     "university_ids": ["eter-nl0002", "eter-nl0012", "tue", "eter-nl0013"],
-    "universities_note": "These are participating institutions the official page names; the scholarship runs at 11 Dutch research universities and 23 universities of applied sciences in total (2026/27) — see the official page for the full list, and explore all Dutch universities below."
+    "universities_note": "These are participating institutions the official page names; for 2027-2028 the scholarship runs at 10 Dutch research universities and 23 universities of applied sciences — see the official page for the full list, and explore all Dutch universities below."
   },
   {
     "id": "erasmus-mundus-joint-master-degrees",
@@ -400,7 +400,7 @@
         "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
         "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-07",
       "status": "verified"
     },
     "degree_levels": ["Master's"],
@@ -436,7 +436,7 @@
       ],
       "portal": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
       "deadline": "",
-      "deadline_note": "Deadlines vary by country. DAAD updates them each year in April–June; applications open on 1 June and close on your country's deadline. When we checked on 5 Dec 2026, the DAAD database showed this programme as not open for applications (the current round funds studies from October 2027). Check the DAAD database for your country.",
+      "deadline_note": "Deadlines vary by country. DAAD updates them every year in the second quarter (April–June), and in most cases they fall in the same period as the year before. When we checked on 5 Dec 2026, the DAAD database showed this programme as not open for applications (the current round funds studies from October 2027). Check the DAAD database for your country.",
       "cycle": "annual"
     },
     "important": [
@@ -1200,9 +1200,11 @@
     "verification": {
       "sources": [
         "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
-        "https://www.turkiyeburslari.gov.tr/applysteps"
+        "https://www.turkiyeburslari.gov.tr/applysteps",
+        "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+        "https://www.turkiyeburslari.gov.tr/calendar"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-07",
       "status": "verified"
     },
     "degree_levels": ["Bachelor's", "Master's", "Doctoral (PhD)"],
@@ -1210,25 +1212,25 @@
     "funding": {
       "tuition": { "level": "full", "text": "Full tuition — Türkiye Bursları places you at a Turkish university and covers the fees." },
       "accommodation": { "level": "full", "text": "Accommodation is provided (state dormitory) or arranged." },
-      "stipend": { "level": "partial", "text": "A monthly living stipend, higher for higher degree levels — confirm the current amount on the official site." },
+      "stipend": { "level": "partial", "text": "A monthly stipend of 6,500 TL (bachelor's), 9,500 TL (master's) or 13,000 TL (PhD). Merit Scholarship holders get twice the regular amount." },
       "insurance": { "level": "full", "text": "Health insurance is included." },
       "travel": { "level": "full", "text": "A one-time round-trip flight (to Türkiye at the start, home at the end) is provided." }
     },
     "duration": "The full degree, plus a one-year Turkish language course (required if you don't already hold a C1 Turkish certificate — even for English-taught programmes).",
     "eligibility": {
-      "countries_note": "Open to applicants of ALL nationalities EXCEPT Turkish citizens (and those who have previously studied in Türkiye). Genuinely worldwide.",
+      "countries_note": "Open to applicants of ALL nationalities EXCEPT Turkish citizens (or people who lost Turkish citizenship) and people already enrolled at a Turkish university at the level they are applying for. Genuinely worldwide.",
       "academic": "Bachelor's: at least 70% in high school. Master's/PhD: at least 75%. Medicine/dentistry/pharmacy: at least 90%.",
-      "age": "Bachelor's: under 21. Master's: under 30. PhD: under 35.",
+      "age": "Associate/bachelor's: under 21. Master's: under 30. PhD: under 35. Research scholarship: under 50.",
       "language": "Programmes are in Turkish or English; a funded 1-year Turkish course to C1 is required if you don't already have it.",
       "notes": "One free online application — you list your university/programme preferences and Türkiye Bursları places you."
     },
     "requirements": [
-      "Online application via the Türkiye Bursları system",
-      "Diploma and transcripts",
-      "A personal statement",
-      "Letters of recommendation",
-      "Passport / ID",
-      "Any required exam scores"
+      "Online application on the Türkiye Scholarships Application System (TBBS) — free",
+      "Valid ID card or passport, and a photo taken within the last year",
+      "Diploma (or temporary graduation certificate) and transcript",
+      "National exam results, if any",
+      "International exam (GRE, GMAT, SAT…) and language test (TOEFL…) results only if your chosen programme requires them",
+      "PhD only: a research proposal and a sample of your written research"
     ],
     "application": {
       "route": "One free online application on the official Türkiye Bursları system — you list preferences and are placed; you do NOT apply to universities individually.",
@@ -1241,14 +1243,14 @@
       ],
       "portal": "https://www.turkiyeburslari.gov.tr",
       "deadline": "",
-      "deadline_note": "The window usually opens in January and closes in February each year; late applications aren't accepted. Confirm the current dates on turkiyeburslari.gov.tr.",
+      "deadline_note": "The official site gives the application period as 10 January – 20 February every year (evaluation March–April, interviews April–June, results early August). The 2027 call had not been announced yet when we checked on 7 December 2026 — confirm on turkiyeburslari.gov.tr.",
       "cycle": "annual"
     },
     "important": [
       "You don't choose your university freely — you list preferences and Türkiye Bursları places you.",
       "Age limits apply (Bachelor's <21, Master's <30, PhD <35).",
       "A 1-year Turkish course to C1 is required if you don't already have it — even for English-taught programmes.",
-      "Turkish citizens and those who previously studied in Türkiye can't apply.",
+      "Turkish citizens can't apply, nor people already enrolled at a Turkish university at the level they apply for. No graduate scholarships in health sciences.",
       "One application per cycle, and it's highly competitive."
     ],
     "competition": "Highly competitive — one of the most popular fully-funded scholarships worldwide. No official acceptance rate is published.",
