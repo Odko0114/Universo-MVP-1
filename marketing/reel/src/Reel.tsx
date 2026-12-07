@@ -300,7 +300,7 @@ const S_Verdict: React.FC<{ d: number }> = ({ d }) => {
       <Words text="Checking the official source…" start={0} each={2} dur={14} dy={20} blur={8} style={{ position: 'absolute', left: 60, right: 60, top: 300, font: `700 44px ${SANS}`, color: INK, textShadow: shadow }} />
       <Phone src="sh-full.png" pageH={PAGE_H} cam={{ y: 640, z: 1 }} enter={enter} />
       <Scan start={4} passes={2} dur={36} />
-      <Slam at={30} word={SPEC.verdict} sub={SPEC.verdictSub} cy={900} size={190} />
+      <Slam at={30} word={SPEC.verdict} sub={SPEC.verdictSub} cy={900} size={V.slamSize} />
     </AbsoluteFill>
   );
 };

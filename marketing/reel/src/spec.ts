@@ -64,6 +64,7 @@ export const SPEC = {
 
 // Per-video words + footage. Everything a new reel changes lives here (and in SPEC above).
 export const V = {
+  slamSize: 190,
   claim: { clip: 'b_32717694.mp4', l1: 'SWEDEN PAYS', l2: 'YOUR TUITION', follow: '+ SEK 12,000 a month?' },
   verdictClip: 'b_34508982.mp4', verdictFrom: 90,
   titleClip: 'b_7969484.mp4',
