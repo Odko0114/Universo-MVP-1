@@ -81,6 +81,9 @@ test("nomination warning is data-driven, never hard-coded", () => {
   const path = require("path");
   const app = fs.readFileSync(path.join(__dirname, "..", "public", "js", "app.js"), "utf8");
   assert.ok(!/Nomination by your home country is required/.test(app));
+  // eligibility.notes holds all sorts of rules (work experience, how to apply…),
+  // so it must not be labelled "Nomination" on every page.
+  assert.ok(!/<dt>Nomination<\/dt><dd>\$\{esc\(el\.notes\)\}/.test(app));
   const curated = require("../data/scholarships-curated.json");
   const byKey = Object.fromEntries(curated.map((s) => [s.key, s]));
   for (const k of ["stipendium-hungaricum", "eiffel-excellence-scholarship"])

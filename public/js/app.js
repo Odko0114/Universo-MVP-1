@@ -3185,7 +3185,7 @@
           ${el.academic ? `<dt>Academic</dt><dd>${esc(el.academic)}</dd>` : ""}
           ${el.age ? `<dt>Age</dt><dd>${esc(el.age)}</dd>` : ""}
           ${el.language ? `<dt>Language</dt><dd>${esc(el.language)}</dd>` : ""}
-          ${el.notes ? `<dt>Nomination</dt><dd>${esc(el.notes)}</dd>` : ""}
+          ${el.notes ? `<dt>Also note</dt><dd>${esc(el.notes)}</dd>` : ""}
         </dl>
       </div>
 

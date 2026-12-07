@@ -465,7 +465,7 @@
         "https://www.kau.se/en/si-scholarship-global-professionals",
         "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/key-dates-for-masters-studies/"
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "status": "verified"
     },
     "degree_levels": ["Master's"],
@@ -473,7 +473,7 @@
     "funding": {
       "tuition": { "level": "full", "text": "Full tuition fees, paid by SI directly to the university each semester." },
       "stipend": { "level": "partial", "text": "Living allowance of SEK 12,000 per month for the study period." },
-      "travel": { "level": "partial", "text": "A one-time travel grant of SEK 15,000." },
+      "travel": { "level": "partial", "text": "A one-time travel grant of SEK 15,000 (SEK 10,000 for scholars from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine)." },
       "insurance": { "level": "full", "text": "Insurance against illness and accident is included." }
     },
     "duration": "The full length of the eligible master's programme.",
