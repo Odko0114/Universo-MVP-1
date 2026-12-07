@@ -1,19 +1,17 @@
 export const SPEC = {
   "series": "IS IT REAL?",
-  "source": "etudiant.gouv.fr",
+  "source": "Study in NL (Nuffic)",
   "sourceUrls": [
-    "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489",
-    "https://www.etudiant.gouv.fr/fr/faq-cvec-2402",
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+    "https://www.studyinnl.org/finances/nl-scholarship"
   ],
-  "page": "https://universo-edu.com/study-in/france",
+  "page": "https://universo-edu.com/scholarship/holland-scholarship",
   "checked": "7 Dec 2026",
   "verdict": "HALF TRUE",
-  "verdictSub": "not for most non-EU students",
+  "verdictSub": "€5,000 once, not full funding",
   "catch": [
-    "€178 is the EU price",
-    "Waivers: max 30% of students",
-    "Visa: €891.8 a month"
+    "Paid once, first year only",
+    "Tuition not covered",
+    "Each uni: own deadline"
   ],
   "markPaths": [
     "M21.5 38.8 L28.6 42.7 L29.7 44.9 L65 70 L70.1 72.2 L80.6 80.6 L83.8 86.3 L85.3 86.8 L85.3 127.3 L86.1 127.8 L85.3 129.5 L85.7 146.7 L84.9 148 L86.1 148.9 L88.5 158.6 L94.7 164.8 L94.3 167 L92.4 165.2 L93.5 164.8 L92.8 163.9 L88.5 163.4 L80.6 158.6 L77.5 155.1 L29.4 120.3 L21.9 111 L19.2 101.3 L20 99.1 L19.2 88.5 L20.4 81.9 L19.6 67 L18.8 67.8 L20.4 60.8 L19.6 47.1 L20.4 39.6 Z",
@@ -22,35 +20,35 @@ export const SPEC = {
   "scenes": [
     {
       "kind": "claim",
-      "say": "University in France for 178 euros a year? Is it real?"
+      "say": "The Netherlands gives you 5,000 euros to study? Is it real?"
     },
     {
       "kind": "verdict",
-      "say": "Half true: not for most students from outside the EU."
+      "say": "Half true: 5,000 euros once, not full funding."
     },
     {
       "kind": "title",
-      "say": "We checked the French government's fee page."
+      "say": "We checked the official Study in NL page."
     },
     {
       "kind": "big",
-      "say": "Most non-EU students pay 2,902 euros a year for a bachelor's."
+      "say": "5,000 euros, paid once, in your first year."
     },
     {
       "kind": "roll",
-      "say": "And 3,950 euros a year for a master's."
+      "say": "33 Dutch universities take part for 2027-28."
     },
     {
       "kind": "zoom",
-      "say": "PhD students pay the normal 398 euros, whatever their nationality."
+      "say": "Only students from outside the EEA, without a Dutch degree."
     },
     {
       "kind": "catch",
-      "say": "178 is the EU price, waivers go to at most 30 percent, and the visa needs 891.80 euros a month."
+      "say": "Paid once, tuition not covered, and each university has its own deadline."
     },
     {
       "kind": "dates",
-      "say": "Everyone pays the 105 euro CVEC. These are the 2026/27 fees."
+      "say": "Applications for 2027-28 are open now. Deadlines are on each university's site."
     },
     {
       "kind": "cta",
@@ -66,55 +64,55 @@ export const SPEC = {
 // Per-video words + footage. Everything a new reel changes lives here (and in SPEC above).
 export const V = {
   "claim": {
-    "clip": "b_29509593.mp4",
-    "l1": "UNIVERSITY IN",
-    "l2": "FRANCE: €178?",
-    "follow": "a year, for everyone?"
+    "clip": "b_40319833.mp4",
+    "l1": "DUTCH UNIS GIVE",
+    "l2": "YOU €5,000",
+    "follow": "to study there?"
   },
   "slamSize": 140,
-  "verdictClip": "b_35640368.mp4",
-  "verdictFrom": 0,
+  "verdictClip": "b_34704498.mp4",
+  "verdictFrom": 60,
   "titleClip": "b_7969484.mp4",
   "big": {
-    "clip": "b_32382194.mp4",
-    "value": "€2,902",
+    "clip": "b_40319680.mp4",
+    "value": "€5,000",
     "size": 250,
-    "label": "a year",
-    "sub": "bachelor's (licence) · most non-EU students · 2026/27"
+    "label": "paid once",
+    "sub": "in your first year · bachelor's or master's · not full tuition"
   },
   "roll": {
-    "clip": "b_31402662.mp4",
-    "top": "MASTER'S",
-    "prefix": "€3,",
-    "digits": "950",
+    "clip": "b_34704498.mp4",
+    "top": "AT",
+    "prefix": "",
+    "digits": "33",
     "suffix": "",
-    "size": 230,
-    "label": "a year",
-    "sub": "most non-EU students · EU students pay €255"
+    "size": 300,
+    "label": "universities",
+    "sub": "in the Netherlands · 10 research + 23 applied sciences · 2027-28"
   },
   "zoom": {
     "clip": "b_7683445.mp4",
-    "rect": "fact3",
-    "head": "PhD: €398",
-    "sub": "same price whatever your nationality"
+    "rect": "nationality",
+    "head": "NON-EEA ONLY",
+    "sub": "and no degree from a Dutch institution yet"
   },
   "catchClip": "b_7969427.mp4",
   "dates": {
     "a": {
-      "label": "Everyone also pays",
-      "big": "€105 CVEC",
+      "label": "Applications for 2027-28",
+      "big": "OPEN NOW",
       "size": 150,
-      "sub": "student contribution · every year · scholarship holders exempt",
-      "src": "etudiant.gouv.fr, checked 7 Dec 2026"
+      "sub": "at each participating university",
+      "src": "studyinnl.org, checked 7 Dec 2026"
     },
     "b": {
-      "label": "Money for the visa",
-      "big": "€891.8/month",
-      "size": 124,
-      "sub": "minimum resources · service-public.fr, verified 1 Dec 2026"
+      "label": "Deadline",
+      "big": "per university",
+      "size": 130,
+      "sub": "check the page of the university you apply to"
     }
   },
-  "ctaClip": "b_29509593.mp4",
-  "ctaFrom": 120,
-  "ctaLine": "fees · visa money · universities"
+  "ctaClip": "b_40319833.mp4",
+  "ctaFrom": 90,
+  "ctaLine": "universities · rules · steps"
 };
