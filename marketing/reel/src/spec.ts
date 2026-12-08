@@ -1,17 +1,20 @@
 export const SPEC = {
   "series": "IS IT REAL?",
-  "source": "Study in NL (Nuffic)",
+  "source": "Stipendium Hungaricum (Tempus Public Foundation)",
   "sourceUrls": [
-    "https://www.studyinnl.org/finances/nl-scholarship"
+    "https://stipendiumhungaricum.hu/about/",
+    "https://stipendiumhungaricum.hu/partners/",
+    "https://stipendiumhungaricum.hu/news/",
+    "https://stipendiumhungaricum.hu/apply/"
   ],
-  "page": "https://universo-edu.com/scholarship/holland-scholarship",
-  "checked": "7 Dec 2026",
-  "verdict": "HALF TRUE",
-  "verdictSub": "€5,000 once, not full funding",
+  "page": "https://universo-edu.com/scholarship/stipendium-hungaricum",
+  "checked": "8 Dec 2026",
+  "verdict": "REAL",
+  "verdictSub": "Free tuition + stipend, if nominated",
   "catch": [
-    "Paid once, first year only",
-    "Tuition not covered",
-    "Each uni: own deadline"
+    "Your country must nominate you",
+    "~€110/month won’t cover living",
+    "Travel not covered"
   ],
   "markPaths": [
     "M21.5 38.8 L28.6 42.7 L29.7 44.9 L65 70 L70.1 72.2 L80.6 80.6 L83.8 86.3 L85.3 86.8 L85.3 127.3 L86.1 127.8 L85.3 129.5 L85.7 146.7 L84.9 148 L86.1 148.9 L88.5 158.6 L94.7 164.8 L94.3 167 L92.4 165.2 L93.5 164.8 L92.8 163.9 L88.5 163.4 L80.6 158.6 L77.5 155.1 L29.4 120.3 L21.9 111 L19.2 101.3 L20 99.1 L19.2 88.5 L20.4 81.9 L19.6 67 L18.8 67.8 L20.4 60.8 L19.6 47.1 L20.4 39.6 Z",
@@ -20,35 +23,35 @@ export const SPEC = {
   "scenes": [
     {
       "kind": "claim",
-      "say": "The Netherlands gives you 5,000 euros to study? Is it real?"
+      "say": "Free university in Hungary, plus money every month? Is it real?"
     },
     {
       "kind": "verdict",
-      "say": "Half true: 5,000 euros once, not full funding."
+      "say": "Real: Stipendium Hungaricum is tuition-free, with a monthly stipend."
     },
     {
       "kind": "title",
-      "say": "We checked the official Study in NL page."
+      "say": "We checked the official Stipendium Hungaricum site."
     },
     {
       "kind": "big",
-      "say": "5,000 euros, paid once, in your first year."
+      "say": "Zero tuition, at every degree level."
     },
     {
       "kind": "roll",
-      "say": "33 Dutch universities take part for 2027-28."
+      "say": "Plus about 110 euros a month — HUF 43,700 — and a free dorm place or a housing contribution."
     },
     {
       "kind": "zoom",
-      "say": "Only students from outside the EEA, without a Dutch degree."
+      "say": "Over 100 countries, including India, Pakistan, Bangladesh, Nigeria and Egypt. Not Nepal."
     },
     {
       "kind": "catch",
-      "say": "Paid once, tuition not covered, and each university has its own deadline."
+      "say": "But your country must nominate you, the stipend won’t cover all living costs, and travel isn’t paid."
     },
     {
       "kind": "dates",
-      "say": "Applications for 2027-28 are open now. Deadlines are on each university's site."
+      "say": "Applications for 2027/28 open soon. Last year closed 15 January 2026; the new date isn’t announced yet."
     },
     {
       "kind": "cta",
@@ -56,7 +59,7 @@ export const SPEC = {
     },
     {
       "kind": "end",
-      "say": "Send this to a friend who's applying."
+      "say": "Send this to a friend who’s applying."
     }
   ]
 } as const;
@@ -64,55 +67,55 @@ export const SPEC = {
 // Per-video words + footage. Everything a new reel changes lives here (and in SPEC above).
 export const V = {
   "claim": {
-    "clip": "b_40319833.mp4",
-    "l1": "DUTCH UNIS GIVE",
-    "l2": "YOU €5,000",
-    "follow": "to study there?"
+    "clip": "b_34783228.mp4",
+    "l1": "FREE UNI IN",
+    "l2": "HUNGARY",
+    "follow": "plus money every month?"
   },
-  "slamSize": 140,
-  "verdictClip": "b_34704498.mp4",
-  "verdictFrom": 60,
+  "slamSize": 190,
+  "verdictClip": "b_34649783.mp4",
+  "verdictFrom": 30,
   "titleClip": "b_7969484.mp4",
   "big": {
-    "clip": "b_40319680.mp4",
-    "value": "€5,000",
-    "size": 250,
-    "label": "paid once",
-    "sub": "in your first year · bachelor's or master's · not full tuition"
+    "clip": "b_8060931.mp4",
+    "value": "€0",
+    "size": 300,
+    "label": "tuition",
+    "sub": "bachelor’s, master’s and PhD · for nominated students"
   },
   "roll": {
-    "clip": "b_34704498.mp4",
-    "top": "AT",
-    "prefix": "",
-    "digits": "33",
+    "clip": "b_34649783.mp4",
+    "top": "PLUS",
+    "prefix": "~€",
+    "digits": "110",
     "suffix": "",
     "size": 300,
-    "label": "universities",
-    "sub": "in the Netherlands · 10 research + 23 applied sciences · 2027-28"
+    "label": "a month",
+    "sub": "HUF 43,700 · plus a free dorm place or HUF 40,000/month for housing"
   },
   "zoom": {
     "clip": "b_7683445.mp4",
     "rect": "nationality",
-    "head": "NON-EEA ONLY",
-    "sub": "and no degree from a Dutch institution yet"
+    "head": "100+ COUNTRIES",
+    "sub": "incl. India, Pakistan, Bangladesh, Nigeria, Egypt"
   },
   "catchClip": "b_7969427.mp4",
   "dates": {
     "a": {
-      "label": "Applications for 2027-28",
-      "big": "OPEN NOW",
-      "size": 150,
-      "sub": "at each participating university",
-      "src": "studyinnl.org, checked 7 Dec 2026"
+      "label": "Applications for 2027/28",
+      "big": "OPENING SOON",
+      "size": 130,
+      "sub": "the official site said on 26 Nov 2026",
+      "src": "stipendiumhungaricum.hu, checked 8 Dec 2026"
     },
     "b": {
-      "label": "Deadline",
-      "big": "per university",
-      "size": 130,
-      "sub": "check the page of the university you apply to"
+      "label": "Last year’s deadline",
+      "big": "15 Jan 2026",
+      "size": 120,
+      "sub": "new date not announced yet · your sending partner may close earlier"
     }
   },
-  "ctaClip": "b_40319833.mp4",
+  "ctaClip": "b_34783228.mp4",
   "ctaFrom": 90,
-  "ctaLine": "universities · rules · steps"
+  "ctaLine": "countries · stipend · steps"
 };
