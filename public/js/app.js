@@ -2689,7 +2689,7 @@
 
     const banner = {
       curated:
-        "Tuition, deadlines and requirements below are <strong>best-effort estimates</strong> — verify on the university’s official page before you rely on them.",
+        "We show tuition, deadlines and requirements here <strong>only once we’ve checked them on an official page</strong>. Anything missing hasn’t been checked yet — find it on the university’s official site, and always confirm before you apply.",
       eter: "Profile data comes from the <strong>ETER register</strong> (European statistics only). Tuition, programs, deadlines and admission details are not included — check the official website.",
       global:
         "This is a <strong>basic listing</strong> from a global universities directory. Tuition, programs, deadlines and admission details are not included — check the official website.",

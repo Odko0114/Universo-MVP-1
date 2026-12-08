@@ -1934,7 +1934,8 @@ test("track still rejects unknown event types", async () => {
 // same honesty markers.
 
 test("SSR profile carries living cost, deadline and fields of study", async () => {
-  const r = await req("GET", "/university/aarhus");
+  // Chalmers' deadline was checked on its official key-dates page (sources.deadline).
+  const r = await req("GET", "/university/chalmers");
   assert.equal(r.status, 200);
   assert.match(
     r.text,
@@ -1947,6 +1948,23 @@ test("SSR profile carries living cost, deadline and fields of study", async () =
     /Fields of study/,
     "fields of study section was missing",
   );
+});
+
+test("hand-entered deadline/requirements/tuition without an official source are not shown", async () => {
+  // aarhus is one of the 40 hand-entered records whose file calls its deadline,
+  // requirements and tuition "realistic estimates"; none has a source yet.
+  const r = await req("GET", "/university/aarhus");
+  assert.equal(r.status, 200);
+  assert.doesNotMatch(r.text, /Application deadline/, "an unchecked deadline was shown as a fact");
+  assert.doesNotMatch(r.text, /Jan 15 \(non-EU\)/);
+  assert.doesNotMatch(r.text, /IELTS 6\.5/, "unchecked requirement text was shown");
+  const api = await req("GET", "/api/universities/aarhus");
+  assert.equal(api.status, 200);
+  {
+    const u = api.json.university || api.json;
+    assert.notEqual(u.tuition_source, "curated_research");
+    assert.equal(u.application_deadline || "", "");
+  }
 });
 
 test("SSR profile marks estimates, so a crawler can't read them as verified", async () => {

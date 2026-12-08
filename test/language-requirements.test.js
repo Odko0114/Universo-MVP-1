@@ -94,10 +94,12 @@ test("SSR: verified language leads the merged Entry requirements section", async
   assert.match(html, /IELTS/);
 });
 
-test("SSR: an unseeded uni shows Entry requirements from its own text, no verified language line (option a)", async () => {
+test("SSR: an unseeded uni with only unchecked requirement text omits the section (option a)", async () => {
   const res = await fetch(`${base}/university/tum`);
   const html = await res.text();
-  // tum has free-text acceptance_requirements but no verified language record.
-  assert.match(html, /Entry requirements/);
-  assert.doesNotMatch(html, /View official requirement/); // no verified language block
+  // tum's hand-entered requirements text has no official source, so it is not
+  // shown, and there's no verified language record either → no section at all.
+  assert.doesNotMatch(html, /Entry requirements/);
+  assert.doesNotMatch(html, /View official requirement/);
+  assert.doesNotMatch(html, /IELTS 6\.5/);
 });

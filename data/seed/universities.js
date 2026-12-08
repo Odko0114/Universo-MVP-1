@@ -10,6 +10,10 @@
  *    deadlines change yearly and differ for EU/EEA vs. non-EU students.
  *  => Every record carries `data_verified: false`. Verify against each university's
  *     official page before showing these numbers to real students.
+ *  => ENFORCED since 2026-12-08 (lib/dataset.js): tuition, application_deadline and
+ *     acceptance_requirements are shown to students ONLY when `sources.<tuition|
+ *     deadline|requirements>` names the official page they were checked on. Add the
+ *     URL + a `// Checked YYYY-MM-DD` comment when you verify a field.
  *
  * Field shapes:
  *  tuition_range:        { min, max, currency, period, note }  // per international student
@@ -1134,7 +1138,13 @@ const universities = [
       currency: EUR,
       period: "month",
     },
-    application_deadline: "Jan 15 (autumn intake, via universityadmissions.se)",
+    // Checked 2026-12-08 on liu.se (master's application page).
+    application_deadline:
+      "Master's: apply 16 October 2026 – 15 January 2027 via universityadmissions.se; documents and fee by 1 February 2027",
+    sources: {
+      deadline: "https://liu.se/en/education/application-and-admission/how-to-apply",
+    },
+    last_verified_at: "2026-12-08",
     acceptance_requirements:
       "Recognised qualification; English proof (IELTS 6.5 / TOEFL 90).",
     application_link: "https://liu.se/en/apply",
@@ -1208,7 +1218,13 @@ const universities = [
       currency: EUR,
       period: "month",
     },
-    application_deadline: "Jan 15 (autumn intake, via universityadmissions.se)",
+    // Checked 2026-12-08 on ju.se. Admission is rolling — NOT the national 15 January round.
+    application_deadline:
+      "Autumn 2027 bachelor's and master's: applications open 16 October to 2 May, documents by 15 May; admission is rolling, so apply early",
+    sources: {
+      deadline: "https://ju.se/en/study-at-ju/application-and-admission.html",
+    },
+    last_verified_at: "2026-12-08",
     acceptance_requirements:
       "Recognised qualification; English proof (IELTS 6.5 / TOEFL 90).",
     application_link: "https://ju.se/en/study-at-ju/apply.html",
@@ -1245,7 +1261,14 @@ const universities = [
       currency: EUR,
       period: "month",
     },
-    application_deadline: "Jan 15 (autumn intake, via universityadmissions.se)",
+    // Checked 2026-12-08 on chalmers.se (key dates for master's studies).
+    application_deadline:
+      "Master's starting autumn 2027: apply 16 October 2026 – 15 January 2027 (midnight CET); fee and documents by 1 February 2027; results 1 April 2027",
+    sources: {
+      deadline:
+        "https://www.chalmers.se/en/education/application-and-admission/apply-for-masters-programmes/key-dates-for-masters-studies/",
+    },
+    last_verified_at: "2026-12-08",
     acceptance_requirements:
       "Strong maths background; English proof (IELTS 6.5 / TOEFL 90).",
     application_link: "https://www.chalmers.se/en/education/apply/",
