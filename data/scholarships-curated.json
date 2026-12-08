@@ -13,9 +13,11 @@
       "sources": [
         "https://stipendiumhungaricum.hu/about/",
         "https://stipendiumhungaricum.hu/apply/",
+        "https://stipendiumhungaricum.hu/partners/",
+        "https://stipendiumhungaricum.hu/news/",
         "https://apply.stipendiumhungaricum.hu/"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-08",
       "status": "verified"
     },
     "degree_levels": ["Bachelor's", "Master's", "One-tier master's", "Doctoral (PhD)", "Non-degree"],
@@ -29,7 +31,7 @@
     },
     "duration": "Funded for the full standard length of your programme, subject to meeting academic progression requirements each year.",
     "eligibility": {
-      "countries_note": "Open to citizens of the 100+ sending-partner countries that hold a bilateral education agreement with Hungary — NOT to every nationality. Your country must currently be a sending partner, and you must be nominated by it.",
+      "countries_note": "Open to citizens of the 100+ sending partners that have an education agreement with Hungary — NOT to every nationality. Your country must currently be a sending partner, and you must be nominated by it. The official list (checked 8 December 2026) includes, for example, India, Pakistan, Bangladesh, Nigeria, Egypt, Iran, Türkiye, Morocco, Algeria, Tunisia, Indonesia, Vietnam, Ghana and Kenya — but not Nepal.",
       "academic": "You must have completed the level of education required for your target programme, with a strong academic record.",
       "age": "No general age limit is stated (individual programmes may set their own).",
       "language": "Proof of language ability (usually English, sometimes Hungarian) as required by your specific programme — check each programme's requirement.",
@@ -54,8 +56,8 @@
         "Final scholarship and admission decision."
       ],
       "portal": "https://apply.stipendiumhungaricum.hu",
-      "deadline": "2026-01-15",
-      "deadline_note": "15 January 2026, 14:00 CET for the online system (2026/27 cycle). Your sending partner's deadline may be earlier — confirm it with them.",
+      "deadline": "",
+      "deadline_note": "The 2027/28 call is not open yet: on 26 November 2026 the official site said applications will open soon (checked 8 December 2026). Last cycle's online deadline was 15 January 2026, 14:00 CET; the new date has not been announced. Your sending partner's deadline may be earlier — confirm it with them.",
       "cycle": "annual"
     },
     "important": [
@@ -63,7 +65,7 @@
       "Only programmes marked 'available' for your country in the Study Finder can be chosen.",
       "The stipend is modest relative to living costs in Budapest; the housing contribution may not cover full rent.",
       "You still need to meet each university's own admission requirements.",
-      "It runs on an annual cycle with a mid-January online deadline — prepare documents well ahead.",
+      "It runs on an annual cycle. Last cycle's online deadline was mid-January — prepare documents now and watch for the 2027/28 date.",
       "Travel costs are not covered."
     ],
     "competition": "Highly competitive — nominations per country are limited. No official acceptance rate is published.",
@@ -88,28 +90,29 @@
     "tagline": "France's prestige government scholarship for top international Master's and PhD students — but your French university must nominate you.",
     "verification": {
       "sources": [
-        "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
-        "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
+        "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+        "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+        "https://ressources.campusfrance.org/pratique/programmes/en/plaquette_eiffel_2_en.pdf"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-08",
       "status": "verified"
     },
     "degree_levels": ["Master's", "Doctoral (PhD)"],
-    "fields": "Awarded in priority fields set each year (broadly sciences & engineering, economics & management, and law & political science). Confirm the current priority areas on Campus France.",
+    "fields": "Seven areas: biology & health, ecological transition, mathematics & digital, engineering sciences, history / French language & civilisation, law & political science, and economics & management.",
     "funding": {
       "tuition": { "level": "none", "text": "Not covered by the grant. Some host institutions separately exempt Eiffel holders from tuition — confirm with the university." },
-      "stipend": { "level": "partial", "text": "Monthly allowance: €1,200 (Master's) and €2,100 (PhD), as of January 2026." },
-      "accommodation": { "level": "none", "text": "Not paid, but the programme assists with finding housing." },
+      "stipend": { "level": "partial", "text": "Monthly allowance: €1,200 (Master's) and €2,000 (PhD), from January 2026." },
+      "accommodation": { "level": "none", "text": "Not paid, but help with finding housing is included." },
       "insurance": { "level": "full", "text": "Health insurance is included." },
       "travel": { "level": "full", "text": "International and national transport are included." }
     },
-    "duration": "Master's: 12–36 months. PhD: a 12-month mobility period, which may be split into several stays.",
+    "duration": "Master's: up to 12 months (entering M2), 24 months (entering M1) or 36 months (engineering degree). PhD: between 12 and 36 months from 1 September of the award year — 36 months only for first-year PhD students registering in France for the first time.",
     "eligibility": {
       "countries_note": "Open to international (non-French) students. It cannot be held together with another French government grant.",
       "academic": "An excellent academic record — institutions put forward only their strongest candidates.",
       "age": "Age limit in the selection year: up to 29 for Master's, up to 35 for PhD.",
       "language": "Language requirement depends on the programme (French or English).",
-      "notes": "You do NOT apply yourself — a French higher-education institution must submit your application. Contact the international office of the university you want to attend."
+      "notes": "You do NOT apply yourself — a French higher-education institution must submit your application (applications sent by students are ineligible). Contact the international office of the university you want to attend. At PhD level it funds joint doctorates (co-supervision or dual degree) with a partner institution abroad."
     },
     "requirements": [
       "A French host institution willing to submit your application (this is essential)",
@@ -124,18 +127,18 @@
         "Identify and contact a French institution's international office well before the deadline.",
         "The institution assembles and submits your Eiffel application (there is an internal deadline, earlier than the national one).",
         "Campus France and a selection committee review the nominated files.",
-        "Results are published (around end of March); admission to the programme is handled separately by the institution."
+        "Results are published (from 12 April for the 2027 round); admission to the programme is handled separately by the institution."
       ],
-      "portal": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
-      "deadline": "2026-01-08",
-      "deadline_note": "8 January 2026 is the national submission deadline for institutions (call opened October 2025; results end of March). Your target institution's internal deadline is earlier — contact them first.",
+      "portal": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+      "deadline": "2027-01-06",
+      "deadline_note": "6 January 2027 (included) is when Campus France must receive applications from institutions for the 2027 round (call opened October 2026; results from 12 April 2027). Your target institution's internal deadline is earlier — contact its international office now.",
       "cycle": "annual"
     },
     "important": [
       "You can't apply yourself — a French institution must nominate you, so start with their international office.",
       "The grant does not pay tuition (though some institutions waive it separately).",
       "Age limits apply: ≤29 for Master's, ≤35 for PhD.",
-      "Priority fields are defined each year.",
+      "Only seven areas of study are funded — check yours is one of them.",
       "Highly competitive — each institution nominates only a few candidates."
     ],
     "competition": "Highly competitive — institutions submit a limited number of candidates. No official acceptance rate is published.",
