@@ -42,3 +42,7 @@ Clips are not committed — re-download with the README command by ID.
 34783228 Night View of Budapest Parliament — Airam Dato-on
 34649783 Equestrian Statue at Hungarian Parliament — Jovana De Obaldia
 8060931 graduates · 7969484 / 7969427 campus · 7683445 stairs · 9057678 calendar (blurred)
+
+2026-12-09 Eiffel reel (facts checked on campusfrance.org 9 Dec 2026):
+29509593 Paris aerial · 35640368 Arc de Triomphe · 32382194 Paris street · 31402662 euro notes
+8060931 graduates · 7969484 / 7969427 campus · 9057678 calendar (blurred)
