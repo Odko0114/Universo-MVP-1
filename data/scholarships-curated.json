@@ -281,9 +281,10 @@
     "tagline": "Finland has no single national scholarship — instead, individual universities offer tuition-fee waivers to non-EU/EEA students.",
     "verification": {
       "sources": [
-        "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships"
+        "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships",
+        "https://www.studyinfinland.fi/news-events/joint-application-autumn-2026"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-09",
       "status": "verified"
     },
     "degree_levels": ["Bachelor's", "Master's"],
@@ -315,7 +316,7 @@
       ],
       "portal": "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships",
       "deadline": "",
-      "deadline_note": "Set by each university's admission round — the main joint application is usually in January. Check Studyinfo.fi and the programme.",
+      "deadline_note": "For bachelor's and master's programmes starting in August/September 2027, the joint application on Studyinfo.fi runs 7–21 January 2027 (Study in Finland, checked 9 December 2026). Some universities run separate rounds and scholarship deadlines — check your programme.",
       "cycle": "annual"
     },
     "important": [
@@ -774,55 +775,163 @@
     "country": "Italy",
     "type": "government",
     "scope": "curated",
-    "tagline": "An Italian government master's scholarship combining study with a company internship — for citizens of a specific list of countries.",
+    "tagline": "An Italian government master's scholarship (€10,800 for 9 months + fee exemption) with a compulsory company internship — only for citizens of 23 listed countries.",
     "verification": {
-      "sources": ["https://investyourtalentapplication.esteri.it/SitoIYT/EN/courses"],
-      "date": "2026-09-01",
+      "sources": [
+        "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+        "https://investyourtalentapplication.esteri.it/SitoIYT/EN/courses"
+      ],
+      "date": "2026-12-09",
       "status": "verified"
     },
-    "degree_levels": ["Master's"],
-    "fields": "Master's in engineering, advanced technologies, architecture, design, and economics/management, at participating Italian universities — including a mandatory 3–4 month company internship.",
+    "degree_levels": [
+      "Master's"
+    ],
+    "fields": "Only the master's and postgraduate courses at Italian universities that take part in the programme — see the official IYT course list. Every course includes a compulsory internship at an Italian company or professional association.",
     "funding": {
-      "tuition": { "level": "full", "text": "Tuition-fee waiver." },
-      "stipend": { "level": "partial", "text": "A monthly allowance, paid quarterly." }
+      "tuition": {
+        "level": "partial",
+        "text": "Exempt from enrolment fees and university contributions — but you still pay the regional right-to-study tax, stamp duty, and any accident/civil-liability insurance."
+      },
+      "stipend": {
+        "level": "partial",
+        "text": "€10,800 for the year (2026-27 call), paid quarterly: €4,800 for October–December, then €3,000 for January–March and €3,000 for April–June. Covers 9 months from 1 October."
+      },
+      "accommodation": {
+        "level": "none",
+        "text": "Not included."
+      },
+      "insurance": {
+        "level": "none",
+        "text": "Not covered — you must arrange your own health insurance for Italy."
+      },
+      "travel": {
+        "level": "none",
+        "text": "Not covered."
+      }
     },
-    "duration": "The length of the master's programme (with an internship component).",
+    "duration": "9 months per academic year. First-year holders can renew for the second year if they earn 30 credits by 20 July and attend the university's Italian course.",
     "eligibility": {
-      "countries_note": "RESTRICTED to citizens of a specific list of eligible countries (e.g. India, China, Vietnam, Türkiye, Egypt, Brazil, Kazakhstan and others) — NOT open to all nationalities. Check the official Invest Your Talent portal for the current list.",
-      "academic": "A bachelor's degree (or equivalent).",
-      "age": "For new applicants, born on or after 1 January 1999.",
-      "language": "An English certification (or in the process of obtaining one).",
-      "notes": "You apply to ONE eligible master's programme on the official portal — one application per candidate."
+      "countries_note": "Only citizens permanently resident in one of 23 countries (2026-27 call): Argentina, Armenia, Azerbaijan, Bangladesh, Brazil, Chile, Colombia, Egypt, Ethiopia, Ghana, India, Indonesia, Iran, Kazakhstan, Mexico, Mongolia, Paraguay, Peru, China, Tunisia, Türkiye, Uruguay and Vietnam. Not open to students already studying at, or graduated from, an Italian university.",
+      "academic": "A completed qualification that gives access to the chosen master's — students who are still about to graduate cannot apply.",
+      "age": "2026-27 call: born on or after 1 January 2000 (renewals excepted). The age limit for the next call is not published yet.",
+      "language": "English certificate at B2 or higher (or a university statement that your degree was taught in English). Italian is not required, but a certificate counts in your favour — otherwise you commit to an Italian course before departure.",
+      "notes": "You must first apply for pre-admission to ONE participating course through that university's own procedure, then apply for the scholarship on the IYT portal. Scholarships are allocated in quotas per country."
     },
     "requirements": [
-      "Bachelor's degree",
-      "English language certificate",
-      "Application via the official IYT portal for one master's programme",
-      "Programme-specific documents"
+      "Pre-admission application to one participating course (through the university)",
+      "Final transcript with grades (or a university statement that you have completed the degree)",
+      "English certificate B2+ (or English-medium statement)",
+      "Italian certificate or a signed commitment to take an Italian course",
+      "A video of up to 59 seconds on why Italy and the internship",
+      "One-page CV and a valid passport",
+      "Documents in English, French or Spanish (others need an official translation)"
     ],
     "application": {
-      "route": "Apply on the official Invest Your Talent portal for one participating master's programme.",
+      "route": "Two steps: pre-admission to one participating course at the university, then the scholarship application on the official IYT portal (MY-APP).",
       "steps": [
-        "Check your country is on the eligible list and pick one eligible master's programme.",
-        "Apply on the official IYT portal (one application only).",
-        "Selection by the programme / Ministry.",
-        "Includes a mandatory 3–4 month internship at an Italian company."
+        "Check your country is on the list and choose ONE participating course from the official course list.",
+        "Apply for pre-admission to that course through the university's own procedure.",
+        "Apply for the scholarship online on the IYT portal within the call's window, with all documents.",
+        "The IYT Technical Committee (Foreign Ministry, ICE, Uni-Italia) ranks candidates by country quota; results by email in the summer."
       ],
-      "portal": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/courses",
+      "portal": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
       "deadline": "",
-      "deadline_note": "Annual cycle, typically opening late in the year. Check the official portal for the current dates.",
+      "deadline_note": "The 2026-27 call (11th edition) ran 20 April – 11 May 2026 (6 pm Italian time) and is closed. The 2027-28 call is not published yet (checked 9 December 2026). Get your pre-admission and English certificate ready early — last year's window was only three weeks.",
       "cycle": "annual"
     },
     "important": [
-      "Only citizens of the specific eligible countries can apply — check the official portal list.",
-      "There's an age limit (born on or after 1 January 1999 for new applicants).",
-      "It covers specific fields and specific universities, and includes a mandatory internship.",
-      "One application per candidate."
+      "Only citizens of 23 listed countries can apply — Pakistan, Nigeria and Nepal are NOT on the 2026-27 list.",
+      "Age limit: born on or after 1 January 2000 in the 2026-27 call.",
+      "The application window is short (three weeks in April–May 2026) — prepare documents in advance.",
+      "Health insurance, travel and housing are not covered; a regional tax and stamp duty are still payable.",
+      "One course only — and you must be pre-admitted to it."
     ],
-    "competition": "Competitive. No official acceptance rate is published.",
+    "competition": "Competitive, with a quota for each country. No official acceptance rate is published.",
     "country_pathway": "Italy",
     "university_ids": [],
     "universities_note": "At participating Italian universities offering the eligible master's programmes — explore Italian universities and check the official IYT course list."
+  },
+  {
+    "id": "italy-regional-dsu-scholarships",
+    "key": "italy-regional-dsu-scholarships",
+    "name": "Italy regional right-to-study (DSU) scholarships",
+    "provider": "Regional right-to-study agencies (e.g. ER.GO) or universities, under Ministry of University and Research rules",
+    "country": "Italy",
+    "type": "government",
+    "scope": "curated",
+    "tagline": "Italy's means-tested study grants, open to international students at public universities — based on your family's income, renewed each year if you pass enough credits.",
+    "verification": {
+      "sources": [
+        "https://www.mur.gov.it/it/aree-tematiche/universita/studenti-diritto-allo-studio-e-residenze/diritto-allo-studio",
+        "https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Direttoriale%20n.%20175%20del%2010-02-2026.pdf",
+        "https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Direttoriale%20n.%20176%20del%2010-02-2026.pdf",
+        "https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Ministeriale%20n.%20176%20del%2024-2-2026.pdf",
+        "https://www.er-go.it/international-students/benefits/focus-on-scholarship",
+        "https://www.er-go.it/international-students/application/what-you-need/get-the-documents",
+        "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando",
+        "https://www.unimi.it/sites/default/files/2026-07/Bando_Borse_regionali%202026-27_IT_0.pdf"
+      ],
+      "date": "2026-12-09",
+      "status": "verified"
+    },
+    "degree_levels": [
+      "Bachelor's",
+      "Master's",
+      "Doctoral (PhD)"
+    ],
+    "fields": "Any field — the grant follows your enrolment at an Italian university or AFAM institution in that region, not a subject list.",
+    "funding": {
+      "tuition": {
+        "level": "partial",
+        "text": "Not part of the grant itself. In Emilia-Romagna, students eligible for the ER.GO scholarship are also fully exempt from tuition fees and get the regional tax refunded; other regions and universities set their own rules — check your call."
+      },
+      "stipend": {
+        "level": "partial",
+        "text": "A yearly grant. For 2026/27 the national minimum full amounts are €7,171.11 for students living away from home (fuori sede), €4,190.71 for commuters and €2,890.16 for students living at home. Your actual amount depends on your family's income and assets and on your region's call."
+      },
+      "accommodation": {
+        "level": "partial",
+        "text": "Student housing is a separate benefit in the same regional call, with its own (often earlier) deadline."
+      }
+    },
+    "duration": "One academic year at a time — you must apply again every year and earn the minimum number of credits to keep it.",
+    "eligibility": {
+      "countries_note": "Open to international students (EU and non-EU) enrolled at a university in the region. There is no nationality list — eligibility depends on your family's income and assets. For 2026/27 the national limits are ISEE €28,339.88 and ISPE €61,608.48; for students whose family lives abroad, the region or university works out an equivalent figure from your home-country documents. Students from 46 countries on the Ministry's 2026/27 list (incl. Bangladesh, Nepal, Senegal, Ethiopia, Afghanistan) are assessed under a separate rule (art. 13(5) DPCM 9 April 2001) — read your call for what to submit.",
+      "academic": "New students qualify on income; from the second year you must have earned the minimum credits set in your region's merit tables.",
+      "age": "No general age limit stated.",
+      "language": "No language rule for the grant — as required by your programme.",
+      "notes": "Each region (or, in Lombardy, each university) publishes its own call in Italian every year, usually in early summer, with deadlines that cannot be extended."
+    },
+    "requirements": [
+      "Enrolment (or pre-enrolment) at a university or AFAM institution in the region by the call's deadline",
+      "Documents on your family's income and assets, issued in your home country, translated into Italian and legalised by the Italian embassy/consulate (or apostilled where that applies)",
+      "The online application on the regional agency's or university's portal, every year",
+      "From the second year: the minimum credits in the merit tables"
+    ],
+    "application": {
+      "route": "Apply to the right-to-study agency of the region where you'll study (e.g. ER.GO in Emilia-Romagna) — or, where the region delegates it (e.g. Lombardy), to your university — under that year's call.",
+      "steps": [
+        "Pick your university, then find who runs the right-to-study call in that region (the university's international office will tell you).",
+        "Start early on the family income and asset documents: they must come from your home-country authorities and be translated and legalised by the Italian embassy or consulate.",
+        "When the call opens (usually early summer), apply online before the deadline — housing often closes earlier than the grant.",
+        "Finalise your enrolment by the call's enrolment deadline; then watch the ranking lists."
+      ],
+      "portal": "https://www.er-go.it/international-students/application/how-to-apply",
+      "deadline": "",
+      "deadline_note": "The 2026/27 calls are closed (for example ER.GO's scholarship application closed 24 August 2026; the University of Milan's on 30 September 2026). Calls for 2027/28 are not announced yet — ER.GO says it publishes each new call from about mid-June. Get your family documents legalised before then (checked 9 December 2026).",
+      "cycle": "annual"
+    },
+    "important": [
+      "It is means-tested: it depends on your family's income and assets, not on grades in your first year.",
+      "Home-country income documents must be translated and legalised by the Italian embassy — this takes time, so start months before the call.",
+      "You must apply again every year and pass enough credits, or you can lose it.",
+      "Each region publishes its own call in Italian with fixed deadlines — read your region's, not a summary."
+    ],
+    "competition": "Depends on regional funding: being 'eligible' in a ranking list does not always mean you are paid. No national award rate for international students is published.",
+    "country_pathway": "Italy",
+    "university_ids": [],
+    "universities_note": "Available at public universities and AFAM institutions across Italy, run region by region. Explore Italian universities below."
   },
   {
     "id": "danish-government-scholarships",
