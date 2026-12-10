@@ -12,7 +12,7 @@
   const SSR_HTML = view.innerHTML;
   // Pages that are complete as served (lib/seo-pages.js) — the app shows them
   // as they are instead of rendering its own version.
-  const SERVER_PAGES = ["study-in-europe", "study-in", "study", "universities-in"];
+  const SERVER_PAGES = ["study-in-europe", "study-in", "study", "universities-in", "scholarship-deadlines", "scholarships-for"];
   const isServerPage = (pathname) =>
     SERVER_PAGES.includes(String(pathname).split(/[/?#]/)[1]);
   const setTitle = (t) => {
@@ -2853,9 +2853,12 @@
 
   // "Fully funded" only when tuition is fully covered AND there's a living
   // stipend — otherwise "Partial". Honest by construction (Eiffel/Taiwan → Partial).
+  // A record can list a benefit only to say it is NOT covered (level "none").
+  const paysFor = (s, key) =>
+    !!(s.funding && s.funding[key] && s.funding[key].level !== "none");
   function fundingLevel(s) {
     const f = s.funding || {};
-    return f.tuition && f.tuition.level === "full" && f.stipend
+    return f.tuition && f.tuition.level === "full" && paysFor(s, "stipend")
       ? "Fully funded"
       : "Partial funding";
   }
@@ -2873,8 +2876,8 @@
     const levelCls = level === "Fully funded" ? "sch-fund--full" : "sch-fund--partial";
     const fund = [
       s.funding && s.funding.tuition && s.funding.tuition.level === "full" ? "Tuition-free" : "",
-      s.funding && s.funding.stipend ? "monthly stipend" : "",
-      s.funding && s.funding.accommodation ? "housing" : "",
+      paysFor(s, "stipend") ? "stipend" : "",
+      paysFor(s, "accommodation") ? "housing" : "",
     ]
       .filter(Boolean)
       .join(" · ");

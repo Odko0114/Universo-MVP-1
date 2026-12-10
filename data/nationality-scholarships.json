@@ -1,0 +1,217 @@
+{
+  "_readme": "Which European scholarships each nationality can apply for, shown at /scholarships-for/<country>. 'rule': all = every non-EU nationality listed here qualifies; listed = only 'countries'; check = we could not confirm per country, so the page says check. Country lists are copied from the official page named in the scholarship's own record (data/scholarships-curated.json). Only add a country page when every 'listed' rule below has been checked for it.",
+  "checked": "2026-12-10",
+  "schemes": [
+    {
+      "key": "erasmus-mundus-joint-master-degrees",
+      "rule": "all",
+      "yes": "Open to every nationality. You apply to each joint master's programme directly."
+    },
+    {
+      "key": "stipendium-hungaricum",
+      "rule": "listed",
+      "countries": [
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Nigeria",
+        "Egypt",
+        "Iran",
+        "Morocco",
+        "Kenya"
+      ],
+      "yes": "{country} is an official sending partner. Your sending partner must also nominate you.",
+      "no": "{country} is not on the official list of sending partners."
+    },
+    {
+      "key": "eiffel-excellence-scholarship",
+      "rule": "all",
+      "yes": "Open to all non-French nationalities, up to age 29 for a master's or 35 for a PhD. A French university must apply for you."
+    },
+    {
+      "key": "turkiye-burslari",
+      "rule": "all",
+      "yes": "Open to every nationality except Turkish citizens, with age limits (under 21 bachelor's, under 30 master's, under 35 PhD)."
+    },
+    {
+      "key": "swedish-institute-scholarships",
+      "rule": "listed",
+      "countries": [
+        "Armenia",
+        "Azerbaijan",
+        "Bangladesh",
+        "Belarus",
+        "Bolivia",
+        "Brazil",
+        "Colombia",
+        "Ecuador",
+        "Egypt",
+        "Ethiopia",
+        "Georgia",
+        "Guatemala",
+        "Indonesia",
+        "Iraq",
+        "Jordan",
+        "Kenya",
+        "Liberia",
+        "Malaysia",
+        "Mexico",
+        "Moldova",
+        "Morocco",
+        "Nigeria",
+        "Peru",
+        "Philippines",
+        "Rwanda",
+        "Senegal",
+        "South Africa",
+        "Tanzania",
+        "Thailand",
+        "Uganda",
+        "Ukraine",
+        "Uzbekistan",
+        "Vietnam",
+        "Zambia"
+      ],
+      "yes": "{country} is on the 2027 list of 34 countries. You also need work and leadership experience.",
+      "no": "Only citizens of 34 countries can apply in 2027, and {country} is not one of them."
+    },
+    {
+      "key": "vlir-uos-scholarships",
+      "rule": "listed",
+      "countries": [
+        "Benin",
+        "Burkina Faso",
+        "Burundi",
+        "Cameroon",
+        "DR Congo",
+        "Ethiopia",
+        "Guinea",
+        "Kenya",
+        "Madagascar",
+        "Mozambique",
+        "Niger",
+        "Senegal",
+        "South Africa",
+        "Tanzania",
+        "Uganda",
+        "Zimbabwe",
+        "Morocco",
+        "Palestine",
+        "Bolivia",
+        "Cuba",
+        "Ecuador",
+        "Peru",
+        "Indonesia",
+        "Philippines",
+        "Vietnam"
+      ],
+      "yes": "{country} is one of the 25 eligible countries for 2027–28. You must also live in one of them when you apply.",
+      "no": "Only 25 countries are eligible for 2027–28, and {country} is not one of them. Older lists online are out of date."
+    },
+    {
+      "key": "invest-your-talent-in-italy",
+      "rule": "listed",
+      "countries": [
+        "Argentina",
+        "Armenia",
+        "Azerbaijan",
+        "Bangladesh",
+        "Brazil",
+        "Chile",
+        "Colombia",
+        "Egypt",
+        "Ethiopia",
+        "Ghana",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Kazakhstan",
+        "Mexico",
+        "Mongolia",
+        "Paraguay",
+        "Peru",
+        "China",
+        "Tunisia",
+        "Türkiye",
+        "Uruguay",
+        "Vietnam"
+      ],
+      "yes": "{country} was one of the 23 countries in the last call (2026-27). The next call is not out yet.",
+      "no": "Only 23 countries were eligible in the last call (2026-27), and {country} was not one of them."
+    },
+    {
+      "key": "italy-regional-dsu-scholarships",
+      "rule": "all",
+      "yes": "No nationality list: it depends on your family's income and assets, which you prove with translated and legalised documents."
+    },
+    {
+      "key": "holland-scholarship",
+      "rule": "all",
+      "yes": "Open to students from outside the EEA. It is €5,000 once, not full funding."
+    },
+    {
+      "key": "finland-scholarship",
+      "rule": "all",
+      "yes": "For students who have to pay tuition. Each university decides, and it covers tuition only."
+    },
+    {
+      "key": "government-of-ireland-international-scholarships",
+      "rule": "all",
+      "yes": "Open to students from outside the EU/EEA, Switzerland and the UK. Only 60 a year, and you need an offer from an Irish university first."
+    },
+    {
+      "key": "daad-scholarships",
+      "rule": "check",
+      "check": "Deadlines and programmes differ by country. Choose {country} in DAAD's scholarship database."
+    },
+    {
+      "key": "chevening-scholarships",
+      "rule": "check",
+      "check": "More than 160 countries are eligible, but not all. Choose {country} on chevening.org."
+    },
+    {
+      "key": "swiss-government-excellence-scholarships",
+      "rule": "check",
+      "check": "For PhD and research only, not a taught master's. The types and dates for {country} are on the official page."
+    },
+    {
+      "key": "nawa-scholarships",
+      "rule": "check",
+      "check": "Open to citizens of 36 partner countries. Check that {country} is in the new call when it comes out."
+    }
+  ],
+  "countries": {
+    "India": {
+      "demonym": "Indian",
+      "pisa": 580
+    },
+    "Pakistan": {
+      "demonym": "Pakistani",
+      "pisa": 580
+    },
+    "Bangladesh": {
+      "demonym": "Bangladeshi",
+      "pisa": 580
+    },
+    "Nigeria": {
+      "demonym": "Nigerian",
+      "pisa": 580
+    },
+    "Egypt": {
+      "demonym": "Egyptian",
+      "pisa": 580
+    },
+    "Iran": {
+      "demonym": "Iranian",
+      "pisa": 1160
+    },
+    "Morocco": {
+      "demonym": "Moroccan",
+      "pisa": 580
+    },
+    "Kenya": {
+      "demonym": "Kenyan",
+      "pisa": 580
+    }
+  }
+}

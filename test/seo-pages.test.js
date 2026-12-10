@@ -252,3 +252,91 @@ test("country guide: Germany answers 'is it free' first, every fact sourced, FAQ
   assert.ok(!/id="is-it-free"/.test(es.text));
   assert.ok(!/"FAQPage"/.test(es.text));
 });
+
+test("scholarship deadlines: soonest first, passed dates drop out, usual dates are labelled", async () => {
+  const data = [
+    {
+      key: "a",
+      name: "Scheme A",
+      country: "France",
+      verification: { date: "2026-12-10", sources: ["https://a.example"] },
+      application: {
+        key_dates: [
+          { closes: "2026-12-01", what: "PASSED STEP" },
+          { closes: "2027-02-01", what: "later step" },
+        ],
+      },
+    },
+    {
+      key: "b",
+      name: "Scheme B",
+      country: "Türkiye",
+      verification: { date: "2026-12-10", sources: ["https://b.example"] },
+      application: {
+        key_dates: [
+          {
+            opens: "2027-01-10",
+            closes: "2027-01-20",
+            basis: "usual",
+            what: "yearly window",
+          },
+        ],
+      },
+    },
+    { key: "c", name: "Scheme C", country: "Japan", application: {} },
+  ];
+  const pages = createSeoPages({
+    universities: [],
+    scholarships: data,
+    now: () => Date.parse("2026-12-10T12:00:00Z"),
+  });
+  const { view } = pages.deadlines("https://x.example");
+  assert.ok(!view.includes("PASSED STEP"));
+  assert.ok(view.indexOf("Scheme B") < view.indexOf("Scheme A"));
+  assert.match(view, /usual period/);
+  assert.ok(!view.includes("Scheme C"), "schemes outside Europe stay off");
+});
+
+test("every key date is ISO, sourced, and either announced or labelled usual", () => {
+  for (const s of require("../data/scholarships-curated.json"))
+    for (const d of (s.application && s.application.key_dates) || []) {
+      assert.match(d.closes, /^\d{4}-\d{2}-\d{2}$/, s.id);
+      if (d.opens) assert.ok(d.opens <= d.closes, s.id);
+      assert.ok(d.what, s.id);
+      assert.ok([undefined, "usual"].includes(d.basis), s.id);
+      assert.match(s.verification.sources[0], /^https:/, s.id);
+    }
+});
+
+test("scholarships by nationality: a restricted scheme never shows as open to someone it excludes", async () => {
+  const n = require("../data/nationality-scholarships.json");
+  const keys = new Set(
+    require("../data/scholarships-curated.json").map((s) => s.key),
+  );
+  for (const r of n.schemes) {
+    assert.ok(keys.has(r.key), r.key + " exists");
+    assert.ok(["all", "listed", "check"].includes(r.rule), r.key);
+    if (r.rule === "listed") assert.ok(r.yes && r.no && r.countries.length);
+  }
+  const split = (html) => {
+    const i = html.indexOf("<h2>You can apply</h2>");
+    const j = html.indexOf("<h2>Not open to");
+    return [html.slice(i, j), html.slice(j, html.indexOf("Common questions"))];
+  };
+  // Pakistan: Stipendium Hungaricum yes; Sweden, Belgium, Invest Your Talent no.
+  const [yes, no] = split((await get("/scholarships-for/pakistan")).text);
+  assert.match(yes, /stipendium-hungaricum/);
+  for (const k of [
+    "swedish-institute-scholarships",
+    "vlir-uos-scholarships",
+    "invest-your-talent-in-italy",
+  ]) {
+    assert.ok(!yes.includes(k), k);
+    assert.ok(no.includes(k), k);
+  }
+  // Kenya: Sweden and Belgium yes, Invest Your Talent no.
+  const [ky, kn] = split((await get("/scholarships-for/kenya")).text);
+  assert.ok(ky.includes("vlir-uos-scholarships"));
+  assert.ok(kn.includes("invest-your-talent-in-italy"));
+  assert.equal((await get("/scholarships-for/atlantis")).status, 404);
+});

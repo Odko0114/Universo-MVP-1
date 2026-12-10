@@ -94,17 +94,35 @@
         "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
         "https://ressources.campusfrance.org/pratique/programmes/en/plaquette_eiffel_2_en.pdf"
       ],
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "status": "verified"
     },
-    "degree_levels": ["Master's", "Doctoral (PhD)"],
+    "degree_levels": [
+      "Master's",
+      "Doctoral (PhD)"
+    ],
     "fields": "Seven areas: biology & health, ecological transition, mathematics & digital, engineering sciences, history / French language & civilisation, law & political science, and economics & management.",
     "funding": {
-      "tuition": { "level": "none", "text": "Not covered by the grant. Some host institutions separately exempt Eiffel holders from tuition — confirm with the university." },
-      "stipend": { "level": "partial", "text": "Monthly allowance: €1,200 (Master's) and €2,000 (PhD), from January 2026." },
-      "accommodation": { "level": "none", "text": "Not paid, but help with finding housing is included." },
-      "insurance": { "level": "full", "text": "Health insurance is included." },
-      "travel": { "level": "full", "text": "International and national transport are included." }
+      "tuition": {
+        "level": "none",
+        "text": "Not covered by the grant. Some host institutions separately exempt Eiffel holders from tuition — confirm with the university."
+      },
+      "stipend": {
+        "level": "partial",
+        "text": "Monthly allowance: €1,200 (Master's) and €2,000 (PhD), from January 2026."
+      },
+      "accommodation": {
+        "level": "none",
+        "text": "Not paid, but help with finding housing is included."
+      },
+      "insurance": {
+        "level": "full",
+        "text": "Health insurance is included."
+      },
+      "travel": {
+        "level": "full",
+        "text": "International and national transport are included."
+      }
     },
     "duration": "Master's: up to 12 months (entering M2), 24 months (entering M1) or 36 months (engineering degree). PhD: between 12 and 36 months from 1 September of the award year — 36 months only for first-year PhD students registering in France for the first time.",
     "eligibility": {
@@ -132,7 +150,13 @@
       "portal": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
       "deadline": "2027-01-06",
       "deadline_note": "6 January 2027 (included) is when Campus France must receive applications from institutions for the 2027 round (call opened October 2026; results from 12 April 2027). Your target institution's internal deadline is earlier — contact its international office now.",
-      "cycle": "annual"
+      "cycle": "annual",
+      "key_dates": [
+        {
+          "closes": "2027-01-06",
+          "what": "Campus France must receive your institution's application. Your university's own deadline is earlier."
+        }
+      ]
     },
     "important": [
       "You can't apply yourself — a French institution must nominate you, so start with their international office.",
@@ -328,7 +352,14 @@
       "portal": "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships",
       "deadline": "",
       "deadline_note": "The joint application for many English-taught programmes starting in autumn 2027 is open 7–21 January 2027 on Studyinfo.fi (Study in Finland, checked 10 December 2026). Some programmes run separate rounds and scholarship deadlines — check yours.",
-      "cycle": "annual"
+      "cycle": "annual",
+      "key_dates": [
+        {
+          "opens": "2027-01-07",
+          "closes": "2027-01-21",
+          "what": "Joint application for autumn 2027 on Studyinfo.fi. Some universities let you ask for a tuition waiver in the same application."
+        }
+      ]
     },
     "important": [
       "There is NO Finnish government scholarship for bachelor's or master's studies. The official Study in Finland site calls posts and ads for \"fully funded Finland government scholarships\" misleading.",
@@ -356,14 +387,24 @@
         "https://hea.ie/policy/internationalisation/goi-ies/",
         "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-09",
       "status": "verified"
     },
-    "degree_levels": ["Master's", "Postgraduate diploma", "Doctoral (PhD)"],
+    "degree_levels": [
+      "Master's",
+      "Postgraduate diploma",
+      "Doctoral (PhD)"
+    ],
     "fields": "All disciplines (NFQ level 9 or 10).",
     "funding": {
-      "tuition": { "level": "full", "text": "The host institution gives a full tuition-fee waiver for the scholarship year." },
-      "stipend": { "level": "partial", "text": "€10,000 stipend for one year of full-time study." }
+      "tuition": {
+        "level": "full",
+        "text": "The host institution gives a full tuition-fee waiver for the scholarship year."
+      },
+      "stipend": {
+        "level": "partial",
+        "text": "€10,000 stipend for one year of full-time study."
+      }
     },
     "duration": "One year of full-time study at NFQ level 9 or 10.",
     "eligibility": {
@@ -388,7 +429,7 @@
       ],
       "portal": "https://hea.ie/policy/internationalisation/goi-ies/",
       "deadline": "",
-      "deadline_note": "Set annually by the HEA — check hea.ie for the current call's opening and deadline.",
+      "deadline_note": "The 2027 call is not out yet: the HEA says it will be published in due course (checked 9 December 2026). Get a conditional offer from an Irish university first — you need one to apply.",
       "cycle": "annual"
     },
     "important": [
@@ -484,13 +525,27 @@
       "date": "2026-12-07",
       "status": "verified"
     },
-    "degree_levels": ["Master's"],
+    "degree_levels": [
+      "Master's"
+    ],
     "fields": "Only English-taught master's programmes in Governance, Public Health, Entrepreneurship and Innovation, or STEM that are on SI's 2027/28 list of eligible programmes.",
     "funding": {
-      "tuition": { "level": "full", "text": "Full tuition fees, paid by SI directly to the university each semester." },
-      "stipend": { "level": "partial", "text": "Living allowance of SEK 12,000 per month for the study period." },
-      "travel": { "level": "partial", "text": "A one-time travel grant of SEK 15,000 (SEK 10,000 for scholars from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine)." },
-      "insurance": { "level": "none", "text": "Not included — SI says to check what insurance your Swedish university provides for international students." }
+      "tuition": {
+        "level": "full",
+        "text": "Full tuition fees, paid by SI directly to the university each semester."
+      },
+      "stipend": {
+        "level": "partial",
+        "text": "Living allowance of SEK 12,000 per month for the study period."
+      },
+      "travel": {
+        "level": "partial",
+        "text": "A one-time travel grant of SEK 15,000 (SEK 10,000 for scholars from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine)."
+      },
+      "insurance": {
+        "level": "none",
+        "text": "Not included — SI says to check what insurance your Swedish university provides for international students."
+      }
     },
     "duration": "The full length of the eligible master's programme.",
     "eligibility": {
@@ -518,7 +573,18 @@
       "portal": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
       "deadline": "2027-01-15",
       "deadline_note": "Step 1 closes 15 January 2027 (University Admissions, master's starting autumn 2027). The SI scholarship portal is open 8–24 February 2027 — only for people who applied to an eligible programme by 15 January.",
-      "cycle": "annual"
+      "cycle": "annual",
+      "key_dates": [
+        {
+          "closes": "2027-01-15",
+          "what": "Step 1: apply to an eligible master's on universityadmissions.se."
+        },
+        {
+          "opens": "2027-02-08",
+          "closes": "2027-02-24",
+          "what": "Step 2: the Swedish Institute scholarship form."
+        }
+      ]
     },
     "important": [
       "Only citizens of 34 specific countries can apply — check the official list first.",
@@ -654,7 +720,25 @@
       "portal": "https://www.vliruos.be/get-funded/study-scholarships",
       "deadline": "",
       "deadline_note": "The 2027–28 call is open and each programme has its own deadline (checked 10 December 2026). Applied Computer Science: 15 January 2027. Hotel Management: 31 January. Food Technology, Marine and Lacustrine Science, Road Safety, Sustainable Land Management: 1 February. Aquaculture, Nutrition and Food Systems: 28 February. Tropical Biodiversity closed on 30 November 2026. The three University of Antwerp master's had no date on vliruos.be yet.",
-      "cycle": "annual"
+      "cycle": "annual",
+      "key_dates": [
+        {
+          "closes": "2027-01-15",
+          "what": "Applied Computer Science (bachelor's)."
+        },
+        {
+          "closes": "2027-01-31",
+          "what": "Hotel Management (bachelor's)."
+        },
+        {
+          "closes": "2027-02-01",
+          "what": "Master's in Food Technology, Marine and Lacustrine Science, Road Safety, or Sustainable Land Management."
+        },
+        {
+          "closes": "2027-02-28",
+          "what": "Master's in Aquaculture, or Nutrition and Food Systems."
+        }
+      ]
     },
     "important": [
       "Only nationals of 25 countries can apply, and you must live in one of them — older lists online (and India, Bangladesh, Ghana…) are out of date.",
@@ -1368,14 +1452,33 @@
       "date": "2026-12-07",
       "status": "verified"
     },
-    "degree_levels": ["Bachelor's", "Master's", "Doctoral (PhD)"],
+    "degree_levels": [
+      "Bachelor's",
+      "Master's",
+      "Doctoral (PhD)"
+    ],
     "fields": "A wide range of fields at Turkish universities. You list programme/university preferences and Türkiye Bursları places you — you don't choose freely.",
     "funding": {
-      "tuition": { "level": "full", "text": "Full tuition — Türkiye Bursları places you at a Turkish university and covers the fees." },
-      "accommodation": { "level": "full", "text": "Accommodation is provided (state dormitory) or arranged." },
-      "stipend": { "level": "partial", "text": "A monthly stipend of 6,500 TL (bachelor's), 9,500 TL (master's) or 13,000 TL (PhD). Merit Scholarship holders get twice the regular amount." },
-      "insurance": { "level": "full", "text": "Health insurance is included." },
-      "travel": { "level": "full", "text": "A one-time round-trip flight (to Türkiye at the start, home at the end) is provided." }
+      "tuition": {
+        "level": "full",
+        "text": "Full tuition — Türkiye Bursları places you at a Turkish university and covers the fees."
+      },
+      "accommodation": {
+        "level": "full",
+        "text": "Accommodation is provided (state dormitory) or arranged."
+      },
+      "stipend": {
+        "level": "partial",
+        "text": "A monthly stipend of 6,500 TL (bachelor's), 9,500 TL (master's) or 13,000 TL (PhD). Merit Scholarship holders get twice the regular amount."
+      },
+      "insurance": {
+        "level": "full",
+        "text": "Health insurance is included."
+      },
+      "travel": {
+        "level": "full",
+        "text": "A one-time round-trip flight (to Türkiye at the start, home at the end) is provided."
+      }
     },
     "duration": "The full degree, plus a one-year Turkish language course (required if you don't already hold a C1 Turkish certificate — even for English-taught programmes).",
     "eligibility": {
@@ -1405,7 +1508,15 @@
       "portal": "https://www.turkiyeburslari.gov.tr",
       "deadline": "",
       "deadline_note": "The official site gives the application period as 10 January – 20 February every year (evaluation March–April, interviews April–June, results early August). The 2027 call had not been announced yet when we checked on 7 December 2026 — confirm on turkiyeburslari.gov.tr.",
-      "cycle": "annual"
+      "cycle": "annual",
+      "key_dates": [
+        {
+          "opens": "2027-01-10",
+          "closes": "2027-02-20",
+          "basis": "usual",
+          "what": "Yearly application period. The 2027 call had not been announced when we checked."
+        }
+      ]
     },
     "important": [
       "You don't choose your university freely — you list preferences and Türkiye Bursları places you.",
@@ -1416,9 +1527,21 @@
     ],
     "competition": "Highly competitive — one of the most popular fully-funded scholarships worldwide. No official acceptance rate is published.",
     "university_ids": [
-      "tr-metu", "tr-bogazici", "tr-istanbul", "tr-itu", "tr-hacettepe",
-      "tr-ankara", "tr-ege", "tr-gazi", "tr-marmara", "tr-yildiz", "tr-deu",
-      "tr-gtu", "tr-ktu", "tr-erciyes", "tr-selcuk"
+      "tr-metu",
+      "tr-bogazici",
+      "tr-istanbul",
+      "tr-itu",
+      "tr-hacettepe",
+      "tr-ankara",
+      "tr-ege",
+      "tr-gazi",
+      "tr-marmara",
+      "tr-yildiz",
+      "tr-deu",
+      "tr-gtu",
+      "tr-ktu",
+      "tr-erciyes",
+      "tr-selcuk"
     ],
     "universities_note": "These are major Turkish universities. Türkiye Bursları places awardees among many participating universities across Türkiye — you list preferences rather than applying to one."
   },

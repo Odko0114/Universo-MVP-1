@@ -3144,6 +3144,7 @@ const seoPages = createSeoPages({
   universities: UNIVERSITIES,
   scholarships: curatedScholarships.allCurated(),
   guides: require("./data/country-guides.json"),
+  nationalities: require("./data/nationality-scholarships.json"),
 });
 const SHELL = readPage("index.html").replace(
   "<!--SITE_FOOTER-->",
@@ -3373,6 +3374,16 @@ app.get("/study-in/:slug", (req, res) =>
 );
 app.get("/study/:slug", (req, res) =>
   sendSeoPage(req, res, seoPages.field(lc(req.params.slug), appOrigin(req))),
+);
+app.get("/scholarship-deadlines", (req, res) =>
+  sendSeoPage(req, res, seoPages.deadlines(appOrigin(req))),
+);
+app.get("/scholarships-for/:slug", (req, res) =>
+  sendSeoPage(
+    req,
+    res,
+    seoPages.nationality(lc(req.params.slug), appOrigin(req)),
+  ),
 );
 app.get("/universities-in/:slug", (req, res) =>
   sendSeoPage(req, res, seoPages.city(lc(req.params.slug), appOrigin(req))),
