@@ -1,3 +1,5 @@
+> **RETIRED for posting (2026-12-10).** The approved format is now README-DOC.md ("genre hook → match cut → Universo", src/Doc.tsx). Keep this file as a code reference only.
+
 # Universo reel template v3 (APPROVED by Odko, 4 Dec 2026). Use exactly this.
 
 Example: "IS IT REAL? — Stipendium Hungaricum" (26 s, 1080×1920, no voiceover).

@@ -45,3 +45,6 @@ universo-demo*.html
 universo-site*/
 .claude/
 data/opportunity_overrides.json
+marketing/reel/.footage/
+marketing/reel/public/doc/*.mp4
+marketing/reel/out/
