@@ -51,3 +51,7 @@ Clips are not committed — re-download with the README command by ID.
 29237204 tram in snow, Tampere (hook) · 38948119 Uspenski Cathedral, Helsinki (verdict, blurred) · 36810171 Helsinki waterfront
 36232872 Helsinki tram · 36713916 ferry in ice, Helsinki · 37149041 Finnish National Theatre (CTA)
 8060931 graduates · 7969484 campus · 9057678 calendar (blurred)
+
+2026-12-10 Pisa €580 reel (facts checked on unipi.it 10 Dec 2026):
+28831669 Leaning Tower of Pisa (hook) · 28831665 Pisa Cathedral (verdict, blurred) · 11969593 Leaning Tower (CTA) · 38019489 Florence rooftops
+31402662 euro notes · 8060931 graduates · 7969484 / 7969427 campus · 9057678 calendar (blurred)
