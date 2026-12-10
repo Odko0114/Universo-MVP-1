@@ -17,6 +17,8 @@ const NAVY2 = '#06142a';
 const GOLD = '#e9b949';
 const TEAL = '#36c2a8';
 const CORAL = '#f08a7a';
+// The stamp is green for REAL / HALF TRUE, coral for FAKE (a green FAKE reads like approval).
+const STAMP = (SPEC.verdict as string) === 'FAKE' ? CORAL : TEAL;
 const INK = '#f4f1ea';
 const SOFT = 'rgba(244,241,234,0.68)';
 export const SERIF = 'Newsreader, Georgia, serif';
@@ -192,15 +194,15 @@ const Slam: React.FC<{ at: number; word: string; sub: string; cy: number; size?:
   return (
     <>
       {f >= IMP && f < IMP + 16 && (
-        <div style={{ position: 'absolute', left: 540 - ringD / 2, top: cy - ringD / 2, width: ringD, height: ringD, borderRadius: '50%', opacity: ringOp, border: `${mix(10, 2, ringT)}px solid rgba(255,250,235,0.95)`, boxShadow: `0 0 60px 10px ${a(TEAL, 0.35)}` }} />
+        <div style={{ position: 'absolute', left: 540 - ringD / 2, top: cy - ringD / 2, width: ringD, height: ringD, borderRadius: '50%', opacity: ringOp, border: `${mix(10, 2, ringT)}px solid rgba(255,250,235,0.95)`, boxShadow: `0 0 60px 10px ${a(STAMP, 0.35)}` }} />
       )}
       {f >= IMP && f < IMP + 10 && SPARKS.map((s, i) => {
         const r = 140 + s.dist * spT; const len = s.len * (1 - spL) + 6;
-        return <div key={i} style={{ position: 'absolute', left: 540 + Math.cos(s.ang) * r - len / 2, top: cy + Math.sin(s.ang) * r - 2, width: len, height: 5, borderRadius: 3, background: 'linear-gradient(90deg, rgba(255,255,255,0), #fffaf0)', transform: `rotate(${(s.ang * 180) / Math.PI}deg)`, opacity: 1 - spL, boxShadow: `0 0 10px ${a(TEAL, 0.8)}` }} />;
+        return <div key={i} style={{ position: 'absolute', left: 540 + Math.cos(s.ang) * r - len / 2, top: cy + Math.sin(s.ang) * r - 2, width: len, height: 5, borderRadius: 3, background: 'linear-gradient(90deg, rgba(255,255,255,0), #fffaf0)', transform: `rotate(${(s.ang * 180) / Math.PI}deg)`, opacity: 1 - spL, boxShadow: `0 0 10px ${a(STAMP, 0.8)}` }} />;
       })}
       <div style={{ position: 'absolute', left: 0, right: 0, top: cy - 170, display: 'flex', justifyContent: 'center' }}>
-        <div style={{ transform: `rotate(${rot}deg) scale(${scale})`, filter: blur > 0.4 ? `blur(${blur}px)` : undefined, opacity: ramp(f, at, 5, EASE.out), padding: '22px 64px 30px', borderRadius: 36, border: `12px solid ${TEAL}`, background: 'rgba(8,24,44,0.92)', boxShadow: '0 40px 90px -20px rgba(0,0,0,0.8)', textAlign: 'center' }}>
-          <div style={{ font: `900 ${size}px ${SANS}`, letterSpacing: '-0.03em', color: TEAL, lineHeight: 1, whiteSpace: 'nowrap' }}>{word}</div>
+        <div style={{ transform: `rotate(${rot}deg) scale(${scale})`, filter: blur > 0.4 ? `blur(${blur}px)` : undefined, opacity: ramp(f, at, 5, EASE.out), padding: '22px 64px 30px', borderRadius: 36, border: `12px solid ${STAMP}`, background: 'rgba(8,24,44,0.92)', boxShadow: '0 40px 90px -20px rgba(0,0,0,0.8)', textAlign: 'center' }}>
+          <div style={{ font: `900 ${size}px ${SANS}`, letterSpacing: '-0.03em', color: STAMP, lineHeight: 1, whiteSpace: 'nowrap' }}>{word}</div>
           <div style={{ overflow: 'hidden', height: 64 }}>
             <div style={{ font: `600 italic 54px ${SERIF}`, color: INK, whiteSpace: 'nowrap', transform: `translateY(${mix(70, 0, subP)}px)` }}>{sub}</div>
           </div>

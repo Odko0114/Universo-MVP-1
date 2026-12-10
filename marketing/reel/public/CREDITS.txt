@@ -46,3 +46,8 @@ Clips are not committed — re-download with the README command by ID.
 2026-12-09 Eiffel reel (facts checked on campusfrance.org 9 Dec 2026):
 29509593 Paris aerial · 35640368 Arc de Triomphe · 32382194 Paris street · 31402662 euro notes
 8060931 graduates · 7969484 / 7969427 campus · 9057678 calendar (blurred)
+
+2026-12-10 Finland "fully funded" reel (facts checked on studyinfinland.fi 10 Dec 2026):
+29237204 tram in snow, Tampere (hook) · 38948119 Uspenski Cathedral, Helsinki (verdict, blurred) · 36810171 Helsinki waterfront
+36232872 Helsinki tram · 36713916 ferry in ice, Helsinki · 37149041 Finnish National Theatre (CTA)
+8060931 graduates · 7969484 campus · 9057678 calendar (blurred)
