@@ -66,3 +66,13 @@ Footage mp4s are not committed (gitignored) — re-cut them with tools/cut_foota
   When the account reaches 1,000 followers use Trial Reels to test hooks on non-followers first.
 - TikTok: keyword-rich caption (study in Europe, scholarships, cheap universities), ≤5 hashtags, post native.
 - YouTube Shorts: title = the joke + keyword ("Nature documentary: the international student | study in Europe").
+
+## Episodes 2–4 (10 Dec 2026) — src/Genre.tsx
+`src/Genre.tsx` is the reusable version: one `Episode` spec per reel (shots, subtitle style, transition, lines,
+site copy, payoff). Subtitle styles so far: `recipe` (cooking-show card), `tv` (LIVE weather lower third),
+`board` (airport split-flap). Add a style when a new genre needs one. Episodes: COOKING (Kitchen Abroad,
+whisk spin → phone), WEATHER (Student Weather, lightning flash → phone), AIRPORT (Flight UNI 2027 delayed,
+zoom into the plane window → phone). Music: `python3 tools/music_genre.py <cooking|weather|airport> <total>
+<cut> <payoff> <end> out.wav` (frames). Footage (Pexels): cooking 12691857 7601423 38008313 8051335 40801691
+6811656 8179546 · weather 40768102 31410686 12742709 39831591 30098016 · airport 30641139 35839565 13879888
+34467289. Cut with -ss/-t as in the episode specs (public/g/*.mp4, gitignored).

@@ -48,3 +48,4 @@ data/opportunity_overrides.json
 marketing/reel/.footage/
 marketing/reel/public/doc/*.mp4
 marketing/reel/out/
+marketing/reel/public/g/*.mp4
