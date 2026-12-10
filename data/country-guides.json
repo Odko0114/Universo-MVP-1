@@ -58,9 +58,7 @@
       {
         "q": "How much money do I need in a blocked account for Germany?",
         "a": "German missions currently ask students for €992 per month, which is €11,904 for one year. The amount is set by the German government and can change, so check the website of the German embassy in your country before you transfer money.",
-        "sources": [
-          "https://nigeria.diplo.de/ng-en/2776104-2776104"
-        ]
+        "sources": ["https://nigeria.diplo.de/ng-en/2776104-2776104"]
       },
       {
         "q": "What is the semester fee in Germany?",
@@ -134,22 +132,189 @@
       {
         "q": "How much is tuition in France for non-EU students?",
         "a": "At public universities in 2026/27, most students from outside the EU/EEA/Switzerland pay €2,902 a year for a bachelor's (licence) and €3,950 a year for a master's. PhD students pay €398. Some non-EU students pay the normal rates (€178 / €255) — for example long-term residents, refugees, and some students exempted by their university (at most 30% from 2026/27).",
-        "sources": [
-          "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"
-        ]
+        "sources": ["https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"]
       },
       {
         "q": "Who pays only €178 a year in France?",
         "a": "French students, students from the EU, EEA and Switzerland, holders of a resident card, students whose tax household has been in France for over two years, refugees and beneficiaries of subsidiary protection, and doctoral students (who pay the €398 doctorate rate). Most other international students pay the higher differentiated fees.",
-        "sources": [
-          "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"
-        ]
+        "sources": ["https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"]
       },
       {
         "q": "How much money do I need for a French student visa?",
         "a": "The French government asks students to justify resources of at least €891.8 per month for a long-stay student visa or residence permit. The rule does not apply if you passed the entrance exam of a higher-education institution that has an agreement with the State. Confirm with Campus France in your country.",
         "sources": [
           "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+        ]
+      }
+    ]
+  },
+  "Italy": {
+    "checked": "2026-12-10",
+    "title": "Is it free to study in Italy? Fees for international students",
+    "description": "Almost, if your family income is low: public universities charge by income, and Pisa charges students from India, Pakistan or Nigeria €580 a year. Checked Dec 2026.",
+    "question": "Is it free to study in Italy for international students?",
+    "verdict": "Half true",
+    "answer": "Not automatically, but it can come very close. Public universities in Italy set tuition by your family's income. If it is low enough (an ISEE of €22,000 or less), you pay no tuition, and partial reductions go up to €30,000. Some universities skip the income paperwork: the University of Pisa charges students whose family income is abroad a flat fee by country — €290, €580 or €1,160 a year for low- and middle-income countries in 2026/27. On top of that come the regional tax and stamp duty (€156 at Pisa), and for a student visa you must show €10,179.85 for the year.",
+    "facts": [
+      {
+        "label": "Low family income (ISEE up to €22,000)",
+        "value": "No tuition",
+        "note": "The national 'no-tax area' at state universities. Partial reductions apply up to an ISEE of €30,000. You also need to meet your university's merit rules. In 2024/25, 38.1% of students at state universities paid no tuition at all.",
+        "source": "https://ustat.mur.gov.it/media/1353/focus-la-contribuzione-studentesca-negli-atenei-e-negli-istituti-afam-nellanno-accademico-2024-2025.pdf",
+        "source_name": "Italian Ministry of Universities (MUR statistics)"
+      },
+      {
+        "label": "University of Pisa: India, Pakistan, Bangladesh, Nigeria, Egypt, Morocco, Vietnam, Nepal, Ghana, Kenya…",
+        "value": "€580 a year",
+        "note": "Flat fee for lower-middle-income countries, applied automatically when your income and assets are outside Italy (2026/27). Plus €140 regional tax and €16 stamp duty.",
+        "source": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/reduction-of-tuition-fees/",
+        "source_name": "University of Pisa",
+        "source2": "https://www.unipi.it/wp-content/uploads/Tabella_estero.pdf",
+        "source2_name": "Pisa's country list"
+      },
+      {
+        "label": "University of Pisa: other countries",
+        "value": "€290, €1,160 or €2,900 a year",
+        "note": "€290 for low-income countries (for example Ethiopia, Afghanistan, Sudan, Uganda, Rwanda); €1,160 for upper-middle-income ones (for example Iran, Türkiye, Algeria, Indonesia, Mongolia, China); €2,900 for high-income countries (2026/27).",
+        "source": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/reduction-of-tuition-fees/",
+        "source_name": "University of Pisa",
+        "source2": "https://www.unipi.it/wp-content/uploads/Tabella_estero.pdf",
+        "source2_name": "Pisa's country list"
+      },
+      {
+        "label": "Regional tax and stamp duty (everyone)",
+        "value": "€156 at Pisa",
+        "note": "€140 regional right-to-study tax + €16 stamp duty in 2026/27.",
+        "source": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/reduction-of-tuition-fees/",
+        "source_name": "University of Pisa"
+      },
+      {
+        "label": "Grant on top of free tuition",
+        "value": "Up to €7,171 a year",
+        "note": "Regional right-to-study (DSU) grants: the 2026/27 national minimum full amount is €7,171.11 for students living away from home, with an ISEE limit of €28,339.88. Open to international students, but based on income.",
+        "source": "https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Direttoriale%20n.%20175%20del%2010-02-2026.pdf",
+        "source_name": "Ministry decree 175/2026 (amounts)",
+        "source2": "https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Direttoriale%20n.%20176%20del%2010-02-2026.pdf",
+        "source2_name": "decree 176/2026 (income limits)"
+      },
+      {
+        "label": "Money for the student visa",
+        "value": "€10,179.85 for one year",
+        "note": "The minimum proof of financial means for 2026/27 programmes. Many pages online still show a lower, older amount. Confirm with the Italian embassy in your country.",
+        "source": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/",
+        "source_name": "Embassy of Italy in Helsinki",
+        "source2": "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf",
+        "source2_name": "Ministry circular 2026/27"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which university in Italy has the lowest fees for international students?",
+        "a": "We can't rank all of them, because most charge by family income. One of the clearest is the University of Pisa: if your income and assets are outside Italy, it automatically charges a flat fee by country. In 2026/27 that is €290 a year for low-income countries, €580 for lower-middle-income countries such as India, Pakistan, Bangladesh, Nigeria and Egypt, and €1,160 for upper-middle-income countries such as Iran and Türkiye — plus €156 in regional tax and stamp duty. Fees for 2027/28 are not published yet.",
+        "sources": [
+          "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/reduction-of-tuition-fees/",
+          "https://www.unipi.it/wp-content/uploads/Tabella_estero.pdf"
+        ]
+      },
+      {
+        "q": "What is the deadline to apply for a master's in Pisa for 2027/28?",
+        "a": "For students from outside the EU, several English-taught master's close on 1 February 2027, including Computer Science, Data Science and Business Informatics, Artificial Intelligence and Data Engineering, Computer Engineering and Cybersecurity. Economics closes on 30 April 2027. Dates can change and differ by programme, so check the list on Pisa's application portal.",
+        "sources": ["https://applymscenglish.unipi.it/en/studenti/cdlattivi/1"]
+      },
+      {
+        "q": "How much money do I need for an Italian student visa?",
+        "a": "At least €10,179.85 for the year for 2026/27 programmes, plus a return ticket or the money for one. The amount is updated over time, so confirm it with the Italian embassy in your country.",
+        "sources": [
+          "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/",
+          "https://portale.units.it/sites/default/files/2026-05/Circolare%202026-2027%20studenti_internazionali_EN_0.pdf"
+        ]
+      },
+      {
+        "q": "Can international students get a scholarship in Italy?",
+        "a": "Yes. Regional right-to-study (DSU) grants are open to international students and depend on family income: the 2026/27 national minimum for a full grant is €7,171.11 a year if you live away from home. Each region runs its own call, usually in summer, and your family's documents usually have to be translated and legalised.",
+        "sources": [
+          "https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Direttoriale%20n.%20175%20del%2010-02-2026.pdf",
+          "https://www.er-go.it/international-students/application/how-to-apply"
+        ]
+      }
+    ]
+  },
+  "Finland": {
+    "checked": "2026-12-10",
+    "title": "Is it free to study in Finland? Tuition and real scholarships",
+    "description": "Not for most non-EU students: English-taught degrees cost €9,000–20,000 a year, and there is no Finnish government scholarship. What is free, and who. Checked Dec 2026.",
+    "question": "Is it free to study in Finland for international students?",
+    "verdict": "Not for most",
+    "answer": "For EU/EEA and Swiss students, yes. For most students from outside the EU, no: English-taught bachelor's and master's programmes typically cost €9,000–20,000 a year, and applying costs €100. Two things are free whatever your passport: PhD programmes, and degrees taught in Finnish or Swedish. There is no Finnish government scholarship — the official Study in Finland site calls 'fully funded Finland government scholarship' ads misleading. What does exist is tuition waivers from individual universities, which cover tuition but never your living costs.",
+    "facts": [
+      {
+        "label": "Non-EU students, English-taught bachelor's or master's",
+        "value": "€9,000–20,000 a year",
+        "note": "The typical range; some programmes charge more or less. Some non-EU students are exempt, for example because of their residence status.",
+        "source": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+        "source_name": "Study in Finland (official)"
+      },
+      {
+        "label": "EU/EEA and Swiss students",
+        "value": "No tuition",
+        "note": "Tuition applies to students from outside the EU/EEA and Switzerland.",
+        "source": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+        "source_name": "Study in Finland (official)"
+      },
+      {
+        "label": "PhD, or a degree taught in Finnish or Swedish",
+        "value": "No tuition for anyone",
+        "note": "Doctoral programmes are tuition-free regardless of nationality, but you pay your own living costs.",
+        "source": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+        "source_name": "Study in Finland (official)",
+        "source2": "https://www.studyinfinland.fi/funding-your-studies/doctoral-funding",
+        "source2_name": "Doctoral funding page"
+      },
+      {
+        "label": "Finnish government scholarship",
+        "value": "Does not exist",
+        "note": "For bachelor's and master's studies. Some universities give tuition waivers instead; they are competitive. The EDUFI Fellowship for doctoral researchers ended in October 2025.",
+        "source": "https://www.studyinfinland.fi/news-events/scholarship-facts",
+        "source_name": "Study in Finland (official)",
+        "source2": "https://www.studyinfinland.fi/funding-your-studies/doctoral-funding",
+        "source2_name": "Doctoral funding page"
+      },
+      {
+        "label": "Application fee",
+        "value": "€100",
+        "note": "For applicants from outside the EU/EEA and Switzerland.",
+        "source": "https://www.studyinfinland.fi/news-events/January-2027-joint-application",
+        "source_name": "Study in Finland (official)"
+      },
+      {
+        "label": "Living costs",
+        "value": "About €900–1,200 a month",
+        "note": "Study in Finland's recommendation. The minimum you must show for a residence permit is €800 a month (€9,600 a year).",
+        "source": "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+        "source_name": "Study in Finland (official)"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the fully funded Finland government scholarship real?",
+        "a": "No. Study in Finland, the official information service, says there are no governmental scholarships for bachelor's or master's studies in Finland, and that posts and ads promising a fully funded one are misleading. Individual universities do offer tuition-fee waivers to students admitted to their fee-charging programmes.",
+        "sources": [
+          "https://www.studyinfinland.fi/news-events/scholarship-facts",
+          "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships"
+        ]
+      },
+      {
+        "q": "When can I apply to universities in Finland for autumn 2027?",
+        "a": "The main joint application for English-taught bachelor's and master's programmes is open 7–21 January 2027 on Studyinfo.fi. You can apply to up to six programmes with one application. Some programmes have their own separate dates.",
+        "sources": [
+          "https://www.studyinfinland.fi/news-events/January-2027-joint-application"
+        ]
+      },
+      {
+        "q": "How much money do I need to study in Finland?",
+        "a": "To get a student residence permit you must show at least €800 a month, which is €9,600 a year, on top of tuition. Study in Finland recommends planning for about €900–1,200 a month.",
+        "sources": [
+          "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living"
         ]
       }
     ]

@@ -240,9 +240,15 @@ test("country guide: Germany answers 'is it free' first, every fact sourced, FAQ
   assert.match(fr.text, /id="is-it-free"/);
   assert.match(fr.text, /€2,902/);
   assert.match(fr.text, /"FAQPage"/);
-  // A country without a guide keeps its generic page and gets no FAQ markup.
   const it = await get("/study-in/italy");
-  assert.equal(it.status, 200);
-  assert.ok(!/id="is-it-free"/.test(it.text));
-  assert.ok(!/"FAQPage"/.test(it.text));
+  assert.match(it.text, /id="is-it-free"/);
+  assert.match(it.text, /€580/);
+  const fi = await get("/study-in/finland");
+  assert.match(fi.text, /id="is-it-free"/);
+  assert.match(fi.text, /no Finnish government scholarship/);
+  // A country without a guide keeps its generic page and gets no FAQ markup.
+  const es = await get("/study-in/spain");
+  assert.equal(es.status, 200);
+  assert.ok(!/id="is-it-free"/.test(es.text));
+  assert.ok(!/"FAQPage"/.test(es.text));
 });

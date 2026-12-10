@@ -274,24 +274,35 @@
     "id": "finland-scholarship",
     "key": "finland-scholarship",
     "name": "University scholarships in Finland (tuition-fee waivers)",
-    "provider": "Individual Finnish universities (there is no single national scheme)",
+    "provider": "Individual Finnish universities (there is no government scheme)",
     "country": "Finland",
     "type": "government",
     "scope": "curated",
-    "tagline": "Finland has no single national scholarship — instead, individual universities offer tuition-fee waivers to non-EU/EEA students.",
+    "tagline": "There is no Finnish government scholarship for bachelor's or master's study. Individual universities offer tuition-fee waivers to non-EU/EEA students instead.",
     "verification": {
       "sources": [
         "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships",
-        "https://www.studyinfinland.fi/news-events/joint-application-autumn-2026"
+        "https://www.studyinfinland.fi/news-events/scholarship-facts",
+        "https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living",
+        "https://www.studyinfinland.fi/news-events/January-2027-joint-application"
       ],
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "verified"
     },
-    "degree_levels": ["Bachelor's", "Master's"],
+    "degree_levels": [
+      "Bachelor's",
+      "Master's"
+    ],
     "fields": "Varies by university and programme.",
     "funding": {
-      "tuition": { "level": "partial", "text": "Individual universities offer tuition-fee waivers (often full or partial) to non-EU/EEA fee-paying students. Competitive, and set per programme." },
-      "stipend": { "level": "none", "text": "Usually not covered — most of these scholarships cover tuition only, not living costs." }
+      "tuition": {
+        "level": "partial",
+        "text": "Individual universities offer tuition-fee waivers, full or partial, to fee-paying students from outside the EU/EEA and Switzerland. Competitive. Without one, tuition is typically €9,000–20,000 a year."
+      },
+      "stipend": {
+        "level": "none",
+        "text": "Living costs are not covered. Study in Finland recommends planning for about €900–1,200 a month; the residence-permit minimum is €800 a month."
+      }
     },
     "duration": "Varies by university and scholarship.",
     "eligibility": {
@@ -309,23 +320,24 @@
     "application": {
       "route": "Apply through the university (Studyinfo.fi) when you apply for admission — there is no separate national scholarship application.",
       "steps": [
-        "Find a fee-charging Finnish bachelor's/master's programme on Studyinfo.fi.",
-        "Check whether it offers a scholarship or tuition-fee waiver for non-EU/EEA students.",
-        "Apply for admission (and the scholarship, where offered together).",
-        "The university selects scholarship recipients."
+        "Find a fee-charging English-taught bachelor's or master's programme on Studyinfo.fi.",
+        "Check on the programme's page whether it offers a scholarship or tuition-fee waiver, and how to ask for it.",
+        "Apply for admission (up to six programmes in the January joint application) and pay the €100 application fee if you are from outside the EU/EEA or Switzerland.",
+        "The university decides who gets a scholarship. Some are only awarded after you have started studying."
       ],
       "portal": "https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships",
       "deadline": "",
-      "deadline_note": "For bachelor's and master's programmes starting in August/September 2027, the joint application on Studyinfo.fi runs 7–21 January 2027 (Study in Finland, checked 9 December 2026). Some universities run separate rounds and scholarship deadlines — check your programme.",
+      "deadline_note": "The joint application for many English-taught programmes starting in autumn 2027 is open 7–21 January 2027 on Studyinfo.fi (Study in Finland, checked 10 December 2026). Some programmes run separate rounds and scholarship deadlines — check yours.",
       "cycle": "annual"
     },
     "important": [
-      "There is NO single Finnish government scholarship for bachelor's/master's — funding comes from individual universities.",
-      "These scholarships usually cover tuition only, not living costs.",
-      "Only non-EU/EEA fee-paying students need them (EU/EEA study for free).",
-      "Competitive and programme-specific — always check each programme."
+      "There is NO Finnish government scholarship for bachelor's or master's studies. The official Study in Finland site calls posts and ads for \"fully funded Finland government scholarships\" misleading.",
+      "University scholarships usually cover tuition only, never living costs.",
+      "Programmes taught in Finnish or Swedish, and all doctoral programmes, charge no tuition whatever your nationality.",
+      "The EDUFI Fellowship for doctoral researchers ended in October 2025 — pages that still list it are out of date.",
+      "Non-EU/EEA applicants pay a €100 application fee."
     ],
-    "competition": "Competitive; awarded by each university. No central acceptance rate is published.",
+    "competition": "Very competitive; awarded by each university. No central acceptance rate is published.",
     "country_pathway": "Finland",
     "university_ids": [],
     "universities_note": "Offered by individual Finnish universities — explore them and check each programme's scholarship option on Studyinfo.fi."
@@ -585,54 +597,70 @@
     "country": "Belgium",
     "type": "government",
     "scope": "curated",
-    "tagline": "Full funding for specific English-taught master's programmes in Flanders — but only for applicants from ~37 partner countries.",
+    "tagline": "Full funding for twelve English-taught programmes in Flanders, Belgium — only for applicants from 25 partner countries. The 2027–28 call is open.",
     "verification": {
       "sources": [
         "https://www.vliruos.be/get-funded/study-scholarships",
-        "https://www.vliruos.be/country-list-scholarships"
+        "https://www.vliruos.be/icp-connect-scholarship-country-list"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-10",
       "status": "verified"
     },
-    "degree_levels": ["Master's"],
-    "fields": "A fixed set of about 15 English-taught master's programmes (ICP) at Flemish universities — see the official list.",
+    "degree_levels": [
+      "Bachelor's (two programmes)",
+      "Master's"
+    ],
+    "fields": "2027–28 list: Hotel Management and Applied Computer Science (professional bachelor's); Aquaculture, Food Technology, Marine and Lacustrine Science, Transportation Sciences – Road Safety, Nutrition and Food Systems, Sustainable Land Management, Tropical Biodiversity (2-year master's); Development Evaluation and Management, Globalisation and Development, Governance and Development (1-year master's).",
     "funding": {
-      "tuition": { "level": "full", "text": "Tuition fees are covered." },
-      "stipend": { "level": "full", "text": "Living expenses (board and lodging) are covered for the full programme." },
-      "travel": { "level": "full", "text": "Travel is covered." },
-      "insurance": { "level": "full", "text": "Insurance is covered." }
+      "tuition": {
+        "level": "full",
+        "text": "Tuition fees are covered."
+      },
+      "stipend": {
+        "level": "full",
+        "text": "Living expenses (board and lodging) are covered for the full programme."
+      },
+      "travel": {
+        "level": "full",
+        "text": "Travel is covered."
+      },
+      "insurance": {
+        "level": "full",
+        "text": "Insurance is covered."
+      }
     },
-    "duration": "The full length of the master's programme (12 / 24 / 36 months).",
+    "duration": "The full length of the programme (12, 24 or 36 months).",
     "eligibility": {
-      "countries_note": "RESTRICTED to nationals of ~37 partner countries in Africa, Asia and Latin America (29 core + 8 recently added such as Bangladesh, Brazil, Colombia, Ghana, India, Sri Lanka, Suriname, Zambia). You must also reside in an eligible country when applying. NOT open to all international students — check the official country list.",
-      "academic": "Meet the admission requirements of one of the eligible ICP master's programmes.",
-      "age": "Up to 35 (initial master) or 45 (advanced master) on 1 January of the intake year.",
-      "language": "English — the ICP programmes are English-taught.",
-      "notes": "Preference for applicants working in, or heading toward, higher education, government or civil society."
+      "countries_note": "RESTRICTED to nationals of 25 countries, who must also live in one of them when they apply: Benin, Burkina Faso, Burundi, Cameroon, DR Congo, Ethiopia, Guinea, Kenya, Madagascar, Mozambique, Niger, Senegal, South Africa, Tanzania, Uganda, Zimbabwe, Morocco, Palestine, Bolivia, Cuba, Ecuador, Peru, Indonesia, the Philippines and Vietnam. India, Pakistan, Bangladesh, Nepal, Nigeria, Ghana and Egypt are not on the 2027–28 list.",
+      "academic": "Meet the admission requirements of one of the listed programmes.",
+      "age": "Bachelor's or initial (2-year) master's: not older than 35 on 1 January of the intake year; bachelor's applicants must be at least 19. Advanced (1-year) master's: not older than 45.",
+      "language": "English — all the programmes are English-taught.",
+      "notes": "Apply for only ONE programme a year; applying for more excludes you. You can't apply if you already had a Belgian government study scholarship, or enrolled at a Belgian institution before 1 January of the intake year. Preference for people working in, or heading to, higher education, government or civil society."
     },
     "requirements": [
-      "Nationality and residence in an eligible country",
-      "Application to an eligible ICP master's programme",
+      "Nationality of, and residence in, one of the 25 countries",
+      "An application to one listed programme, on that university's website",
       "Academic records",
       "Motivation and (often) professional-background documents"
     ],
     "application": {
-      "route": "Apply to a participating ICP master's programme; the scholarship is applied for together with programme admission, per VLIR-UOS/programme instructions.",
+      "route": "Apply on the university's own website, for the programme and the scholarship together — tick that you want the VLIR-UOS scholarship.",
       "steps": [
-        "Check you're from an eligible country and pick an eligible ICP master's programme.",
-        "Apply to the programme and for the VLIR-UOS scholarship as instructed.",
-        "Selection by the programme / VLIR-UOS."
+        "Check that your nationality and country of residence are on the list of 25.",
+        "Pick ONE programme from the 2027–28 list on vliruos.be.",
+        "Apply through that university's website before the programme's deadline, and indicate that you also apply for the scholarship.",
+        "VLIR-UOS contacts selected candidates and the waiting list by mid-May."
       ],
       "portal": "https://www.vliruos.be/get-funded/study-scholarships",
       "deadline": "",
-      "deadline_note": "Set per programme/intake (often early in the year). Check the specific ICP programme and vliruos.be.",
+      "deadline_note": "The 2027–28 call is open and each programme has its own deadline (checked 10 December 2026). Applied Computer Science: 15 January 2027. Hotel Management: 31 January. Food Technology, Marine and Lacustrine Science, Road Safety, Sustainable Land Management: 1 February. Aquaculture, Nutrition and Food Systems: 28 February. Tropical Biodiversity closed on 30 November 2026. The three University of Antwerp master's had no date on vliruos.be yet.",
       "cycle": "annual"
     },
     "important": [
-      "Only nationals of ~37 partner countries (Africa/Asia/Latin America) can apply — check the official country list first.",
-      "Only a fixed set of ~15 ICP master's programmes are covered, not any programme.",
-      "Age limits apply (≤35 initial / ≤45 advanced master).",
-      "Preference for those in, or heading to, higher education, government or civil society."
+      "Only nationals of 25 countries can apply, and you must live in one of them — older lists online (and India, Bangladesh, Ghana…) are out of date.",
+      "Apply for one programme only. A second application excludes you.",
+      "Eight programmes funded in earlier years (for example Epidemiology, Statistics and Data Science, Human Settlements) are no longer available for a scholarship in 2027–28.",
+      "Age limits apply (35 for bachelor's and 2-year master's, 45 for 1-year master's)."
     ],
     "competition": "Competitive; a limited number of scholarships per programme. No official acceptance rate is published.",
     "country_pathway": "Belgium",
@@ -714,18 +742,29 @@
     "tagline": "Switzerland's scholarships for early-career RESEARCHERS (research fellowships and PhDs) — not for a taught master's degree.",
     "verification": {
       "sources": [
-        "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
-        "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html"
+        "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-10",
       "status": "verified"
     },
-    "degree_levels": ["Doctoral (PhD)", "Research fellowship (during a doctorate)"],
+    "degree_levels": [
+      "Doctoral (PhD)",
+      "Research fellowship (during a doctorate)"
+    ],
     "fields": "Any discipline — for research at a Swiss university, ETH Zurich / EPFL, or an ETH-Domain research institute.",
     "funding": {
-      "stipend": { "level": "partial", "text": "A monthly contribution of CHF 2,450 (from January 2026)." },
-      "accommodation": { "level": "partial", "text": "A one-off housing allowance (CHF 600)." },
-      "insurance": { "level": "full", "text": "Health and accident insurance is paid by the federal government." }
+      "stipend": {
+        "level": "partial",
+        "text": "A monthly contribution of CHF 2,450 (from January 2026)."
+      },
+      "accommodation": {
+        "level": "partial",
+        "text": "A one-off housing allowance (CHF 600)."
+      },
+      "insurance": {
+        "level": "full",
+        "text": "Health and accident insurance is paid by the federal government."
+      }
     },
     "duration": "Research fellowship: one year (as part of doctoral studies). PhD scholarship: up to 36 months. (Postdoctoral scholarships are discontinued from 2027/28.)",
     "eligibility": {
@@ -750,9 +789,9 @@
         "Submit your application before your country's deadline.",
         "Selection by the Federal Commission for Scholarships."
       ],
-      "portal": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+      "portal": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
       "deadline": "",
-      "deadline_note": "Deadlines are set per country — the call opens and closes on different dates depending on your country. Check the SBFI country page for yours.",
+      "deadline_note": "Applications for 2027–28 opened on 20 August 2026, with a closing date per country — many may already have passed, so check your country on the official page now. The 2028–29 round will be advertised from August 2027 (checked 10 December 2026).",
       "cycle": "annual"
     },
     "important": [
@@ -760,7 +799,8 @@
       "You need a completed Master's and a Swiss host supervisor.",
       "Age limit: you must be born after 31 December 1991.",
       "Deadlines and available scholarship types depend on your country.",
-      "Postdoctoral scholarships are being discontinued from 2027/28."
+      "Postdoctoral scholarships are being discontinued from 2027/28.",
+      "The application is free. The Swiss government warns about fake \"Swiss Government Scholarship\" offers by e-mail and social media that ask for money."
     ],
     "competition": "Highly competitive and selective. No official acceptance rate is published.",
     "country_pathway": "Switzerland",
@@ -993,59 +1033,68 @@
   {
     "id": "nawa-scholarships",
     "key": "nawa-scholarships",
-    "name": "NAWA Scholarships — Poland (Banach & Łukasiewicz)",
+    "name": "Banach NAWA Scholarship (Poland)",
     "provider": "Polish National Agency for Academic Exchange (NAWA)",
     "country": "Poland",
     "type": "government",
     "scope": "curated",
-    "tagline": "Polish government Master's scholarships — tuition-free study plus a stipend — for citizens of specific partner countries.",
+    "tagline": "Polish government master's scholarship — tuition-free study plus PLN 2,500 a month — for citizens of 36 partner countries.",
     "verification": {
       "sources": [
-        "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
-        "https://nawa.gov.pl/en/students/foreign-students/the-ignacy-lukasiewicz-scholarship-programme"
+        "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme"
       ],
-      "date": "2026-09-01",
+      "date": "2026-12-10",
       "status": "verified"
     },
-    "degree_levels": ["Master's"],
-    "fields": "Banach: most fields (studies in Polish or English). Łukasiewicz: engineering & technical, agricultural, and natural sciences (STEM).",
+    "degree_levels": [
+      "Master's"
+    ],
+    "fields": "Full-time second-cycle (master's) studies in Polish or English at public universities supervised by the Polish Ministry of Science and Higher Education.",
     "funding": {
-      "tuition": { "level": "full", "text": "Exemption from tuition fees at public universities." },
-      "stipend": { "level": "partial", "text": "Monthly scholarship of PLN 2,500 (Banach)." },
-      "travel": { "level": "partial", "text": "Travel allowance of PLN 2,500 (Banach)." }
+      "tuition": {
+        "level": "full",
+        "text": "Exemption from tuition fees at public universities."
+      },
+      "stipend": {
+        "level": "partial",
+        "text": "Monthly scholarship of PLN 2,500."
+      },
+      "travel": {
+        "level": "partial",
+        "text": "Travel allowance of PLN 2,500."
+      }
     },
-    "duration": "The 2nd-cycle (Master's) programme, preceded by a funded preparatory course.",
+    "duration": "The second-cycle (master's) programme. Polish-taught track: preceded by a preparatory course funded by NAWA. English-taught track: includes a Polish language and culture course.",
     "eligibility": {
-      "countries_note": "RESTRICTED to citizens of specific partner countries. Banach covers 36 Polish-Aid countries (Eastern Europe, Asia, Africa, Latin America); Łukasiewicz covers ~18 countries (e.g. India, Indonesia, Kenya, Vietnam, Nigeria, Mexico). NOT open to all nationalities — check the official country list.",
-      "academic": "A bachelor's degree, for 2nd-cycle (Master's) studies.",
+      "countries_note": "RESTRICTED to citizens of 36 countries covered by Polish Aid in Eastern Europe, Asia, Africa and Latin America. NOT open to all nationalities — the full list is in each year's call announcement.",
+      "academic": "A bachelor's degree, for second-cycle (master's) studies.",
       "age": "Check the current call.",
-      "language": "Polish or English (a funded Polish preparatory course is included).",
-      "notes": "Apply to NAWA online for the specific programme (Banach or Łukasiewicz)."
+      "language": "Polish or English, depending on the programme.",
+      "notes": "Apply to NAWA online."
     },
     "requirements": [
-      "Citizenship of an eligible partner country",
+      "Citizenship of one of the 36 eligible countries",
       "A bachelor's degree",
-      "Application to NAWA for Banach or Łukasiewicz",
+      "An online application to NAWA",
       "Documents listed in the current call"
     ],
     "application": {
-      "route": "Apply to NAWA online for the specific programme (Banach or Łukasiewicz).",
+      "route": "Apply to NAWA online when the yearly call is open.",
       "steps": [
-        "Check your country is eligible for Banach or Łukasiewicz.",
-        "Apply to NAWA online for that programme.",
+        "Check that your country is in the current call announcement.",
+        "Apply to NAWA online before the call closes.",
         "NAWA selects scholarship holders (limits apply per country).",
-        "A funded Polish preparatory course precedes the Master's."
+        "Selected Polish-track students take a funded preparatory course before the master's."
       ],
-      "portal": "https://nawa.gov.pl/en/students/foreign-students",
+      "portal": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
       "deadline": "2026-05-08",
-      "deadline_note": "The Banach call is open until 8 May 2026 (or until the per-country limit is reached). Łukasiewicz has its own call — check nawa.gov.pl.",
+      "deadline_note": "The 2026 call closed on 8 May 2026. The 2027 call has not been announced yet (checked 10 December 2026).",
       "cycle": "annual"
     },
     "important": [
-      "Only citizens of specific partner countries can apply — check the official list for Banach and Łukasiewicz.",
-      "Łukasiewicz is limited to STEM and agricultural fields.",
-      "It includes a funded Polish preparatory course.",
-      "Master's (2nd-cycle) level only."
+      "Only citizens of the 36 listed countries can apply — check the call announcement.",
+      "Master's (second-cycle) level only.",
+      "The Łukasiewicz scholarship, which many websites still list, is closed: NAWA's last call was in 2020."
     ],
     "competition": "Competitive; limited places per country. No official acceptance rate is published.",
     "country_pathway": "Poland",
