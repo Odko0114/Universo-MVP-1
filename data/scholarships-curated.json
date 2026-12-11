@@ -606,48 +606,82 @@
     "country": "Austria",
     "type": "government",
     "scope": "curated",
-    "tagline": "Austria's OeAD grant for short research or study STAYS (1–9 months) — not for funding a full degree.",
+    "tagline": "Austria's OeAD grants for a research or study STAY of 1–10 months (€1,300 a month) — not for funding a full degree.",
     "verification": {
-      "sources": ["https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant"],
-      "date": "2026-09-01",
+      "sources": [
+        "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+        "https://grants.at/en/?=MTcxMTVfMTgxMjlfOQ==",
+        "https://grants.at/en/?=MTc5MjdfMTg5NzVfMw=="
+      ],
+      "date": "2026-12-11",
       "status": "verified"
     },
-    "degree_levels": ["Research / study stay (PhD, postgraduate, postdoc)"],
+    "degree_levels": [
+      "Research / study stay (PhD, postgraduate, postdoc)",
+      "Semester at an Austrian university of applied sciences (bachelor's or master's students)"
+    ],
     "fields": "All fields.",
     "funding": {
-      "stipend": { "level": "partial", "text": "A monthly grant — OeAD notes it may not cover all living costs in Austria, so you will likely need additional funds." },
-      "insurance": { "level": "partial", "text": "Insurance/accident cover is typically arranged — check the current call." }
+      "stipend": {
+        "level": "partial",
+        "text": "€1,300 a month. OeAD calls it a supplementary grant — you need your own funds as well."
+      },
+      "accommodation": {
+        "level": "none",
+        "text": "You pay for your own housing. OeAD can help you find a room in OeAD student housing, but rooms are limited and not guaranteed."
+      },
+      "insurance": {
+        "level": "none",
+        "text": "You pay for your own health insurance (OeAD says to plan for about €55–200 a month); OeAD can help you take it out."
+      },
+      "travel": {
+        "level": "partial",
+        "text": "Up to €1,200 towards travel, against original invoices, only for citizens of the developing countries on OeAD's list (the OECD DAC list plus a few others)."
+      },
+      "tuition": {
+        "level": "partial",
+        "text": "Worldwide grant holders do not pay tuition fees in Austria. For the university-of-applied-sciences grant, the university may waive fees if you ask."
+      }
     },
-    "duration": "1 to 9 months (a research/study stay). It does NOT fund a complete regular Master's or PhD degree — regional ASEA-UNINET variants fund full PhDs only for a few Asian countries.",
+    "duration": "Worldwide grant: 1 to 9 months. University-of-applied-sciences grant: 4 to 10 months. It does NOT fund a complete Master's or PhD degree.",
     "eligibility": {
-      "countries_note": "Open to students/researchers from all countries except Austria — but for a short research or study stay, not a full degree.",
-      "academic": "PhD students, postgraduates, postdocs and researchers from universities outside Austria.",
-      "age": "No general age limit stated.",
-      "language": "As required by the host institution/project.",
-      "notes": "This is a mobility grant for a visiting stay — you arrange a host institution/supervisor in Austria."
+      "countries_note": "Worldwide grant: all countries except Austria. University-of-applied-sciences grant: students at universities in a list of non-European countries that includes India, Pakistan, Bangladesh, Nepal, Nigeria, Ghana, Kenya, Egypt, Morocco, Algeria, Tunisia, Iran, Indonesia and Viet Nam (Türkiye is not on it). ASEA-UNINET grant: Malaysia, Indonesia, Thailand, the Philippines and Viet Nam only.",
+      "academic": "Worldwide grant: postgraduates, PhD students and postdocs with a research project. University-of-applied-sciences grant: master's students, or bachelor's students who have completed at least 4 semesters, at a university in an eligible country.",
+      "age": "35 or younger (for the 2027 university-of-applied-sciences grant: born on or after 1 October 1991). The follow-up grant for former OeAD holders: 45.",
+      "language": "University-of-applied-sciences grant: very good English and/or German. Research stays: as your host requires.",
+      "notes": "For the university-of-applied-sciences grant: you must not have lived, studied or researched in Austria in the 6 months before the grant starts, and you must first be accepted as an exchange student or free mover by the Austrian university of applied sciences."
     },
     "requirements": [
-      "A host institution / supervisor in Austria",
-      "A research or study plan",
-      "Academic records & CV",
-      "Documents listed in the current OeAD call"
+      "Two letters of recommendation from university lecturers (signed, stamped, not older than 6 months)",
+      "For the university-of-applied-sciences grant: confirmation from your home university that it will recognise the exams (e.g. a learning agreement), and the Austrian university's acceptance as exchange student or free mover",
+      "For the worldwide grant: a host and a research plan in Austria",
+      "A scan of your passport",
+      "Your current transcript of records"
     ],
     "application": {
-      "route": "Apply to OeAD via grants.at for the specific Ernst Mach call.",
+      "route": "Apply online at scholarships.at (OeAD's grant database grants.at lists each call).",
       "steps": [
-        "Find a host institution and agree a research/study plan.",
-        "Apply on grants.at before the deadline.",
-        "OeAD selects grant holders."
+        "Pick the strand that fits you (worldwide research stay, a semester at a university of applied sciences, or ASEA-UNINET).",
+        "Get your host or your exchange/free-mover acceptance in Austria first.",
+        "Apply online at scholarships.at before that strand's closing date.",
+        "OeAD selects grant holders; the number of grants depends on the budget."
       ],
       "portal": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
-      "deadline": "2026-12-01",
-      "deadline_note": "1 December 2026 (23:59 CET) for stays in 2027/28. Confirm the current call on oead.at.",
-      "cycle": "annual"
+      "deadline": "",
+      "deadline_note": "Worldwide grant: the 2026 round closed on 1 December 2026; OeAD says applications are possible from September to 1 December each year. University-of-applied-sciences grant: open now, closes 1 February 2027. ASEA-UNINET grant: OeAD lists 1 March. (Checked 11 December 2026.)",
+      "cycle": "annual",
+      "key_dates": [
+        {
+          "closes": "2027-02-01",
+          "what": "Ernst Mach grant for a semester at an Austrian university of applied sciences (students from the listed non-European countries)."
+        }
+      ]
     },
     "important": [
-      "This does NOT finance a full Master's or PhD degree — it's for short research/study stays (1–9 months).",
-      "The grant may not cover all your living costs — plan for extra funds.",
-      "You need a host institution in Austria.",
+      "This does NOT finance a full Master's or PhD degree — it is for stays of 1–10 months.",
+      "€1,300 a month is a supplementary grant: housing and health insurance come out of it, so plan for your own funds too.",
+      "You need a host (research stay) or an exchange/free-mover acceptance (university of applied sciences) before you apply.",
+      "Age limit 35.",
       "To fund a full degree in Austria, look at university or programme-specific scholarships instead."
     ],
     "competition": "Competitive; a limited number of grants. No official acceptance rate is published.",

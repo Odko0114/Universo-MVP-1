@@ -1,6 +1,6 @@
 {
   "_readme": "Which European scholarships each nationality can apply for, shown at /scholarships-for/<country>. 'rule': all = every non-EU nationality listed here qualifies; listed = only 'countries'; check = we could not confirm per country, so the page says check. Country lists are copied from the official page named in the scholarship's own record (data/scholarships-curated.json). Only add a country page when every 'listed' rule below has been checked for it.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "schemes": [
     {
       "key": "erasmus-mundus-joint-master-degrees",
@@ -178,6 +178,22 @@
       "key": "nawa-scholarships",
       "rule": "check",
       "check": "Open to citizens of 36 partner countries. Check that {country} is in the new call when it comes out."
+    },
+    {
+      "key": "oead-scholarships",
+      "rule": "listed",
+      "countries": [
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Nigeria",
+        "Egypt",
+        "Iran",
+        "Morocco",
+        "Kenya"
+      ],
+      "yes": "Students at a university in {country} can apply for the Ernst Mach grant for one or two semesters at an Austrian university of applied sciences (€1,300 a month, closes 1 February 2027). It is a stay, not a full degree.",
+      "no": "{country} is not on the list for the university-of-applied-sciences grant; the worldwide research grant is open to all countries."
     }
   ],
   "countries": {
