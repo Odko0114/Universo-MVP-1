@@ -563,13 +563,19 @@ const universities = [
     fields_of_study: [F.ENG, F.CS, F.SCI],
     degree_levels: ["Bachelor", "Master", "PhD"],
     language_of_instruction: ["French", "English"],
+    // Checked 2026-12-11 on insa-lyon.fr (droits d'inscription, 2026-2027, engineering degree).
     tuition_range: {
-      min: 600,
-      max: 5500,
+      min: 2895,
+      max: 3941,
       currency: EUR,
       period: "year",
-      note: "Public engineering fees ~€600–1,700/yr; some international Masters higher.",
+      note: "2026-27, 5-year engineering degree: non-EU students pay €2,895 a year in years 1–2 and €3,941 in years 3–5, plus the €105 student-life contribution (CVEC). French/EU students pay €630. Apprenticeship tracks cost €0 in fees, and French-government or CROUS scholarship holders pay nothing. International master's programmes set their own terms. Amounts can change each year.",
     },
+    sources: {
+      tuition:
+        "https://www.insa-lyon.fr/fr/le-cursus-ingenieur/droits-dinscription-et-contribution-vie-etudiante-et-de-campus",
+    },
+    last_verified_at: "2026-12-11",
     estimated_living_cost: {
       min: 850,
       max: 1250,
